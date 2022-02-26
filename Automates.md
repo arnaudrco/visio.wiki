@@ -1,5 +1,6 @@
 Welcome to the visio wiki!
 
 
+![affiche](https://github.com/arnaudrco/visio/blob/main/automate.png)
 
-archives 2021:[Sondage](https://github.com/arnaudrco/visio/blob/main/Presentation2021%20O-tomat.pdf) +[visio n°1](https://github.com/arnaudrco/visio/blob/main/Presentation2021-03_visio_1.pdf)+[visio n°2](https://github.com/arnaudrco/visio/blob/main/Presentation2021-04_visio_2.pdf)+[visio n°3](https://github.com/arnaudrco/visio/blob/main/Presentation2021-05_visio_3.pdf)
+![affiche](https://github.com/arnaudrco/visio/blob/main/arduino.png)
