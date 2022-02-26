@@ -14,7 +14,7 @@ et voici un GPS complet monté dans le chapitre [Capteurs](https://github.com/ar
 
 ![affiche](https://github.com/anumby-source/developpement-voiture/blob/main/gps.png)
 
-Mais nous avons aussi commencé notre boite à outils
+Voici ma boite à outils d'automates
 
 ![affiche](https://github.com/arnaudrco/visio/blob/main/arduino.png)
 
