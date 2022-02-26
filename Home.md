@@ -12,8 +12,5 @@ Sommaire:
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
-1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
-1. [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 
 ***
