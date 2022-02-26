@@ -10,6 +10,8 @@ Pour les automates, une simple plaque suffit pour installer un affichage
 
 ![affiche](https://github.com/arnaudrco/visio/blob/main/bread.png)
 
+Mais nous avons aussi commencé notre boite à outils
+
 ![affiche](https://github.com/arnaudrco/visio/blob/main/arduino.png)
 
 # des programmes déjà préparés
