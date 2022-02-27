@@ -11,3 +11,7 @@ voiture ANUMBY avec détecteur d'obstacle à ultrason
 # CAPTEURS
 
 ![voiture](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
+
+# vidéos en ligne
+
+[![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
