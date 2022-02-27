@@ -1,3 +1,5 @@
+![servo](https://github.com/arnaudrco/visio/blob/main/servo-moteur.webm)
+
 # Festisol
 
 voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route à gauche et vers l'avant pour suivre un rayon de soleil
@@ -25,6 +27,7 @@ adps9960
 ![adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
 # vidéos en ligne
+
 
 [dé](https://github.com/arnaudrco/exemples/blob/main/de.mp4)
 
