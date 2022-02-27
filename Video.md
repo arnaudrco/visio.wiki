@@ -8,6 +8,12 @@ voiture FESTISOL modèle éclairé avec une balance à 2 diodes pour se guider
 
 voiture ANUMBY avec détecteur d'obstacle à ultrason
 
+# Afficheurs
+
+max7219
+
+![max7219](https://github.com/arnaudrco/exemples/blob/main/max7219.gif)
+
 # Capteurs
 
 adps9960
