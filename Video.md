@@ -1,5 +1,3 @@
-![servo](https://github.com/arnaudrco/visio/blob/main/servo-moteur.webm)
-
 # Festisol
 
 voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route à gauche et vers l'avant pour suivre un rayon de soleil
@@ -26,9 +24,14 @@ adps9960
 
 ![adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
-# vidéos en ligne
+réaliser un capteur de gaz volatils
 
+![co](https://github.com/arnaudrco/visio/blob/main/co2.gif)
+
+# vidéos à télécharger sur github 
 
 [dé](https://github.com/arnaudrco/exemples/blob/main/de.mp4)
+
+# vidéos en ligne
 
 [![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
