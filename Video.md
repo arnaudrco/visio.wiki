@@ -16,4 +16,6 @@ adps9960
 
 # vidéos en ligne
 
+![adps9960](https://github.com/arnaudrco/exemples/blob/main/de.mp4)
+
 [![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
