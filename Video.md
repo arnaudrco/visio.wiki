@@ -1,6 +1,6 @@
 # FESTISOL
 
-voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route
+voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route à gauche et vers l'avant pour suivre un rayon de soleil
 
 ![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)![voiture](https://github.com/arnaudrco/visio/blob/main/voiture.gif)
 
