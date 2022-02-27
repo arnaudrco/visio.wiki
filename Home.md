@@ -12,8 +12,7 @@ Sommaire:
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 ***
-![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)
-
 
