@@ -1,0 +1,13 @@
+# FESTISOL
+
+voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route
+
+![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)
+
+voiture FESTISOL modèle éclairé avec une balance à 2 diodes pour se guider
+
+![voiture](https://github.com/arnaudrco/visio/blob/main/voiture.gif)
+
+# CAPTEURS
+
+
