@@ -18,7 +18,7 @@ max7219 pour faire des banderoles
 
 max7219 pour réaliser un dé électronique
 
-![max7219](https://modèlegithub.com/arnaudrco/exemples/blob/main/de.gif)
+![max7219](https://github.com/arnaudrco/exemples/blob/main/de.gif)
 
 # Capteurs
 
