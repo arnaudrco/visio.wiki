@@ -8,7 +8,7 @@ voiture FESTISOL éclairée par 2 diodes pour se guider même dans le noir
 
 ![voiture-eclairee](https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/avec-papier-blanc.gif)
 
-[voiture-ANUMBY](https://github.com/anumby-source/developpement-voiture/blob/main/README.md)
+ou développer une [voiture-ANUMBY](https://github.com/anumby-source/developpement-voiture/blob/main/README.md) 
 
 # Afficheurs
 
@@ -18,7 +18,7 @@ max7219 pour faire des banderoles
 
 max7219 pour réaliser un dé électronique
 
-![max7219](https://github.com/arnaudrco/exemples/blob/main/de.gif)
+![max7219](https://modèlegithub.com/arnaudrco/exemples/blob/main/de.gif)
 
 # Capteurs
 
