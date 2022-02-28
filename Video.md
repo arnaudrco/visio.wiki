@@ -34,4 +34,4 @@ réaliser un capteur de gaz volatils
 
 # vidéos en ligne
 
-[![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dai.ly/x88bc4n "capteur de couleur")
+[![capteur de couleur](https://github.com/arnaudrco/exemples/blob/main/couleur.png)](https://dailymotion.com/playlist/x7evhy "capteur de couleur")
