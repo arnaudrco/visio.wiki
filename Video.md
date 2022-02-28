@@ -4,7 +4,7 @@ voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers 
 
 ![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)![voiture](https://github.com/arnaudrco/visio/blob/main/voiture.gif)
 
-voiture FESTISOL modèle éclairé avec une balance à 2 diodes pour se guider
+voiture FESTISOL éclairée par 2 diodes pour se guider même dans le noir
 
 ![voiture-eclairee](https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/avec-papier-blanc.gif)
 
