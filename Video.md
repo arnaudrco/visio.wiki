@@ -30,7 +30,12 @@ réaliser un capteur de gaz volatils
 
 # vidéos à télécharger sur github 
 
-[dé](https://github.com/arnaudrco/exemples/blob/main/de.mp4)
+[répertoire-exemples](https://github.com/arnaudrco/exemples)
+
+[répertoire-CROUS](https://github.com/arnaudrco/CROUS-micro-python)
+
+[répertoire-FESTISOL](https://github.com/arnaudrco/festisol/tree/main/cymbal)
+
 
 # vidéos en ligne
 
