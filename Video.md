@@ -34,7 +34,7 @@ réaliser un capteur de gaz volatils
 
 [répertoire-CROUS](https://github.com/arnaudrco/CROUS-micro-python)
 
-[répertoire-FESTISOL](https://github.com/arnaudrco/festisol/tree/main/cymbal)
+[répertoire-FESTISOL](https://github.com/arnaudrco/festisol)
 
 
 # vidéos en ligne
