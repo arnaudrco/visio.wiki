@@ -34,6 +34,7 @@ réaliser un capteur de gaz volatils
 
 ![co](https://github.com/arnaudrco/visio/blob/main/co2.gif)
 
+Démo servomoteur. Dans le [répertoire-developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) une multitudes de nouveaux projets autour d'une voiture multifonction : commandez un servomoteur pour une grue ou orienter une webcam sur votre robot
 
 [![servomoteur pour le châssis voiture](https://github.com/arnaudrco/visio/blob/main/servo.png)](https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4 "servomoteur pour le châssis voiture")
 
@@ -47,6 +48,8 @@ réaliser un capteur de gaz volatils
 [répertoire-CROUS](https://github.com/arnaudrco/CROUS-micro-python)
 
 [répertoire-FESTISOL](https://github.com/arnaudrco/festisol)
+
+
 
 
 # vidéos en ligne
