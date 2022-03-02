@@ -34,6 +34,12 @@ réaliser un capteur de gaz volatils
 
 ![co](https://github.com/arnaudrco/visio/blob/main/co2.gif)
 
+
+[![servomoteur pour le châssis voiture](https://github.com/arnaudrco/visio/blob/main/servo.png)](https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4 "servomoteur pour le châssis voiture")
+
+
+
+
 # vidéos à télécharger sur github 
 
 [répertoire-exemples](https://github.com/arnaudrco/exemples)
