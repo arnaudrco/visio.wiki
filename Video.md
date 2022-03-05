@@ -10,6 +10,10 @@ voiture FESTISOL éclairée par 2 diodes pour se guider même dans le noir
 
 ou développer une [voiture-ANUMBY](https://github.com/anumby-source/developpement-voiture/blob/main/README.md) 
 
+Jacadi dans une boîte en bois doté d'une pile rechargeable et un led multicolore : il accepte pleins de nouveaux boutons
+
+[![Jacadi a dit dans une boîte en bois](https://github.com/arnaudrco/festisol/blob/main/jacadi.png)](https://user-images.githubusercontent.com/90700891/156876407-70889997-c303-4ee5-93cb-685f14db6c77.mp4 "servomoteur pour le châssis voiture")
+
 # Afficheurs
 
 max7219 pour faire des banderoles
