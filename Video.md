@@ -10,9 +10,7 @@ voiture FESTISOL éclairée par 2 diodes pour se guider même dans le noir
 
 ou développer une [voiture-ANUMBY](https://github.com/anumby-source/developpement-voiture/blob/main/README.md) 
 
-Jacadi dans une boîte en bois doté d'une pile rechargeable et un led multicolore : il accepte pleins de nouveaux boutons
 
-[![Jacadi a dit dans une boîte en bois](https://github.com/arnaudrco/festisol/blob/main/jacadi.png)](https://user-images.githubusercontent.com/90700891/156876407-70889997-c303-4ee5-93cb-685f14db6c77.mp4 "servomoteur pour le châssis voiture")
 
 # Afficheurs
 
@@ -42,7 +40,9 @@ Démo servomoteur. Dans le [répertoire-developpement-voiture](https://github.co
 
 [![servomoteur pour le châssis voiture](https://github.com/arnaudrco/visio/blob/main/servo.png)](https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4 "servomoteur pour le châssis voiture")
 
+Jacadi dans une boîte en bois doté d'une pile rechargeable et un led multicolore dans le [répertoire-simon_multicouleur](https://github.com/anumby-source/jouets/tree/main/simon_multicouleur): il accepte pleins de nouveaux boutons
 
+[![Jacadi a dit dans une boîte en bois](https://github.com/arnaudrco/festisol/blob/main/jacadi.png)](https://user-images.githubusercontent.com/90700891/156876407-70889997-c303-4ee5-93cb-685f14db6c77.mp4 "servomoteur pour le châssis voiture")
 
 
 # vidéos à télécharger sur github 
