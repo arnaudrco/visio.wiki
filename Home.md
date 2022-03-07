@@ -8,7 +8,7 @@ Sommaire:
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-1. [Mode d'emploi](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+1. [Mode d'emploi pour les contributions](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 
 ***
 Les ateliers numériques « O-Tomat » ont été créés par des bénévoles de l’association Repair Café d’Orsay pendant le confinement : nous avons des pannes de capteurs ou de logiciel : un aspirateur qui s'arrête pour un capteur de dépression déréglé, une sécurité bloquant un micro-onde ou une électronique tombée en panne mystérieusement. Une boite à outils matérielle a été créée avec une série amusante de montages faciles à faire et à partager, très pédagogique pour comprendre les composants. 5 niveaux sont disponibles depuis le module électronique jusqu’au système complet. 
