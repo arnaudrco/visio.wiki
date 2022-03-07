@@ -12,7 +12,8 @@ vous avez alors l'adresse de la vidéo sur le serveur
 
 ils sont lisibles directement
 https://github.com/arnaudrco/visio/blob/main/url.png
-##     sur le wiki 
+
+##     vidéos sur le wiki 
 
 ils sont lisibles indirectement
 
