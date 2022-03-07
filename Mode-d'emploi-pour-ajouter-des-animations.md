@@ -5,7 +5,7 @@ Mettre des vidéos ou des bandes audio directement sur github
 ##     vidéos sur le fichier README
 
 éditer le fichier README.md d'un coté et de l'autre un explorateur de fichier ; vous avez deux fenêtres ; glisser-déposer la vidéo au format mp4 sur README.md
-### attendre le chargement 
+attendre le chargement 
 vous avez alors l'adresse url de la vidéo sur le serveur qui peut servir sur le wiki ou sur un autre site
 
 ##     GIF animés
