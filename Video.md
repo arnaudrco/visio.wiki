@@ -73,19 +73,16 @@ vous avez alors l'adresse de la vidéo sur le serveur
 ##     GIF animés
 
 ils sont lisibles directement
-![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)
 
 ##     sur le wiki 
 
-https://github.com/anumby-source/developpement-voiture/wiki
-
 ils sont lisibles indirectement
 
-prendre l'adresse de la vidéo sur le fichier README
-créer l'image png que vous voulez voir apparaître sur le wiki
-créer le lien avec l'adresse URL de la vidéo, de l'image et le nom de la vidéo que vous voulez voir apparaître sur le wiki
+* prendre l'adresse de la vidéo sur le fichier README
+* créer l'image png que vous voulez voir apparaître sur le wiki
+* créer le lien avec l'adresse URL de la vidéo, de l'image et le nom de la vidéo que vous voulez voir apparaître sur le wiki
 
-[![servomoteur pour le châssis voiture](https://github.com/arnaudrco/visio/blob/main/servo.png)](https://user-images.githubusercontent.com/90700891/156402292-697312b3-5815-46db-a0f9-fc1f832c97cc.mp4 "servomoteur pour le châssis voiture")
+
 
 
 
