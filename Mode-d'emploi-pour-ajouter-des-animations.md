@@ -11,7 +11,6 @@ vous avez alors l'adresse url de la vidéo sur le serveur qui peut servir sur le
 ##     GIF animés
 
 ils sont lisibles directement
-https://github.com/arnaudrco/visio/blob/main/url.png
 
 ##     vidéos sur le wiki 
 
@@ -20,6 +19,8 @@ ils sont lisibles indirectement
 * enregistrer la vidéo sur le fichier README et prendre l'adresse url de la vidéo sur le fichier README
 * créer l'image png que vous voulez voir apparaître sur le wiki, enregistrer l'image et noter son adresse url
 * créer le lien avec l'adresse URL de la vidéo, de l'image et le nom de la vidéo que vous voulez voir apparaître sur le wiki
+
+Copie d'écran avec deux exemples GIF et vidéos sur le wiki 
 
 ![url](https://github.com/arnaudrco/visio/blob/main/url.png)
 
