@@ -10,7 +10,7 @@ voiture FESTISOL éclairée par 2 diodes pour se guider même dans le noir
 
 ou développer une [voiture-ANUMBY](https://github.com/anumby-source/developpement-voiture/blob/main/README.md) 
 
-
+https://user-images.githubusercontent.com/90700891/155990377-5c4f1362-04a4-40f6-9944-eb9b7a41df36.mp4
 
 # Afficheurs
 
@@ -28,7 +28,7 @@ détection d'obstacles à ultrason
 
 ![Source](https://github.com/anumby-source/developpement-voiture/blob/main/esp-ultrason/ultrason.gif)
 
-adps9960
+adps9960![miner des duinos](
 
 ![adps9960](https://github.com/arnaudrco/exemples/blob/main/adps9960.gif)
 
