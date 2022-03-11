@@ -51,6 +51,10 @@ réaliser une station [meteo](https://github.com/arnaudrco/exemples/tree/main/cl
 
 ![co](https://github.com/arnaudrco/exemples/blob/main/meteo-suisse.gif)
 
+réaliser une station météo avec une rose-des-vents
+
+![co](https://github.com/arnaudrco/exemples/blob/main/clique-et-connect/rose-des%20vents.gif)
+
 # vidéos et programmes à télécharger sur github 
 
 [répertoire-exemples](https://github.com/arnaudrco/exemples)
