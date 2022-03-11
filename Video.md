@@ -45,6 +45,11 @@ Jacadi dans une boîte en bois doté d'une pile rechargeable et un led multicolo
 
 [![Jacadi a dit dans une boîte en bois](https://github.com/arnaudrco/festisol/blob/main/jacadi.png)](https://user-images.githubusercontent.com/90700891/156876407-70889997-c303-4ee5-93cb-685f14db6c77.mp4 "servomoteur pour le châssis voiture")
 
+# jouets
+
+réaliser une station [meteo](https://github.com/arnaudrco/exemples/tree/main/clique-et-connect/esp8266-weather-station-StEtienne)
+
+![co](https://github.com/arnaudrco/exemples/blob/main/meteo-suisse.gif)
 
 # vidéos et programmes à télécharger sur github 
 
