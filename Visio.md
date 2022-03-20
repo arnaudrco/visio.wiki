@@ -1,5 +1,3 @@
-![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
-
 archives 2021:
 
 [Sondage](https://github.com/arnaudrco/visio/blob/main/Presentation2021%20O-tomat.pdf) 
@@ -9,3 +7,7 @@ archives 2021:
 [visio n°2](https://github.com/arnaudrco/visio/blob/main/Presentation2021-04_visio_2.pdf)
 
 [visio n°3](https://github.com/arnaudrco/visio/blob/main/Presentation2021-05_visio_3.pdf)
+
+![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
+
+Voir les [Videos](https://github.com/arnaudrco/visio/wiki/Video)
