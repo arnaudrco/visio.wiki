@@ -2,6 +2,8 @@
 
 Mettre des vidéos ou des bandes audio directement sur github 
 
+![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
+
 ##     vidéos sur le fichier README
 
 éditer le fichier README.md d'un coté et de l'autre un explorateur de fichier ; vous avez deux fenêtres ; glisser-déposer la vidéo au format mp4 sur README.md
