@@ -1,3 +1,5 @@
+![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
+
 archives 2021:
 
 [Sondage](https://github.com/arnaudrco/visio/blob/main/Presentation2021%20O-tomat.pdf) 
