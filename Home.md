@@ -18,5 +18,5 @@ Nous disposons d'une multitude de composants de l'univers arduino (5V) ou de l'�
 nous n'avons pas cherché le montage d'un projet complet et complexe, nous prenons un composant élémentaire pour comprendre son fonctionnement, avec le moins de développement et de soudure possible ! Un automate va prendre les données d'un capteur pour afficher ses sorties, ou donner des ordres pour actionneur : moteur, servo, lampe, ...
 La boite à outils OTOMAT s'appelle pour nos amis anglo-saxons TOMATO ( TOols for MAthematicians in Orsay)
 
-
+https://user-images.githubusercontent.com/90700891/159453511-cbb73408-28be-446e-a57d-40171141b97b.mp4
 
