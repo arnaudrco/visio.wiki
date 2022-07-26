@@ -31,6 +31,8 @@ en convertissant le son en format mp4
 
 # montage vidéo avec shotCut 
 
+![image](https://user-images.githubusercontent.com/90700891/180947000-f8fda4c8-24c7-4a10-af9d-66ff4817dbf7.png)
+
 ## manipulation sur écran :
 
     Pour ajouter du texte sur la vidéo : prendre sur shortCut "ouvrir autre" >> puis glisser le texte sur Liste de lecture
