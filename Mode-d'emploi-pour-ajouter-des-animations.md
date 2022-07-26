@@ -28,3 +28,21 @@ Copie d'écran avec deux exemples GIF et vidéos sur le wiki :
 # ajouter des sons
 
 en convertissant le son en format mp4 
+
+# montage vidéo avec shotCut 
+
+## manipulation sur écran :
+
+    Pour ajouter du texte sur la vidéo : prendre sur shortCut "ouvrir autre" >> puis glisser le texte sur Liste de lecture
+    Pour faire défiler du texte sur la vidéo ou gérer des animations > Filtre taille position > pointer le pictogramme Horloge > créer une Image clé
+    Pour insérer des fondus sur la vidéo : faire glisser le coin sur le cercle qui apparait
+
+## Raccourcis  IOS shotCut 
+
+i "in" ajout de vidéo
+o "out" sortie
+s couper en un point dans "time line"
+
+shotCut est libre
+
+Amusez vous avec la commande "Inverser" : on remonte le temps  !
