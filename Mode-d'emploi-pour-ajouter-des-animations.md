@@ -43,6 +43,6 @@ i "in" ajout de vidéo
 o "out" sortie
 s couper en un point dans "time line"
 
-shotCut est libre
+shotCut est libre : disponible sur https://shotcut.fr/
 
 Amusez vous avec la commande "Inverser" : on remonte le temps  !
