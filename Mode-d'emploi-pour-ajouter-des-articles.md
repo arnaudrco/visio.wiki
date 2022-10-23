@@ -12,6 +12,10 @@ l'édition se fait en tapant le texte brut puis en ajoutant les balises de mise 
 
 # rédiger un article sur le site
 
-l'édition se fait en tapant le texte brut puis en ajoutant les balises de mise en forme de Word Press  
+l'édition se fait en tapant le texte brut : un titre et un assemblage de chapitres, les "blocs"
+
+![image](https://user-images.githubusercontent.com/90700891/197414747-076ec4c8-6d71-42d8-8423-f58959f38a25.png)
+
+puis en ajoutant les balises de mise en forme de Word Press  
 
 ![image](https://user-images.githubusercontent.com/90700891/197413599-383dc1fc-662d-4c0a-8c86-ced7c9e1ff28.png)
