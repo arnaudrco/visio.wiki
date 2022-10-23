@@ -6,9 +6,7 @@ nous utilisons le stockage des données dans un dépot nommé gihub ; gihub perm
 
 # créer un wiki
 
-l'édition se fait en tapant le texte brut puis en ajoutant les balises de mise en forme "Markdown"  
-
-https://github.com/luong-komorebi/Markdown-Tutorial/blob/master/README_fr.md
+l'édition se fait en tapant le texte brut puis en ajoutant les balises de mise en forme comme h1 h2 ou h3 pour les niveaux de titres en suivant la nomenclature "Markdown"  https://github.com/luong-komorebi/Markdown-Tutorial/blob/master/README_fr.md
 
 ![image](https://user-images.githubusercontent.com/90700891/197413756-db08876b-3772-456a-aa75-9183a32c65de.png)
 
