@@ -1,6 +1,6 @@
 # stocker des données
 
-nous utilisons le stockage des données dans un dépot nommé gihub ; gihub permet de gérer la rédaction de programmes informatiques libres ; il est aussi très pratique aussi pour stocker des présentations, des images ou des vidéos dans le "cloud" ; nous nous déplaçons dans des répertoires de fichiers comme sur un PC ordinaire
+nous utilisons le stockage des données dans un dépot nommé gihub ; gihub permet de gérer la rédaction de programmes informatiques libres ; il est aussi très pratique aussi pour stocker des présentations, des images ou des vidéos dans le "cloud" ; nous nous déplaçons dans des répertoires de fichiers comme sur un PC ordinaire. Si vous cliquez sur arnaudrco, vous entrez dans l'ensemble des dépôts du site !
 
 ![image](https://user-images.githubusercontent.com/90700891/197414006-b4649544-d5c2-4845-babd-883dbe73dfb2.png)
 
