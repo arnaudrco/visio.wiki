@@ -8,7 +8,7 @@ Sommaire:
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 1. [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
-
+1. [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 ***
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
