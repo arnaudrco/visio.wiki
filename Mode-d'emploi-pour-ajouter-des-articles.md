@@ -29,7 +29,7 @@ Nous ajoutons les blocs de mise en forme de Word Press
 
 # Ajouter un article word sur le wiki
 
-pas facile d'entrer dans un nouvel éditeur comme WordPress ou les balises de github ; un document word peut être collé dans github en mode édition ; le collage est automatique est fait apparaitre des balises
+pas facile d'entrer dans un nouvel éditeur comme WordPress ou les balises de github ; un document word peut être collé dans github en mode édition ; le collage est automatique est fait apparaitre des balises comme celle ci pour une tête de chapitre "head" :
 
 ![image](https://user-images.githubusercontent.com/90700891/198540723-99c68387-4538-41dd-b15e-613bc92300f3.png)
 
