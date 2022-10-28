@@ -29,12 +29,16 @@ Nous ajoutons les blocs de mise en forme de Word Press
 
 # Ajouter un article word sur le wiki
 
-pas facile d'entrer dans un nouvel éditeur comme WordPress ou les balises de github ; un document word peut être collé dans github en mode édition ; le collage est automatique est fait apparaitre des balises comme celle ci pour une tête de chapitre "head" :
+Pour ceux qui ont l'habitude de word ou de tout autre logiciel équivalent libre comme libre Office, il n'est pas facile de s'habituer à un nouvel éditeur comme WordPress ou les balises de github ; un document word peut être collé dans github en mode édition ; le collage est automatique est fait apparaitre des balises comme celle ci pour une tête de chapitre "head" :
 
 ![image](https://user-images.githubusercontent.com/90700891/198540723-99c68387-4538-41dd-b15e-613bc92300f3.png)
 
 le code généré automtiquement (HTML) peut rentrer dans une page github en supprimant la balise entrante et sortante pour le rendre lisible
 
 ![image](https://user-images.githubusercontent.com/90700891/198538282-16fbb648-d12b-4774-b7fa-e1ff6afa8047.png)
+
+Le code HTML du tableau word par exemple a été rentré automatiquement
+
+https://github.com/arnaudrco/exemples/wiki/SIOM
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
