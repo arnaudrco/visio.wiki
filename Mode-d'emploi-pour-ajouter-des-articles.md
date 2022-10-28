@@ -37,7 +37,7 @@ le code généré automtiquement (HTML) peut rentrer dans une page github en sup
 
 ![image](https://user-images.githubusercontent.com/90700891/198538282-16fbb648-d12b-4774-b7fa-e1ff6afa8047.png)
 
-Le code HTML du tableau word par exemple a été rentré automatiquement
+Le code HTML du tableau word préparé pour le projet SIOM par exemple a été rentré automatiquement
 
 https://github.com/arnaudrco/exemples/wiki/SIOM
 
