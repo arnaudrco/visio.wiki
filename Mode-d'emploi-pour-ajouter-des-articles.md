@@ -29,7 +29,7 @@ Nous ajoutons les blocs de mise en forme de Word Press
 
 # Ajouter un article word sur le wiki
 
-pas facile d'entrer dans un nouvel éditeur ; le HTML peut rentrer dans une page github en supprimant la balise entrante  ; Un document word collé dans github en mode édition : 
+pas facile d'entrer dans un nouvel éditeur comme WordPress ou les balises de github ; un document word peut être collé dans github en mode édition ; le code généré automtiquement (HTML) peut rentrer dans une page github en supprimant la balise entrante et sortante pour le rendre lisible
 
 ![image](https://user-images.githubusercontent.com/90700891/198538282-16fbb648-d12b-4774-b7fa-e1ff6afa8047.png)
 
