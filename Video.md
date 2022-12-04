@@ -2,10 +2,6 @@
 
 # Festisol
 
-voiture FESTISOL modèle à ultrason  
-
-![voiture](https://user-images.githubusercontent.com/90700891/205490118-41977031-a8d1-4f90-a81b-a545cf7bc803.png)![voiture](https://user-images.githubusercontent.com/90700891/205489928-36f38cd2-be5b-4fa2-b296-b903782ce42b.mp4)
-
 voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route à gauche et vers l'avant pour suivre un rayon de soleil
 
 ![voiture](https://github.com/arnaudrco/visio/blob/main/voiture-circuit.gif)![voiture](https://github.com/arnaudrco/visio/blob/main/voiture.gif)
