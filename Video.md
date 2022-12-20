@@ -6,9 +6,6 @@ Intégration d'une éolienne dans un montage électrique
 
 ![eole1](https://user-images.githubusercontent.com/90700891/208302626-a7ebcbfd-3810-4b73-a604-f386d205b7c3.gif)
 
-
-![Éolienne](https://user-images.githubusercontent.com/90700891/208302374-480ba073-9a8c-435b-a88e-9b98f8024338.gif)
-
 # Festisol
 
 voiture FESTISOL modèle solaire avec une balance à 2 cellules orientées vers la route à gauche et vers l'avant pour suivre un rayon de soleil
