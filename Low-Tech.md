@@ -11,6 +11,8 @@ http://wiki.lowtechlab.org/wiki/Accueil
 
 Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas sont des poteries qui permettent de donner de l'eau aux plantes en économisant 70% d'eau et beaucoup de temps ! on remplis le oyas, et pendant 1 semaine, les plantes ont de l'eau. Eh bien ici, le truc est "domotisé" façon low tech/low cost
 
+Définition du site https://lowtechlab.org/fr/la-low-tech
+
 Utile
 
 Une low-tech répond à des besoins essentiels à l’individu ou au collectif. Elle contribue à rendre possible des modes de vie, de production et de consommation sains et pertinents pour tous dans des domaines aussi variés que l’énergie, l’alimentation, l’eau, la gestion des déchets, les matériaux, l’habitat, les transports, l’hygiène ou encore la santé. En incitant à revenir à l’essentiel, elle redonne du sens à l’action.
