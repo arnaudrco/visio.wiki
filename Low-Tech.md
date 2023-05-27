@@ -5,3 +5,20 @@ Voici un véhicule low tech très performant : très faible consommation d'eau e
 Timothée Parrique ralentir ou périr
 
 Ralentir ou périr: L'économie de la décroissance
+
+http://wiki.lowtechlab.org/wiki/Accueil
+
+
+Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas sont des poteries qui permettent de donner de l'eau aux plantes en économisant 70% d'eau et beaucoup de temps ! on remplis le oyas, et pendant 1 semaine, les plantes ont de l'eau. Eh bien ici, le truc est "domotisé" façon low tech/low cost
+
+Utile
+
+Une low-tech répond à des besoins essentiels à l’individu ou au collectif. Elle contribue à rendre possible des modes de vie, de production et de consommation sains et pertinents pour tous dans des domaines aussi variés que l’énergie, l’alimentation, l’eau, la gestion des déchets, les matériaux, l’habitat, les transports, l’hygiène ou encore la santé. En incitant à revenir à l’essentiel, elle redonne du sens à l’action.
+
+Accessible
+
+La low-tech doit être appropriable par le plus grand nombre. Elle doit donc pouvoir être fabriquée et/ou réparée localement, ses principes de fonctionnement doivent pouvoir être appréhendés simplement et son coût adapté à une large part de la population. Elle favorise ainsi une plus grande autonomie des populations à tous les niveaux, ainsi qu’une meilleure répartition de la valeur ou du travail.
+
+Durable
+
+Éco-conçue, résiliente, robuste, réparable, recyclable, agile, fonctionnelle : la low-tech invite à réfléchir et optimiser les impacts tant écologiques que sociaux ou sociétaux liés au recours à la technique et ce, à toutes les étapes de son cycle de vie (de la conception, production, usage, fin de vie), même si cela implique parfois, de recourir à moins de technique, et plus de partage ou de collaboration !
