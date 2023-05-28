@@ -22,7 +22,7 @@ repair café académie, transmission des connaissances et des compétences
 
 ## Réparer
 
-ne pas jeter, la meilleure façon de recycler et de ne pas produire de déchets
+ne pas jeter, la meilleure façon de recycler est de ne pas produire de déchets
 
 ne pas laisser les industriels concevoir des objets de consommation
 
