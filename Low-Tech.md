@@ -35,7 +35,7 @@ Ralentir ou périr: L'économie de la décroissance
 http://wiki.lowtechlab.org/wiki/Accueil
 
 
-Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas sont des poteries qui permettent de donner de l'eau aux plantes en économisant 70% d'eau et beaucoup de temps ! on remplis le oyas, et pendant 1 semaine, les plantes ont de l'eau. Eh bien ici, le truc est "domotisé" façon low tech/low cost
+Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas sont des poteries qui permettent de donner de l'eau aux plantes en économisant 70% d'eau et beaucoup de temps ! on remplit le oyas, et pendant 1 semaine, les plantes ont de l'eau. Eh bien ici, le truc est "domotisé" façon low tech/low cost
 
 Définition du site https://lowtechlab.org/fr/la-low-tech
 
