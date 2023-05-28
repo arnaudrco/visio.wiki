@@ -2,9 +2,21 @@ Voici un véhicule low tech très performant : très faible consommation d'eau e
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d574bab6-697a-4b5d-9e4f-869179c77af6)
 
-## Low Tech ou High Tech
+# Table ronde
+
+## Low Tech ou High Tech ?
+La technologie n'est en soi ni bonne ni mauvaise
+Il ne faut pas espérer un miracle technologique pour ne pas changer 
 ## Comprendre
+démystifier la technologie
+pas de confiance aveugle scientisme
+repair café académie 
 ## Réparer
+ne pas jeter
+ne pas laisser les industriels concevoir des objets de consommation
+obsolescence des objets du quotidien comme les imprimantes, les batteries, les smartphones
+
+# références
 
 Timothée Parrique ralentir ou périr
 
