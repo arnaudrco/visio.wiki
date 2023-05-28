@@ -10,17 +10,19 @@ La technologie n'est en soi ni bonne ni mauvaise
 
 Il ne faut pas espérer un miracle technologique pour ne pas changer 
 
+Les innovations low tech demandent un solide bagage scientifique
+
 ## Comprendre
 
 démystifier la technologie
 
-pas de confiance aveugle scientisme
+pas de confiance aveugle, de "scientisme"
 
-repair café académie 
+repair café académie, transmission des connaissances et des compétences 
 
 ## Réparer
 
-ne pas jeter
+ne pas jeter, la meilleure façon de recycler et de ne pas produire de déchets
 
 ne pas laisser les industriels concevoir des objets de consommation
 
