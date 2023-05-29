@@ -16,9 +16,10 @@ Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
+* [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+* [Videos](https://github.com/arnaudrco/visio/wiki/Video)
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
-Mode-d'emploi-pour-ajouter-des-articles [ici](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
-
-Voir les [Videos](https://github.com/arnaudrco/visio/wiki/Video)
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
