@@ -14,7 +14,7 @@ archives 2021:
 Pages connexes
 
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
-* [Transmission-des-savoirs](ttps://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
