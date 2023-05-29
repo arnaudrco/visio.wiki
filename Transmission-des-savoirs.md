@@ -10,11 +10,11 @@ Pour la transmission de connaissances  nous assistons à une montée en compéte
     • Wiki pour les ateliers, les réparations, les créations.
     • Formation interne des membres
 
-Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries
+Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique ( en coordination avec RCP5 repair café Paris ) ..
 
 Pages connexes
-* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
