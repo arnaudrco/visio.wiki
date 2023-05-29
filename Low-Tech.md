@@ -3,7 +3,6 @@
 
 Pages connexes
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
-* [Ateliers participatifs](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
 * [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
 * [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
@@ -31,7 +30,7 @@ démystifier la technologie
 
 pas de confiance aveugle, de "scientisme"
 
-repair café académie, transmission des connaissances et des compétences 
+repair café académie, transmission des savoirs, des connaissances et des compétences 
 
 ## Réparer
 
