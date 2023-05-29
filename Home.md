@@ -21,3 +21,5 @@ La boite à outils OTOMAT s'appelle pour nos amis anglo-saxons TOMATO ( TOols fo
 
 [Animation avec audio](https://user-images.githubusercontent.com/90700891/159453511-cbb73408-28be-446e-a57d-40171141b97b.mp4)
 
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
+
