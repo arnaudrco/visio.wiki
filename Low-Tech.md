@@ -1,15 +1,6 @@
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Pages connexes
-* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
-* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
-* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
-* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
-* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
-
 Voici un véhicule low tech très performant : très faible consommation d'eau et alimentation en cours de randonnée possible
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d574bab6-697a-4b5d-9e4f-869179c77af6)
@@ -64,5 +55,17 @@ La low-tech doit être appropriable par le plus grand nombre. Elle doit donc pou
 Durable
 
 Éco-conçue, résiliente, robuste, réparable, recyclable, agile, fonctionnelle : la low-tech invite à réfléchir et optimiser les impacts tant écologiques que sociaux ou sociétaux liés au recours à la technique et ce, à toutes les étapes de son cycle de vie (de la conception, production, usage, fin de vie), même si cela implique parfois, de recourir à moins de technique, et plus de partage ou de collaboration !
+
+
+Pages connexes
+* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
+* [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier soudure brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
+* [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+
 
 [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
