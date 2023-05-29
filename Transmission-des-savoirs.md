@@ -12,5 +12,7 @@ Pour la transmission de connaissances  nous assistons à une montée en compéte
 
 Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries
 
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
+
 
 
