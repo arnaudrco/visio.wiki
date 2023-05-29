@@ -11,12 +11,13 @@ archives 2021:
 
 [visio n°3](https://github.com/arnaudrco/visio/blob/main/Presentation2021-05_visio_3.pdf)
 
-Pages connexes
+Pages associées
 
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
+* [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 * [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 * [Videos](https://github.com/arnaudrco/visio/wiki/Video)
 
