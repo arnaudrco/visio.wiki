@@ -5,7 +5,7 @@ Sommaire:
 
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
-1. [Table ronde Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
