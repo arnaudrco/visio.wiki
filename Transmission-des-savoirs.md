@@ -38,10 +38,9 @@ Page de la ville de Palaiseau [ici]( https://www.ville-palaiseau.fr/epanouissant
 
 # Trouver un Repair Café
 
-Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php)
+Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php) ou dans le monde [ici](https://www.repaircafe.org/fr/visiter/)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/2a996624-904f-4761-a0c4-23989797c56c)
-
+![image](https://github.com/arnaudrco/visio/assets/90700891/e8d52837-173d-4faa-875b-619fd5407d22)
 
 Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
