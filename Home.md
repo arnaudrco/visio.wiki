@@ -3,7 +3,7 @@
 
 Sommaire:
 
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Visio 2021](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
