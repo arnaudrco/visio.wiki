@@ -6,13 +6,31 @@ nous ne sommes pas des professionnels de la réparation mais des bonnes volonté
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ec89cd82-a33c-4edd-b3a0-d10cdd978609)
 
+# Montée en compétence
+
 Pour la transmission de connaissances  nous assistons à une montée en compétence. Comment la maintenir, la transmettre et communiquer autour du repair café ? 
 
     • Communication avec le blog et les groupes de discussion.
     • Wiki pour les ateliers, les réparations, les créations.
     • Formation interne des membres
 
-Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique ( en coordination avec RCP5 repair café Paris ) ..
+Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique ( en coordination avec RCP5 repair café Paris ) 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/ab708bff-3f6f-4593-bde8-4835e4f08580)
+
+https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:start
+
+# Lancer un Repair café
+
+https://repair-cafe-paris-05.ouvaton.org/rc-idf.php
+
+Le Repair Café Orsay donne des conseils pour lancer un nouveau Repair café avec des exemples à Magny Les Hameaux, Palaiseau, Les Ulis, Gometz, 
+
+Le Repair Café Orsay a même réussi a tenir 3  séances dans 3 endroits différents le même jour
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b657d93a-a9eb-4a11-af44-32fa767d06a1)
+
+https://www.repaircafe-orsay.org/trois-repair-cafe/
 
 Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
