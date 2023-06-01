@@ -22,6 +22,12 @@ https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:start
 
 # Lancer un Repair café
 
+
+
+
+
+Liste pour trouver un Repair Café à côté de chez vous
+
 https://repair-cafe-paris-05.ouvaton.org/rc-idf.php
 
 Le Repair Café Orsay donne des conseils pour lancer un nouveau Repair café avec des exemples à Magny Les Hameaux, Palaiseau, Les Ulis, Gometz, 
@@ -31,6 +37,10 @@ Le Repair Café Orsay a même réussi a tenir 3  séances dans 3 endroits diffé
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b657d93a-a9eb-4a11-af44-32fa767d06a1)
 
 https://www.repaircafe-orsay.org/trois-repair-cafe/
+
+Page de la ville de Palaiseau
+
+https://www.ville-palaiseau.fr/epanouissante/agenda-de-la-ville/repare-cafe-a-lozere-3775
 
 Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
