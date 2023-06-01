@@ -26,9 +26,6 @@ Gilles participe aux formations RCP5 repair café Paris [ici](https://repair-caf
 
 
 
-
-Liste pour trouver un Repair Café à côté de chez vous [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php)
-
 Le Repair Café Orsay donne des conseils pour lancer un nouveau Repair café avec des exemples à Magny Les Hameaux, Palaiseau, Les Ulis, Gometz, 
 
 Le Repair Café Orsay a même réussi a tenir 3  séances dans 3 endroits différents le même jour
@@ -38,6 +35,13 @@ Le Repair Café Orsay a même réussi a tenir 3  séances dans 3 endroits diffé
 https://www.repaircafe-orsay.org/trois-repair-cafe/
 
 Page de la ville de Palaiseau [ici]( https://www.ville-palaiseau.fr/epanouissante/agenda-de-la-ville/repare-cafe-a-lozere-3775)
+
+# Trouver un Repair Café
+
+Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/2a996624-904f-4761-a0c4-23989797c56c)
+
 
 Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
