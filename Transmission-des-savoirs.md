@@ -14,7 +14,9 @@ Pour la transmission de connaissances  nous assistons à une montée en compéte
     • Wiki pour les ateliers, les réparations, les créations.
     • Formation interne des membres
 
-Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique ( en coordination avec RCP5 repair café Paris ) 
+Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique 
+
+Gilles participe aux formations RCP5 repair café Paris
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ab708bff-3f6f-4593-bde8-4835e4f08580)
 
