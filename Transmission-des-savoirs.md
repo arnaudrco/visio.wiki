@@ -15,7 +15,7 @@ Pour la transmission de connaissances  nous assistons à une montée en compéte
 Pour la formation interne, nous proposons des thématiques sur l’affûtage, l’électronique, les batteries, secourisme,sécurité électrique ( en coordination avec RCP5 repair café Paris ) ..
 
 Pages connexes
-* [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki)
+* [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois) dans le wiki [Proto](https://github.com/arnaudrco/exemples/wiki/Proto-204)
 * [Atelier numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
