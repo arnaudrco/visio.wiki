@@ -5,6 +5,6 @@ Axes de développement
 * transmission des savoirs / académie 
 * ouverture d'autres repair cafés : Palaiseau, Massy, Gometz
 * projets  [LOW TECH](https://github.com/arnaudrco/visio/wiki/Low-Tech) ( four, BBQ...), solaire, éolien 
-* SIOM, stockage verre ( Jean )
-* Ateliers, Ludothèque...
+* projet  [ SIOM](https://github.com/arnaudrco/exemples/wiki/SIOM), stockage verre ( Jean )
+* [ Ateliers participatifs](   https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration), [ Ludothèque](  https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)...
 * Formations internes électricité, secourisme, batterie
