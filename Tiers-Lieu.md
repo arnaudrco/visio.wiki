@@ -2,8 +2,17 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ca855df8-329f-4d4c-ae10-e092e97db0c0)
 
-Repair Café Orsay a 1 an - un bilan très satisfaisant
+## Repair Café Orsay a 1 an - un bilan très satisfaisant
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/30b9b946-88e4-47c5-b7d1-6d61616e3ff0)
 
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/03a08313-0251-406b-a9dc-434688029b97)
+
+## Un lieu ouvert convivial pour faire rencontrer les initiatives et talents individuels
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a40dce90-d039-4c43-9338-cd887e3b44e1)
+
+## aperçu
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d6e0739d-f433-4b97-9ea4-71f33bed919f)
