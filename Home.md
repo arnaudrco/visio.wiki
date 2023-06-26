@@ -4,6 +4,8 @@
 Sommaire:
 
 1. [Visio 2021](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Stratégie](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
