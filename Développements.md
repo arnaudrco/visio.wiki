@@ -4,7 +4,7 @@ Axes de développement
 * engagement volontaire étudiant : Uni-Cité, engagement civique HEC
 * transmission des savoirs / académie 
 * ouverture d'autres repair cafés : Palaiseau, Massy, Gometz
-* projets LOW TECH ( four, BBQ...), solaire, éolien 
+* projets  [LOW TECH](https://github.com/arnaudrco/visio/wiki/Low-Tech) ( four, BBQ...), solaire, éolien 
 * SIOM, stockage verre ( Jean )
 * Ateliers, Ludothèque...
 * Formations internes électricité, secourisme, batterie
