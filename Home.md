@@ -4,10 +4,10 @@
 Sommaire:
 
 *  [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
 1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 *  [Visio 2021](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
 1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
