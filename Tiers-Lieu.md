@@ -1,4 +1,4 @@
-
+Présentation Tiers Lieu présentée en AG après la première année de mise en route du Repair café Orsay [ici](https://github.com/arnaudrco/visio/blob/main/strat%C3%A9gie.pptx)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ca855df8-329f-4d4c-ae10-e092e97db0c0)
 
