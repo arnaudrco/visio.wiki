@@ -1,6 +1,6 @@
 Axes de développement
 
-* visio/communication : faire des vidéos, des présentations 
+* visio/communication : [ vidéos](https://github.com/arnaudrco/visio/wiki/Video) 
 * engagement volontaire étudiant : Uni-Cité, engagement civique HEC
 * [transmission des savoirs]( https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)/ académie 
 * ouverture d'autres repair cafés : Palaiseau, Massy, Gometz
