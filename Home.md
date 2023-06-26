@@ -3,17 +3,17 @@
 
 Sommaire:
 
-1. [Visio 2021](https://github.com/arnaudrco/visio/wiki/Visio)
-*  [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
-* [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
-1. [Stratégie](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
-*  [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
-*  [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
-*  [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-*  [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-1. [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
-1. [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
+*  [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+*  [Visio 2021](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
+1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
