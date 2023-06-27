@@ -55,10 +55,10 @@ Françoise ( sympathisante )
 * orsay en transistion
 
 ## sponsors
-ville d'orsay
-paris-saclay
-siom
-MJC
+* ville d'orsay
+* paris-saclay
+* siom
+* MJC
 
 ## engagement civique
 * uni-cité
