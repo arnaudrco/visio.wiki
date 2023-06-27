@@ -5,7 +5,7 @@ Sommaire:
 
 *  [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
-1. [Organigrammes](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
 1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
 1. [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
