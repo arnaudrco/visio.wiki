@@ -14,6 +14,7 @@ Communication
 
 ## adhérents
 
+Les adhérents sont des bénévoles. Tous les projets sont portés par des bénévoles. La cotisation est de 5€ pour une année scolaire de septembre à septembre de l'année suivante.
 
 ## bureau
 
@@ -24,17 +25,34 @@ Jean Sellenart : président de l'association
 
 
 ## bureau élargi
-bureau  
-Patrick 
-Etienne
-Sylvain
-Arnaud B.
 
-## sympathisants
+* Patrick 
+* Etienne
+* Sylvain
+* Arnaud B.
+
+## responsables de projets
+
+### séances PROTO 204
+
+José Hercé - 06 79 89 01 93
+Maxime Mavridis - 06 71 34 25 41
+
+### SIOM
+
+Marianne
+
+### Atelier textile
+
+Arnaud
+Ghislaine
+Georges
+Françoise ( sympathisante )
+
 
 ## associations en collaboration
-mdb
-orsay en transistion
+* mdb
+* orsay en transistion
 
 ## sponsors
 ville d'orsay
@@ -43,8 +61,8 @@ siom
 MJC
 
 ## engagement civique
-uni-cité
-impact campus
+* uni-cité
+* impact campus
 
-##  repair café
+
 
