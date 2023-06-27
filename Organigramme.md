@@ -55,6 +55,8 @@ Françoise ( sympathisante )
 * orsay en transistion
 
 ## sponsors
+![image](https://github.com/arnaudrco/visio/assets/90700891/8393a772-c220-49e5-acdc-52d1a4375777)
+
 * ville d'orsay
 * paris-saclay
 * siom
