@@ -28,11 +28,12 @@ Jean Sellenart : président de l'association
 
 ## bureau élargi
 
-* Patrick 
-* Etienne
-* Sylvain
 * Arnaud B.
+* Etienne
+* Patrick 
 * Philippe 
+* Sylvain
+
 
 ## responsables de projets
 
