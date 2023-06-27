@@ -49,7 +49,7 @@ Maxime Mavridis - 06 71 34 25 41
 
 ### SIOM
 
-Marianne
+Marianne marianne-herve.moutarde@laposte.net
 
 ### Atelier textile
 
