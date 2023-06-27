@@ -32,8 +32,14 @@ Jean Sellenart : président de l'association
 * Etienne
 * Sylvain
 * Arnaud B.
+* Philippe 
 
 ## responsables de projets
+
+### Atelier numérique
+
+Philippe philippe.caux@gmail.com
+Arnaud arnaud@repaircafe-orsay.org
 
 ### séances PROTO 204
 
@@ -46,7 +52,7 @@ Marianne
 
 ### Atelier textile
 
-Arnaud
+Arnaud 
 Ghislaine
 Georges
 Françoise ( sympathisante )
