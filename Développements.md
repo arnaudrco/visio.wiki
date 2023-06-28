@@ -8,3 +8,7 @@ Axes de développement
 * projet  [ SIOM](https://github.com/arnaudrco/exemples/wiki/SIOM), stockage verre ( Jean )
 * [ Ateliers participatifs](   https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration), [ Ludothèque](  https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)...
 * [ Formations internes électricité ](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique), secourisme, batterie
+
+Planche ( José )
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/702cff77-1f9f-4e54-8bee-c35100d1b186)
