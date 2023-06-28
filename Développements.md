@@ -1,3 +1,5 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
 Au début, je voulais faire une cartographie des compétences des bénévoles. Mais comme le dit Maxime les gens n'ont qu'a venir au repair café et discuter avec nous ! Maxime m'a toujours étonné par sa capacité à tout faire, même des soudures impossibles et je n'aurais jamais fini de lister toutes ses compétences. Nous avons commencé avec José et Roland à capitaliser tous nos projets et à imaginer tous les développements futurs. Vaste projet !
 
 
