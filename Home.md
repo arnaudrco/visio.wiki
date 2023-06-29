@@ -18,6 +18,49 @@ Nous sommes ouverts au montage de nouveaux projets. Les multiples projets de l'a
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
+# Jetez, pas question !
+
+Le Repair Café d’Orsay fait partie d’un réseau de 2000 associations dans le monde dont l’idée est d’introduire le réflexe de réparer des objets dans la vie quotidienne, réduisant ainsi les déchets et promouvant une consommation plus responsable. Les Repair Cafés sont aussi des espaces de rencontres conviviaux où autour d’un café, les bénévoles partagent passion et savoir-faire avec les visiteurs en essayant ensemble de donner une seconde vie à tout type d’objets du quotidien et de transmettre des techniques.
+
+## actions 
+
+Grande journée de réparation sur le site du marché d’Orsay, et au marché d’hiver de Montdétour
+Animation d’atelier de réparation au CROUS
+Participation à l’éco-ballade organisée par la ville d’Orsay
+Création d’un atelier de réparation hebdomadaire au sein de l’université Paris Saclay – ouvert aux étudiants
+Animation d’Atelier à Palaiseau, à Boulogne Billancourt, à Montpellier
+Animation d’atelier de réparation au Leroy Merlin de Massy
+Animation d’atelier à Festisol, atelier le numérique vert, 
+Réparation de jouets, d'ordinateurs, d'appareils pour les redonner
+
+
+## profils recherchons nous ?
+
+Des réparateurs, des communicants, des personnes accueillantes 
+
+Le Repair Café d’Orsay cherche des habitants avec des compétences différentes pour être présents comme experts en réparation pendant les réunions des Repair Cafés. Nous allons monter aussi un atelier de soudure dans les locaux de la faculté d’Orsay au Proto204.
+
+Nous cherchons des gens compétents en vêtements/textile, vélos, appareils électriques, meubles/objets en bois. Et qui aiment partager leurs connaissances avec leurs voisins de quartier.
+
+D’ autre part nous cherchons des gens qui, pendant les réunions, peuvent tenir l’accueil. Cette personne préparera le thé, le café, elle accueillera les visiteurs et sera le point de contact autant pour les visiteurs que pour les réparateurs du Repair Café.
+
+Nous cherchons aussi des personnes qui ont une habileté pour les ordinateurs et pour internet ! Nous cherchons quelqu’un qui pourra entretenir notre site web et qui pourra, par exemple, rendre visible le Repair Café d’Orsay sur Facebook et Twitter.
+
+
+## solidarité entraide, Repair Café Orsay 
+
+réparer les objets et les aider vivants
+
+Que faire d'un grille-pain qui ne marche plus ? D'une bicyclette dont la roue frotte ? Ou d'un pull mité ou bien une chaise pas très stable, Les jeter ? Pas question ! Le Repair Café d'Orsay va essayer de réparer cet objet. Et souvent, il y parvient.  Ainsi, plusieurs réparateurs bénévoles sont là pour vous aider à remettre en état tout ce que vous avez à réparer. Outils et matériel sont également disponibles sur place. On apporte donc au Repair Café les toutes sortes d'articles  défectueux : grille-pains, lampes, sèche-cheveux, vêtements, vélos, jouets, vaisselle,... tout ce qui ne marche plus est bienvenu, et aura peut-être la chance d'une seconde vie. Les experts du Repair Café ont presque toujours la main heureuse.
+
+En préconisant la réparation, nous voulons contribuer à réduire les montagnes de déchets. Mieux vaut réparer que recycler ! C'est urgent pensent toust les réparatrices et réparateurs de notre association. Nous autres occidentaux, devenus « riches », jetons trop. Nous avons malheureusement appris à jeter puis à « recycler » ces objets à peine abîmé et qui serait parfaitement de nouveau utilisables après une simple petite réparation. Mais pour nombre d'entre-nous, réparer n'est plus chose normale.
+
+Au Repair Café, nous voulons changer la donne !
+
+Cet endroit se veut aussi être un lieu de rencontre où l'on boit naturellement un café et où les habitants de proximité apprennent à se connaître différemment. Ils découvrent que, près de chez eux, connaissances pratiques et expertise ne manquent pas. Réparer un vélo, un lecteur de CD ou un pantalon avec l'aide d'un voisin ou d'une voisine qu'on ne connaissait pas jusqu'alors change notre regard sur cette personne. Dans notre environnement quotidien, réparer ensemble, peut créer des contacts nouveaux et sympathiques.
+
+De plus, réparer ne permet pas seulement d'économiser de l'argent, mais aussi de précieuses matières premières, et contribue ainsi à réduire les émissions de gaz à effet de serre. Le Repair Café est une expérience ludique et gratifiante de la réparation, qui s'avère souvent très simple. Venez-nous rencontrer à Orsay pour nous prêter votre main-forte de réparatrices ou de réparateurs dans le cadre du bénévolat ou venez avec vos objets à réparer ensemble. A Orsay, nous sommes à la Maison des Muses , 7bis Avenue Saint-Laurent à cotécôté de la Maison des Associations.
+
 # Nouveaux développements
 
  nous avons recruté beaucoup de bénévoles avec succès et nous avons aussi de plus en plus de clients : il faut préparer la montée en compétence des bénévoles , gérer les nouveaux clients , prévoir de nouveaux repair cafés ...
