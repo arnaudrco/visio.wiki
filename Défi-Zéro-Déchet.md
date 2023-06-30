@@ -1,6 +1,47 @@
 
 https://www.repaircafe-orsay.org/defi-zero-dechet/
 
-https://www.repaircafe-orsay.org/zero-dechet-batteries/
+# Défi Zéro Déchet 2024
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c70af4fc-3356-485e-b1cc-218b732dd391)
+
+# Archive Zéro Déchet 
+
+https://www.repaircafe-orsay.org/defi-zero-dechet/
+
+https://www.repaircafe-orsay.org/zero-dechet-batteries/
+
+##  dossier de préparation 2021
+
+Voici mes notes en vrac par rapport à l’organisation pratique de la journée. Sur cette feuille excel partagée, merci de remplir là où vous pouvez aider qu’on puisse collaborativement se préparer 
+
+Les horaires sont 10h-17h - il faudra prévoir d’arriver vers 9h30 pour l’installation.
+
+Nous avons 10 tables/20 chaises de la mairie qui seront normalement sur place et 2*2 prises de courant. Nous serons à l’extérieur mais à l’abri de la pluie potentielle.
+
+=> il faut prévoir 4 grandes rallonges + 4 blocs multiprises
+
+Pour la partie inscription et parcours visiteur - nous fonctionnerons "à l’ancienne" avec des fiches/étiquettes auto-collantes pour ne pas prendre de risque, d’autant plus qu'il faudra qu’on soit rigoureux sur le parcours visiteur - d’autant plus qu’on ait censé faire la vérification du passe sanitaire à l’accueil.
+
+=> 150 feuilles d’inscription, Étiquettes autocollantes, Téléphone avec Application Covid Vérif
+=> scotch/corde/feuilles blanches/feutres
+=> Sur la table d’accueil - nous reprendrons aussi les feuilles de présentation du Repair Café présentées à la journée des associations.
+
+Sur les objets - le thème est électroménager - on verra en fonction de l’affluence si on élargit ou non le périmètre. Aussi - des contacts que nous avons eu dimanche dernier, il risque d’y avoir des gens qui apportent du matériel à ne pas réparer juste pour les pièces - à voir sur place la stratégie de démonter le plus possible ou à stocker et démonter sur demande. À la fin de la journée, il faudra prévoir des voitures sur place pour débarrasser les restantes. 
+
+=> 2-3 Voitures sur le parking 
+
+Aussi j’aimerais profiter de cet événement pour reprendre la partie « Café » des repair-café - la mairie nous prête des Thermos, et je pensais les remplir à l’avance + avoir une cafetière sur place pour remplir au fur et à mesure.
+
+=> Je n’ai pas de cafetière traditionnelle et Patrick dit que celle du local est irréparable (¡Le comble!) - si quelqu’un peut en prêter une, je pourrai préparer le café samedi matin
+=> Aussi, je pensais faire des petits gâteaux vendredi après-midi - mais je veux bien aussi de l’aide ici - si on vise une centaine de visiteur (ce qu’on avait eu à la première séance), il faudrait prévoir 100-150 petits gâteaux
+
+Si nous avons beaucoup d’affluence comme à la toute première séance, il faudra prévoir des casse-croûtes pour le déjeuner...
+
+=> Bien sûr il nous faut les outils. Essayez de prévoir le plus large possible. 
+=> Il faudrait que quelqu’un avec voiture puisse passer au local le matin prendre le matériel - de mon côté j’emporterai mes stocks de composants électroniques divers + poste de soudage.
+
+Enfin en communication - nous avons normalement distribué tous les flyers, il y a des affiches un peu partout à Orsay - j’enverrai un tweet et un mail sur la mailing liste demain. Si vous avez des contacts mairie des villes autour/association - n’hésitez pas à envoyer un email en demandant eux-même relayer sur leurs listes - le plus simple est de faire référence à https://www.repaircafe-orsay.org/defi-zero-dechet/.
+
+
+
