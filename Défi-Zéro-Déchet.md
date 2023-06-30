@@ -1,17 +1,22 @@
-
-https://www.repaircafe-orsay.org/defi-zero-dechet/
-
 # Défi Zéro Déchet 2024
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c70af4fc-3356-485e-b1cc-218b732dd391)
 
-# Archive Zéro Déchet 
+# Archive Zéro Déchet 2021
+
+Le Repair Café vous propose de participer à une expérience inédite et collaborative zéro-déchet autour des petits appareils ménagers
+
+Nous vous invitons en effet à pousser le concept de recyclage jusqu’au bout : apportez des objets défectueux ou que vous n’utilisez plus (bouilloire, grille-pain, mixeur…)
+
+Les bénévoles de l’association seront là pour vous aider à les réparer. Au Repair café, l’an dernier, plus de 75% des objets reçus sont repartis réparés ! Si la réparation n’est pas possible ou trop compliquée, les objets pourront être transformés en pièces détachées pour en réparer d’autres. À la fin de la journée, les bénévoles procèderont au démontage de ce qui restera pour récupérer les précieuses matières premières qui les composent : plastique, métaux, composants électroniques.
+
+Un atelier artistique se penchera de son côté sur la création d’une oeuvre originale avec les pièces défectueuses… L’objectif sera de tendre vers le 0 déchet électroménager et de quantifier le résidu minimal qui devra partir dans le circuit de recyclage traditionnel.
 
 https://www.repaircafe-orsay.org/defi-zero-dechet/
 
 https://www.repaircafe-orsay.org/zero-dechet-batteries/
 
-##  dossier de préparation 2021
+##  dossier de préparation 
 
 Voici mes notes en vrac par rapport à l’organisation pratique de la journée. Sur cette feuille excel partagée, merci de remplir là où vous pouvez aider qu’on puisse collaborativement se préparer 
 
