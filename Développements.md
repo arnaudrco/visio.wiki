@@ -20,7 +20,7 @@ Planche ( José )
 
 Organigramme [ici](https://github.com/arnaudrco/visio/wiki/Organigramme)
 
-<head><meta http-equiv="Content-Type" content="text/html; charset=utf-8" /><title></title></head><body><p style="margin-left:-63.800000000000004pt;margin-right:49.650000000000006pt;margin-top:0pt;margin-bottom:8pt;border:none;border-left:none;border-top:none;border-right:none;border-bottom:none;mso-border-between:none"><span style="font-family:'Calibri';font-size:8pt;color:#000000;mso-style-textfill-fill-color:#000000"><img style="max-width:100%;" width="717" height="573" src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAs0AAAI9CAYAAADB3UWYAAAABmJLR0QA/wD/AP+gvaeTAAAACXBI
+</head><body><p style="margin-left:-63.800000000000004pt;margin-right:49.650000000000006pt;margin-top:0pt;margin-bottom:8pt;border:none;border-left:none;border-top:none;border-right:none;border-bottom:none;mso-border-between:none"><span style="font-family:'Calibri';font-size:8pt;color:#000000;mso-style-textfill-fill-color:#000000"><img style="max-width:100%;" width="717" height="573" src="data:image/png;base64, iVBORw0KGgoAAAANSUhEUgAAAs0AAAI9CAYAAADB3UWYAAAABmJLR0QA/wD/AP+gvaeTAAAACXBI
 WXMAAA7EAAAOxAGVKw4bAAAgAElEQVR4nOzdeVSU1RsH8OednX1YZZN90dI0lRCtXHJJA1fAjVRE
 jVRAwZXKzFREUQSFEkE0UAQSXApNc03FfmFo4gIMi4gbCAzIOjPM+/vDIBFcUIY7MzyfczhHZt73
 3i9DMQ+Xu1A0TQNCCCH5MHPmzN+dnJwGczgc0lGIys3NZRgaGq5fvHjxWtJZEEIIAIBFOgBCCKEW
