@@ -17,3 +17,5 @@ Axes de développement
 Planche ( José )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/702cff77-1f9f-4e54-8bee-c35100d1b186)
+
+Organigramme [ici](https://github.com/arnaudrco/visio/wiki/Organigramme)
