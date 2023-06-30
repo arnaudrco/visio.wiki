@@ -16,6 +16,8 @@ https://www.repaircafe-orsay.org/defi-zero-dechet/
 
 https://www.repaircafe-orsay.org/zero-dechet-batteries/
 
+https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet
+
 ##  dossier de préparation 
 
 Voici mes notes en vrac par rapport à l’organisation pratique de la journée. Sur cette feuille excel partagée, merci de remplir là où vous pouvez aider qu’on puisse collaborativement se préparer 
