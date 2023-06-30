@@ -5,6 +5,11 @@
 
 Blaise Pascal, mathématicien, physicien et philosophe, est cité par Cédric Villani comme un entrepreneur de la Low Tech, créateur de la première ligne de bus avec correspondance avec un carrosse à 5 sols pour relier la porte St Antoine au Palais du Luxembourg 
 
+construction d'une éolienne verticale de ville avec des matériaux de récupération [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b3acb0eb-8729-4c13-a189-93ec709faf85)
+
+
 Voici un véhicule low tech très performant : très faible consommation d'eau et alimentation en cours de randonnée possible
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d574bab6-697a-4b5d-9e4f-869179c77af6)
