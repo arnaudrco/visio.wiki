@@ -68,14 +68,14 @@ Au Repair Café, nous voulons changer la donne !
 
 Cet endroit se veut aussi être un lieu de rencontre où l'on boit naturellement un café et où les habitants de proximité apprennent à se connaître différemment. Ils découvrent que, près de chez eux, connaissances pratiques et expertise ne manquent pas. Réparer un vélo, un lecteur de CD ou un pantalon avec l'aide d'un voisin ou d'une voisine qu'on ne connaissait pas jusqu'alors change notre regard sur cette personne. Dans notre environnement quotidien, réparer ensemble, peut créer des contacts nouveaux et sympathiques.
 
-De plus, réparer ne permet pas seulement d'économiser de l'argent, mais aussi de précieuses matières premières, et contribue ainsi à réduire les émissions de gaz à effet de serre. Le Repair Café est une expérience ludique et gratifiante de la réparation, qui s'avère souvent très simple. Venez-nous rencontrer à Orsay pour nous prêter votre main-forte de réparatrices ou de réparateurs dans le cadre du bénévolat ou venez avec vos objets à réparer ensemble. A Orsay, nous sommes à la Maison des Muses , 7bis Avenue Saint-Laurent à cotécôté de la Maison des Associations.
+De plus, réparer ne permet pas seulement d'économiser de l'argent, mais aussi de précieuses matières premières, et contribue ainsi à réduire les émissions de gaz à effet de serre. Le Repair Café est une expérience ludique et gratifiante de la réparation, qui s'avère souvent très simple. Venez-nous rencontrer à Orsay pour nous prêter votre main-forte de réparatrices ou de réparateurs dans le cadre du bénévolat ou venez avec vos objets à réparer ensemble. A Orsay, nous sommes à la Maison des Muses , 7bis Avenue Saint-Laurent à coté de la Maison des Associations.
 
 # Nouveaux développements
 
  nous avons recruté beaucoup de bénévoles avec succès et nous avons aussi de plus en plus de clients : il faut préparer la montée en compétence des bénévoles , gérer les nouveaux clients , prévoir de nouveaux repair cafés ...
 
 comment avons nous procédé ? d'abord avec le repair café historiquement
-créé par Jean, Patrick et Agathe autour des 4 objectifs des statuts ;
+créé par Jean, Patrick et Agathe autour des 4 objectifs des [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf);
 nous avons ensuite travaillé sur un repair café "plus", avec le repair
 confit pendant le confinement, la création de l'atelier numérique,
 l'ajout du Proto 204, le SIOM, les extensions à Massy, Palaiseau,
