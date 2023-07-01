@@ -25,7 +25,7 @@ l’environnement est une préoccupation majeure se confrontant à un sentiment 
 Quentin quentin.do@gmail.com
 Marc moutarde.marc@gmail.com
 
-https://github.com/arnaudrco/visio/wiki/Organigramme
+Contacts [ici]( https://github.com/arnaudrco/visio/wiki/Organigramme)
 
 # Jetez, pas question !
 
