@@ -75,4 +75,7 @@ Françoise ( sympathisante )
 * uni-cité
 * impact campus
 
+moutarde.marc@gmail.com
+quentin.do@gmail.com
+
 Archives des visios [ici](https://github.com/arnaudrco/visio/wiki)
