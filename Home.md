@@ -18,6 +18,15 @@ Nous sommes ouverts au montage de nouveaux projets. Les multiples projets de l'a
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
+# engagement citoyen
+
+l’environnement est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l'ADEME. Certains recherchent un engagement citoyen ; José, Maxime, et les étudiants Quentin et Marc vous accueillent : participer comme bénévoles pour effectuer des missions au repair café Orsay ! 
+
+Quentin quentin.do@gmail.com
+Marc moutarde.marc@gmail.com
+
+
+
 # Jetez, pas question !
 
 Le Repair Café d’Orsay fait partie d’un réseau de 2000 associations dans le monde dont l’idée est d’introduire le réflexe de réparer des objets dans la vie quotidienne, réduisant ainsi les déchets et promouvant une consommation plus responsable. Les Repair Cafés sont aussi des espaces de rencontres conviviaux où autour d’un café, les bénévoles partagent passion et savoir-faire avec les visiteurs en essayant ensemble de donner une seconde vie à tout type d’objets du quotidien et de transmettre des techniques.
