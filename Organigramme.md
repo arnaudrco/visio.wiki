@@ -39,8 +39,8 @@ Jean Sellenart : président de l'association
 
 ### Atelier numérique
 
-Philippe philippe.caux@gmail.com
 Arnaud arnaud@repaircafe-orsay.org
+Philippe philippe.caux@gmail.com
 
 ### séances PROTO 204
 
