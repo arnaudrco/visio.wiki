@@ -21,7 +21,7 @@ Les adhérents sont des bénévoles. Tous les projets sont portés par les bén�
 ## bureau
 
 Marianne Moutarde : secrétaire de l’association 
-Arnaud Reichart : vice-président de l’association
+Arnaud Reichart : vice-président de l’association 07 82 60 65 27
 Bertrand Reyss : trésorier de l’association
 Jean Sellenart : président de l'association
 
@@ -29,7 +29,7 @@ Jean Sellenart : président de l'association
 ## bureau élargi
 
 * Arnaud B.
-* Etienne
+* Etienne 
 * Patrick 
 * Philippe 
 * Sylvain
@@ -41,6 +41,10 @@ Jean Sellenart : président de l'association
 
 Arnaud arnaud@repaircafe-orsay.org
 Philippe philippe.caux@gmail.com
+
+## banc de prototypage
+
+Etienne etienne@repaircafe-orsay.org
 
 ### séances PROTO 204
 
