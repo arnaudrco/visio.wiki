@@ -57,9 +57,8 @@ Marianne marianne-herve.moutarde@laposte.net
 
 ### Atelier textile
 
-Arnaud 
-Ghislaine
-Georges
+Arnaud arnaud@repaircafe-orsay.org
+Ghislaine et Georges  ghg.audi@gmail.com
 Françoise ( sympathisante )
 
 
