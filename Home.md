@@ -80,7 +80,7 @@ créé par Jean, Patrick et Agathe autour des objectifs décrits dans les [statu
 nous avons ensuite travaillé sur un repair café "plus", avec le repair
 confit pendant le confinement, la création de l'a des objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf);telier numérique,
 l'ajout du Proto 204, le SIOM, les extensions à Massy, Palaiseau,
-Boulogne ..
+Boulogne, [GOMETZ-LE-CHATEL](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL) ...
 
 
 [Animation avec audio](https://user-images.githubusercontent.com/90700891/159453511-cbb73408-28be-446e-a57d-40171141b97b.mp4)
