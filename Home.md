@@ -22,6 +22,12 @@ Nous sommes ouverts au montage de nouveaux projets. Les multiples projets de l'a
 
 l’environnement est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' [ADEME](https://presse.ademe.fr/2023/06/les-jeunes-de-15-a-25-ans-et-la-crise-environnementale-une-preoccupation-qui-se-traduit-encore-timidement-dans-les-comportements.html?utm_campaign=Newsletter_ADEME_ACTUS_359&utm_source=Connect&utm_medium=email). Certains recherchent un engagement citoyen ; José, Maxime, et les étudiants Quentin quentin.do@gmail.com et Marc moutarde.marc@gmail.com vous accueillent : participer comme bénévoles pour effectuer des missions au repair café Orsay ! Contacts pour les missions [ici]( https://github.com/arnaudrco/visio/wiki/Organigramme)  
 
+Objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+* promouvoir une consommation responsable
+* proposer un espace convivial d'échange
+* réparer bénévolement 
+* transmettre aux utilisateurs un savoir-faire 
+
 # Jetez, pas question !
 
 Le Repair Café d’Orsay fait partie d’un réseau de 2000 associations dans le monde dont l’idée est d’introduire le réflexe de réparer des objets dans la vie quotidienne, réduisant ainsi les déchets et promouvant une consommation plus responsable. Les Repair Cafés sont aussi des espaces de rencontres conviviaux où autour d’un café, les bénévoles partagent passion et savoir-faire avec les visiteurs en essayant ensemble de donner une seconde vie à tout type d’objets du quotidien et de transmettre des techniques.
@@ -63,16 +69,16 @@ Au Repair Café, nous voulons changer la donne !
 
 Cet endroit se veut aussi être un lieu de rencontre où l'on boit naturellement un café et où les habitants de proximité apprennent à se connaître différemment. Ils découvrent que, près de chez eux, connaissances pratiques et expertise ne manquent pas. Réparer un vélo, un lecteur de CD ou un pantalon avec l'aide d'un voisin ou d'une voisine qu'on ne connaissait pas jusqu'alors change notre regard sur cette personne. Dans notre environnement quotidien, réparer ensemble, peut créer des contacts nouveaux et sympathiques.
 
-De plus, réparer ne permet pas seulement d'économiser de l'argent, mais aussi de précieuses matières premières, et contribue ainsi à réduire les émissions de gaz à effet de serre. Le Repair Café est une expérience ludique et gratifiante de la réparation, qui s'avère souvent très simple. Venez-nous rencontrer à Orsay pour nous prêter votre main-forte de réparatrices ou de réparateurs dans le cadre du bénévolat ou venez avec vos objets à réparer ensemble. A Orsay, nous sommes à la Maison des Muses , 7bis Avenue Saint-Laurent à coté de la Maison des Associations.
+De plus, réparer ne permet pas seulement d'économiser des objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf); de l'argent, mais aussi de précieuses matières premières, et contribue ainsi à réduire les émissions de gaz à effet de serre. Le Repair Café est une expérience ludique et gratifiante de la réparation, qui s'avère souvent très simple. Venez-nous rencontrer à Orsay pour nous prêter votre main-forte de réparatrices ou de réparateurs dans le cadre du bénévolat ou venez avec vos objets à réparer ensemble. A Orsay, nous sommes à la Maison des Muses , 7bis Avenue Saint-Laurent à coté de la Maison des Associations.
 
 # Nouveaux développements
 
  nous avons recruté beaucoup de bénévoles avec succès et nous avons aussi de plus en plus de clients : il faut préparer la montée en compétence des bénévoles , gérer les nouveaux clients , prévoir de nouveaux repair cafés ...
 
 comment avons nous procédé ? d'abord avec le repair café historiquement
-créé par Jean, Patrick et Agathe autour des 4 objectifs des [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf);
+créé par Jean, Patrick et Agathe autour des objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf);
 nous avons ensuite travaillé sur un repair café "plus", avec le repair
-confit pendant le confinement, la création de l'atelier numérique,
+confit pendant le confinement, la création de l'a des objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf);telier numérique,
 l'ajout du Proto 204, le SIOM, les extensions à Massy, Palaiseau,
 Boulogne ..
 
