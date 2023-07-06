@@ -4,7 +4,10 @@
 
 https://github.com/arnaudrco/visio/assets/90700891/0755f8a0-def7-4e87-82e1-b19b1d1d1b25
 
-https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
+Des élèves ont participé à une séance au Proto pour progresser sur leur sujet aux Olympiades de Physique. Dans les sujets : un dispositif de détection et de tri de canettes métalliques ou non en s'inspirant des détecteurs de métaux des chercheurs d'or ! Un détecteur de choc pour transporter des oeufs sans les casser en utilisant les [capteurs](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/028e9ce2-fe5d-4971-8f16-7c033241de8e)
+
 
 # dispositifs de soutien et d'accompagnement aux actions sciences-société
 
