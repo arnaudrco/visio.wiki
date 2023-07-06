@@ -11,4 +11,8 @@ Des élèves ont participé à une séance au Proto pour progresser sur leur suj
 
 # dispositifs de soutien et d'accompagnement aux actions sciences-société
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/6ed5960a-7f28-47ea-bb76-f248e4317b3d)
+
+Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
+
 impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab 
