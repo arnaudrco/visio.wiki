@@ -43,7 +43,7 @@ obsolescence des objets du quotidien comme les imprimantes, les batteries, les s
 # références
 
 ## Jean-Marc Jancovici
-https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires
+tirer le maximum de pas grand chose, et c'est le meilleur défi pour un ingénieur ...
 Faire avec peu de moyens
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e53ee551-e6c8-4302-b015-b95b58ac94fa)
