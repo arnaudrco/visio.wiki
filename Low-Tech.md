@@ -43,7 +43,7 @@ obsolescence des objets du quotidien comme les imprimantes, les batteries, les s
 # références
 
 ## Jean-Marc Jancovici
-
+https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires
 Faire avec peu de moyens
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e53ee551-e6c8-4302-b015-b95b58ac94fa)
@@ -86,6 +86,7 @@ Pages connexes
 * [Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
 * [Poulailler](https://github.com/arnaudrco/exemples/wiki/Poulailler)
 * [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
 
 [Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
