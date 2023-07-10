@@ -42,7 +42,17 @@ obsolescence des objets du quotidien comme les imprimantes, les batteries, les s
 
 # références
 
-Timothée Parrique ralentir ou périr
+## Jean-Marc Jancovici
+
+Faire avec peu de moyens
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/e53ee551-e6c8-4302-b015-b95b58ac94fa)
+
+Comprendre les low tech en 7 questions https://anticiper.org/transition/quel-metier-compatible-transition.php
+
+"Selon le rapport “Pour une sobriété numérique” du think tank The Shift Project, le numérique est responsable de 3 à 4% de la dépense énergétique mondiale, un chiffre qui progresse de 9% par an. Depuis 2013, les émissions de CO2 ont augmenté d'environ 450 millions de tonnes. “Je pense qu’il y a un grand scepticisme face aux promesses de résoudre tout par les technologies high tech. Alors que la réalité est tout autre et que la planète continue à se dégrader”, termine Philippe Bihouix. Les low tech représentent des innovations sous un autre angle, où sans forcément revenir à l’âge du néolithique, elle promeuvent la résilience et la sobriété."
+
+## Timothée Parrique ralentir ou périr
 
 Ralentir ou périr: L'économie de la décroissance
 
