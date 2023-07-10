@@ -21,3 +21,11 @@ Des élèves ont participé à une séance au Proto pour progresser sur leur suj
 Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
 
 impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab 
+
+# GIEC
+
+pour mémoire les codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay
+  [ici](https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures/blob/main/Plotting_code_and_data/Fig9_07_zonal_temp_transects/Fig9_07_zonal_temp_transects.png )
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/df0ab930-1eb3-4fec-884b-29afb0e1e13c)
+
