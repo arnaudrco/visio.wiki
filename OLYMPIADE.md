@@ -29,3 +29,4 @@ pour mémoire les codes utilisés par le GIEC présentés le 10 juillet 2023 à 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/df0ab930-1eb3-4fec-884b-29afb0e1e13c)
 
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
