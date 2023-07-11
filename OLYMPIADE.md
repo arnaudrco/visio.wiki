@@ -33,7 +33,7 @@ les codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay s
 
 ## atlas interactif
 
-https://interactive-atlas.ipcc.ch/
+L'atlas interactif du GIEC montre l’avenir de la planète [ici](https://interactive-atlas.ipcc.ch/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/fe1f2a3b-26f1-448e-b75e-38c720c24a7c)
 
