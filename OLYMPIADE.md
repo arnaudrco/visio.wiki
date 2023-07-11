@@ -25,6 +25,7 @@ Des élèves ont participé à une séance au Proto pour progresser sur leur suj
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/028e9ce2-fe5d-4971-8f16-7c033241de8e)
 
+Article sur le blog https://www.repaircafe-orsay.org/preparation-aux-olympiades-de-physique/
 
 # dispositifs de soutien et d'accompagnement aux actions sciences-société
 
