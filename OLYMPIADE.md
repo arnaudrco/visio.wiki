@@ -2,7 +2,6 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/917380de-7d8f-41ce-8bd3-626c98841bc5)
 
-
 # Participation aux Olympiades 
 
 Le détecteur emet un son aigu en présence de métal
@@ -20,7 +19,9 @@ Des élèves ont participé à une séance au Proto pour progresser sur leur suj
 
 Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
 
-impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab 
+Le Repair Café Orsay a propose un projet sans demande de financement 
+
+"impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab "
 
 # transmission des savoirs du GIEC
 
