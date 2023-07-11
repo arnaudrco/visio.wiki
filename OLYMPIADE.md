@@ -22,11 +22,25 @@ Appel à projets « science avec et pour la société - SAPS 2023 » réservé a
 
 impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab 
 
-# GIEC
+# transmission des savoirs du GIEC
 
-pour mémoire les codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay
-  [ici](https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures/blob/main/Plotting_code_and_data/Fig9_07_zonal_temp_transects/Fig9_07_zonal_temp_transects.png )
+## les codes 
+
+les codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay sont disponibles sur github [ici](https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures/blob/main/Plotting_code_and_data/Fig9_07_zonal_temp_transects/Fig9_07_zonal_temp_transects.png )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/df0ab930-1eb3-4fec-884b-29afb0e1e13c)
+
+## atlas interactif
+
+https://interactive-atlas.ipcc.ch/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/fe1f2a3b-26f1-448e-b75e-38c720c24a7c)
+
+## SHIFT project
+
+Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a17232c2-5711-4980-8ff9-c054b74d70ad)
+
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
