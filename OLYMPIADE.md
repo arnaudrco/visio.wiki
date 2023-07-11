@@ -27,6 +27,8 @@ Des élèves ont participé à une séance au Proto pour progresser sur leur suj
 
 Article sur le blog https://www.repaircafe-orsay.org/preparation-aux-olympiades-de-physique/
 
+Wiki sur les mesures physiques https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures
+
 # dispositifs de soutien et d'accompagnement aux actions sciences-société
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6ed5960a-7f28-47ea-bb76-f248e4317b3d)
