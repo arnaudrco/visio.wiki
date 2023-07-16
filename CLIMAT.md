@@ -46,11 +46,11 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 
 ## CO2 et industrie
 
+Les émetteurs historiques de CO2 : émissions territoriales cumulées de CO2 depuis 1850 (en millions de tonnes) dues à la combustion d’énergies fossiles et au changement d’usage des terres. Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, Russie,  Japon, Iran, Allemagne, Corée du Sud, Arabie saoudite, Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/e5b04bd5-5332-4478-ad5d-de86168ef5aa)
+
 40% des émissions de CO2 viennent de l'industrie : ne plus jetez !
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/c1483dfc-8349-4c94-b432-ff843d174b8e)
-
-Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, Russie,  Japon, Iran, Allemagne, Corée du Sud, Arabie saoudite, Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
 
 ## Engagez vous
 
