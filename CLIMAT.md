@@ -62,11 +62,11 @@ https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 
 # transmission des savoirs au GIEC
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/991c8187-1c83-45d9-94e6-d53a103da0ee)
-
 ## le tir au canard
 
 le traitement des données statistiques est un "tir au canard" 
+![image](https://github.com/arnaudrco/visio/assets/90700891/4b8e05ad-4f92-4486-a3c7-746ef58bb900)
+
 
 La scène se déroule le 10 mars 2010 sur le plateau de « l’Objet du scandale » animé par le journaliste Guillaume Durand avec Claude Allegre et Valerie Masson-Delmotte trois mois après la COP
 
