@@ -26,10 +26,6 @@ Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il
 
 Nous rentrons dans l'ére de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, changeons nos habitude ! 
 
-## bla bla bla
-
-scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à l'entrée de la plage juste à côté. 
-
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
@@ -49,6 +45,10 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, Russie,  Japon, Iran, Allemagne, Corée du Sud, Arabie saoudite, Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
 
 ## Engagez vous
+
+## Bla bla bla
+
+scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à l'entrée de la plage juste à côté. 
 
 ### changer les usages 
 
