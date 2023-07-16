@@ -46,7 +46,7 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c1483dfc-8349-4c94-b432-ff843d174b8e)
 
-Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, la Russie, du Japon, de l'Iran, de l'Allemagne, de la Corée du Sud, de l'Arabie saoudite et de l'Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
+Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, Russie,  Japon, Iran, Allemagne, Corée du Sud, Arabie saoudite, Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
 
 ## Engagez vous
 
@@ -61,6 +61,15 @@ https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
 https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 
 # transmission des savoirs au GIEC
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/991c8187-1c83-45d9-94e6-d53a103da0ee)
+
+## le tir au canard
+
+le traitement des données statistiques est un "tir au canard" 
+
+La scène se déroule le 10 mars 2010 sur le plateau de « l’Objet du scandale » animé par le journaliste Guillaume Durand avec Claude Allegre et Valerie Masson-Delmotte trois mois après la COP
+
 
 ## les codes 
 
