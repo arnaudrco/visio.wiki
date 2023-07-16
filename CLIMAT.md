@@ -26,9 +26,9 @@ Le Repair Café Orsay a propose un projet sans demande de financement
 
 ## Climat et CO2
 
-« La Glace et le Ciel » 
+le lien entre climat et CO2 est clairement démontré 
 
-Grace au français Claude Lorius le lien entre climat et CO2 est clairement démontré 
+Lire « La Glace et le Ciel » du français Claude Lorius 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/308676d2-96c3-4921-b45a-cf6689e67dc4)
 
@@ -49,6 +49,10 @@ Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de E
 "le mode de vie des américains n'est pas négociable" George Bush 1992
 
 https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
+
+### Projets repair café Orsay
+
+https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 
 # transmission des savoirs au GIEC
 
