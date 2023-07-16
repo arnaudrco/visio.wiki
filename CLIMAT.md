@@ -26,6 +26,14 @@ Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il
 
 Nous rentrons dans l'ére de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, changeons nos habitudes ! 
 
+### réparer le climat
+
+réparer les objets contribue directement à réparer le climat. Repair Café International a calculé en 2019 que seules les 420 000 réparations réussies évitent jusqu'à 10 millions de kilos d'émissions de CO2. 
+
+### lutter contre le fatalisme des jeunes et des moins jeunes
+
+Nous rentrons dans l’ère de l'anthropocène : pouvons nous changer nos habitudes en France ? D'autres pays sont plus sobres : les argentins n'ont pas l'habitude de jeter avant d'avoir cherché à réparer. Nos parents étaient plus sobres : est-ce impossible de reprendre des bonnes habitudes : rapporter les bouteilles en verre, moins d'avion, moins de plastiques, moins de pollution numérique ...
+
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
