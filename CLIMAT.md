@@ -56,7 +56,7 @@ Les émetteurs historiques de CO2 : émissions territoriales cumulées de CO2 de
 
 ## Bla bla bla
 
-scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à l'entrée de la plage juste à côté. 
+scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à marée à l'entrée de la plage juste à côté. 
 
 ### changer les usages 
 
