@@ -28,15 +28,29 @@ Le Repair Café Orsay a propose un projet sans demande de financement
 
 « La Glace et le Ciel » 
 
-"Qui aurait pu prédire ?" Grace au français Claude Lorius le lien entre climat et CO2
+Grace au français Claude Lorius le lien entre climat et CO2 est clairement démontré 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/308676d2-96c3-4921-b45a-cf6689e67dc4)
 
+« Qui aurait pu prédire la crise climatique ? » : Emmanuel Macron lors des vœux 2023 pense qu'il a été mal compris et il assure avoir voulu délivrer « plutôt un message d'alerte écologique ». [source](https://www.lemonde.fr/politique/article/2023/01/18/qui-aurait-pu-predire-la-crise-climatique-emmanuel-macron-s-explique-sur-sa-formulation_6158306_823448.html)
 
 ## CO2 et industrie
+
+40% des émissions de CO2 viennent de l'industrie : ne plus jetez !
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c1483dfc-8349-4c94-b432-ff843d174b8e)
+
+Le classement des plus gros pollueurs en matière de CO2 en 2020 se compose de EU, la Russie, du Japon, de l'Iran, de l'Allemagne, de la Corée du Sud, de l'Arabie saoudite et de l'Indonésie. [source COP26](https://www.lemonde.fr/les-decodeurs/article/2021/11/06/cop26-visualisez-les-emissions-cumulees-de-dioxyde-de-carbone-par-pays-depuis-1850_6101202_4355770.html)
+
 ## Engagez vous
 
-# transmission des savoirs du GIEC
+### changer les usages 
+
+"le mode de vie des américains n'est pas négociable" George Bush 1992
+
+https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
+
+# transmission des savoirs au GIEC
 
 ## les codes 
 
