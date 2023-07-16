@@ -24,6 +24,12 @@ Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il
 
 "impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab "
 
+Nous rentrons dans l'ére de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, changeons nos habitude ! 
+
+## bla bla bla
+
+scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à l'entrée de la plage juste à côté. 
+
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
