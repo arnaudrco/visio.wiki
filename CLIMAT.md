@@ -49,6 +49,13 @@ Pour mémoire les 5 chantiers de 2002 [source](https://fr.m.wikipedia.org/wiki/N
 
 * Le cinquième chantier qu'identifie Jacques Chirac est celui de la gouvernance mondiale, dont il précise que le défi est de parvenir à « humaniser et maîtriser » la mondialisation. Cette gouvernance devrait selon lui reconnaître l'existence de biens publics mondiaux devant être gérés en commun, et de créer un intérêt supérieur de l'humanité, afin « d'assurer la cohérence de l'action internationale ». C'est dans ce cadre qu'il souhaite que soit créé un conseil de sécurité économique et sociale, ainsi qu'une organisation mondiale de l'environnement. Il propose que celle-ci soit dotée d'une fonction d'évaluation par ses pairs, similaire à ce mécanisme de gouvernance introduit au sein de l'OCDE. 
 
+### formation interne à la fresque du climat
+
+2 séances ont été organisées à la salle des Muses et la MJC d'Orsay en jouant à la fresque du climat [source](https://fresqueduclimat.org/wp-content/uploads/2021/10/La-Fresque-du-Climat-FR-FR-Adults-V8.1_A-IMPRIMER.pdf)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/2f20e499-ce33-416b-954a-78ad1f5af6e6)
+
+
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
