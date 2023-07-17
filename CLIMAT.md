@@ -27,13 +27,11 @@ Nous rentrons dans l’ère de l'anthropocène : pouvons nous changer nos habitu
 ![image](https://github.com/arnaudrco/visio/assets/90700891/4bdfa508-0f36-4a5b-8e81-710e2c8c1c9f)
 
 Notre maison brûle et nous regardons ailleurs [2](https://fr.m.wikipedia.org/wiki/2_septembre) [septembre](https://fr.m.wikipedia.org/wiki/Septembre_2002) [2002](https://fr.m.wikipedia.org/wiki/2002) à [Johannesburg](https://fr.m.wikipedia.org/wiki/Johannesburg)
-  https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs)
+  [source](https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs)
 
 ne jetons pas les objets, soyons attentifs à notre environnement, changeons nos habitudes
 
-pour réparer nous même, nous observons le mieux possible, et nous prenons conscience de leur fragilité, de la façon dont leur conception nous rend frugaux ou non
-
-https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs
+pour réparer nous même, nous observons le mieux possible, et nous prenons conscience de la fragilité des objets pour les faire durer plus longtemps (ou pas), de la façon dont leur conception nous rend frugaux (ou pas).
 
 ## Climat et CO2
 
