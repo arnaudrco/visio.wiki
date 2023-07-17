@@ -20,7 +20,7 @@ réparer les objets contribue directement à réparer le climat. Repair Café In
 
 ### lutter contre le fatalisme des jeunes et des moins jeunes
 
-Nous rentrons dans l’ère de l'anthropocène : pouvons nous changer nos habitudes en France ? D'autres pays sont plus sobres : les argentins n'ont pas l'habitude de jeter avant d'avoir cherché à réparer. Nos parents étaient plus sobres : est-ce impossible de reprendre des bonnes habitudes : rapporter les bouteilles en verre, moins d'avion, moins de plastiques, moins de pollution numérique ...
+Nous rentrons dans l’ère de l'anthropocène : pouvons nous changer nos habitudes en France ? D'autres pays sont plus sobres : les argentins n'ont pas l'habitude de jeter avant d'avoir cherché à réparer. Nos parents étaient plus sobres : est-ce impossible de reprendre des bonnes habitudes simples : rapporter les bouteilles en verre, moins d'avion, moins de plastiques, moins de pollution numérique .
 
 ### être attentif à notre environnement
 
