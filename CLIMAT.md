@@ -16,7 +16,7 @@ Nous rentrons dans l'ére de l'anthropocène : nous pouvons agir sur le climat ;
 
 ### réparer le climat
 
-réparer les objets contribue directement à réparer le climat. Repair Café International a calculé en 2019 que seules les 420 000 réparations réussies évitent jusqu'à 10 millions de kilos d'émissions de CO2. 
+réparer les objets produits par l'industrie contribue directement à réparer le climat. Repair Café International a calculé en 2019 que seules les 420 000 réparations réussies évitent jusqu'à 10 millions de kilos d'émissions de CO2. 
 
 ### lutter contre le fatalisme des jeunes et des moins jeunes
 
