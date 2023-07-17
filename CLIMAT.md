@@ -33,6 +33,18 @@ ne jetons pas les objets, soyons attentifs à notre environnement, changeons nos
 
 pour réparer nous même, nous observons le mieux possible, et nous prenons conscience de la fragilité des objets pour les faire durer plus longtemps (ou pas), de la façon dont leur conception nous rend frugaux (ou pas).
 
+Pour mémoire les 5 chantiers de 2002
+
+* Le premier est le réchauffement climatique, concernant lequel, partant du constat que celui-ci peut encore être réversible, il appelle à la solidarité internationale, notamment à la ratification du Protocole de Kyoto par les grands pays industrialisés.
+
+* Le deuxième chantier que cite Jacques Chirac est l'éradication de la pauvreté, qu'il considère comme « un scandale et une aberration » au moment où le XXIe siècle ne fait que commencer. Il souhaite que l'aide au développement se développe pour atteindre les 0,7 % de produit intérieur brut et que les pays trouvent de nouvelles sources de financements pour partager les produits de la mondialisation.
+
+* Le troisième chantier est la diversité, biologique comme culturelle, en souhaitant la création d'un droit à la diversité et d'instruments juridiques faisant la promotion de l'éthique.
+
+* Le quatrième chantier est représenté par les modes de production et de consommation. Jacques Chirac appelle à la sobriété permise par les évolutions techniques et scientifiques, dans le respect toutefois du principe de précaution.
+
+* Le cinquième chantier qu'identifie Jacques Chirac est celui de la gouvernance mondiale, dont il précise que le défi est de parvenir à « humaniser et maîtriser » la mondialisation. Cette gouvernance devrait selon lui reconnaître l'existence de biens publics mondiaux devant être gérés en commun, et de créer un intérêt supérieur de l'humanité, afin « d'assurer la cohérence de l'action internationale ». C'est dans ce cadre qu'il souhaite que soit créé un conseil de sécurité économique et sociale, ainsi qu'une organisation mondiale de l'environnement. Il propose que celle-ci soit dotée d'une fonction d'évaluation par ses pairs, similaire à ce mécanisme de gouvernance introduit au sein de l'OCDE. 
+
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
