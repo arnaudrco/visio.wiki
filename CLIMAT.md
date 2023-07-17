@@ -22,6 +22,19 @@ réparer les objets contribue directement à réparer le climat. Repair Café In
 
 Nous rentrons dans l’ère de l'anthropocène : pouvons nous changer nos habitudes en France ? D'autres pays sont plus sobres : les argentins n'ont pas l'habitude de jeter avant d'avoir cherché à réparer. Nos parents étaient plus sobres : est-ce impossible de reprendre des bonnes habitudes : rapporter les bouteilles en verre, moins d'avion, moins de plastiques, moins de pollution numérique ...
 
+### être attentif à notre environnement
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/4bdfa508-0f36-4a5b-8e81-710e2c8c1c9f)
+
+Notre maison brûle et nous regardons ailleurs [2](https://fr.m.wikipedia.org/wiki/2_septembre) [septembre](https://fr.m.wikipedia.org/wiki/Septembre_2002) [2002](https://fr.m.wikipedia.org/wiki/2002) à [Johannesburg](https://fr.m.wikipedia.org/wiki/Johannesburg)
+  https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs)
+
+ne jetons pas les objets, soyons attentifs à notre environnement, changeons nos habitudes
+
+pour réparer nous même, nous observons le mieux possible, et nous prenons conscience de leur fragilité, de la façon dont leur conception nous rend frugaux ou non
+
+https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs
+
 ## Climat et CO2
 
 le lien entre climat et CO2 est clairement démontré 
@@ -63,6 +76,7 @@ https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 le traitement des données statistiques est un "tir au canard" 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/4b8e05ad-4f92-4486-a3c7-746ef58bb900)
 
+L'imposture climatique ou la fausse écologie, de Claude Allègre
 
 La scène se déroule le 10 mars 2010 sur le plateau de « l’Objet du scandale » animé par le journaliste Guillaume Durand avec Claude Allegre et Valerie Masson-Delmotte trois mois après la COP
 
