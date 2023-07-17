@@ -10,7 +10,7 @@ Appel à projets « science avec et pour la société - SAPS 2023 » réservé a
 
 Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _
 
-Repair Cafe Lab[source]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
+Etudiants hollandais au Repair Cafe Lab [source2020]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/77b2af5f-2257-4e7d-88b6-7d899637b80b)
 
