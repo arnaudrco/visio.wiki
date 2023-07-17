@@ -81,7 +81,7 @@ La scène se déroule le 10 mars 2010 sur le plateau de « l’Objet du scandale
 
 ## les codes 
 
-les codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay sont disponibles sur github [ici](https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures/blob/main/Plotting_code_and_data/Fig9_07_zonal_temp_transects/Fig9_07_zonal_temp_transects.png )
+Codes utilisés par le GIEC présentés le 10 juillet 2023 à Paris-Saclay avec Valérie Masson-Delmotte sont disponibles sur github [ici](https://github.com/BrodiePearson/IPCC_AR6_Chapter9_Figures/blob/main/Plotting_code_and_data/Fig9_07_zonal_temp_transects/Fig9_07_zonal_temp_transects.png )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/df0ab930-1eb3-4fec-884b-29afb0e1e13c)
 
