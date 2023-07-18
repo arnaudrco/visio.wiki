@@ -40,7 +40,10 @@ https://www.repaircafe-orsay.org/distribution-de-banderoles/
 MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
 ## Mars : Le Repair Café d’Orsay s’agrandit 
 Un nouveau bâtiment le “Proto 204”, séances tous les mercredi matin, en prêt par convention sera accessible au public et aux étudiants. Le Proto 204 mis à disposition par l’Université est situé rue Ampère à Bures-sur-Yvette. On pourra y réaliser soudure pour l’électronique, soudure à l’arc, soudure par points, etc...
-## 4 juin 2022 Grand Repair Café à Montpellier (4 réparateurs y sont allés)
+## 4 juin 2022 Grand Repair Café à Montpellier
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6a90db98-bc58-43d3-85bb-d90cb5d214cd)
+
 Le Repair Café Montpellier a organisé le samedi 4 juin 2022 un événement régional avec une soixantaine de Repair Café invités sur une journée complète de réparation : une excellente idée pour fédérer le mouvement nationalement, rencontrer pleins de passionnés et participer dans un cadre différent de celui d’Orsay.
 
 ## 18 juin Repair-Café Orsay et Répare Café Palaiseau
