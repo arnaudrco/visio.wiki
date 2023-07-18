@@ -28,7 +28,16 @@ https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL
 
 https://www.repaircafe-orsay.org/distribution-de-banderoles/
 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/11ff992e-66f8-40a7-84a0-de6ca1398c72)
+
 ## 28 juin Ecole d’été au Proto 204
+
+## 13 mai  trois-repair-cafe aux Muses, MJC et Palaiseau
+
+https://www.repaircafe-orsay.org/trois-repair-cafe/
+
+https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires
 
 ## 12 avril Opération PC au Bâtiment 204
 
