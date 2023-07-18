@@ -64,7 +64,6 @@ Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fê
 
 # 2021
 
-Réalisation de l'opération [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
 [Un nouvel atelier confiné pour le repair café](https://www.repaircafe-orsay.org/un-nouvel-atelier-confine-pour-le-repair-cafe/)
 
@@ -73,6 +72,8 @@ Réalisation de l'opération [Zéro déchet](https://github.com/arnaudrco/visio/
 ## 29 février Ouverture du Repair Café
 
 Présentation en AG du projet de [Tiers Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) 
+
+Réalisation de l'opération [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
 [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 
