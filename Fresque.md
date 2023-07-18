@@ -51,9 +51,22 @@ séance de sensibilisation à la réparation avec le service entretien de la Mai
 ## 17 décembre : le Chalet des Merveilles
 Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fête de “Orsay sous les sapins”.
 
+# 2021
+
+Réalisation de l'opération [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+[Un nouvel atelier confiné pour le repair café](https://www.repaircafe-orsay.org/un-nouvel-atelier-confine-pour-le-repair-cafe/)
+
 # 2020
+
+Présentation en AG d'un projet de [Tiers Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) 
+
+[Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+
 # 2019 
 
 Création du repair café Orsay
 
-Fresque du climat dans /arnaudrco/visio/wiki/CLIMAT
+[Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
