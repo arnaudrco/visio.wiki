@@ -87,7 +87,5 @@ Boulogne, [GOMETZ-LE-CHATEL](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7e9b4401-5812-45ed-bad7-a18061055ee4)
 
-climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
-
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
