@@ -87,6 +87,20 @@ Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fê
 
 [Un nouvel atelier confiné pour le repair café](https://www.repaircafe-orsay.org/un-nouvel-atelier-confine-pour-le-repair-cafe/)
 
+## 26 septembre affutage maison des muses
+https://www.repaircafe-orsay.org/affutage-maison-des-muses/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/01fe64e7-1bd7-433d-ab96-2e0f9fbce8cf)
+
+https://www.repaircafe-orsay.org/reutiliser-le-papier-reliure-zero-dechet/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d24183f2-19b2-482a-a076-566f7d799130)
+
+https://www.repaircafe-orsay.org/comment-reparer-une-chaise-en-bois/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/fb38677b-ee91-4426-a585-72fba975017e)
+
+
 # 2020
 
 ## 29 février Ouverture du Repair Café
