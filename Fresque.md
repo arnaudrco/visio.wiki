@@ -10,7 +10,7 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 
-[engagez-vous](https://www.repaircafe-orsay.org/engagez-vous/)
+[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen)
 
 # 2023
 
