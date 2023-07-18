@@ -65,6 +65,9 @@ http://wiki.lowtechlab.org/wiki/Accueil
 
 Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas sont des poteries qui permettent de donner de l'eau aux plantes en économisant 70% d'eau et beaucoup de temps ! on remplit le oyas, et pendant 1 semaine, les plantes ont de l'eau. Eh bien ici, le truc est "domotisé" façon low tech/low cost
 
+Fred : Un peu de low tech : Humidifiez un pot de terre cuite que vous aurez arrosé dans une bassine et placez-le à l'endroit où le logement est ensoleillé : en séchant, la terre cuite dégage de l'eau évaporée, ce qui crée une climatisation naturelle, recommande Julien Dossier, directeur du cabinet de conseil Quattrolibri et auteur de Renaissance écologique, 24 chantiers pour le monde de demain (Editions Actes Sud).  En Inde, la méthode du beehive cooling, qui consiste à empiler des pots en terre cuite devant les maisons, crée une différence de température de plus de 10 °C entre l'extérieur et l'intérieur.
+
+
 Définition du site https://lowtechlab.org/fr/la-low-tech
 
 Utile
