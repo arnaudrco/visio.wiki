@@ -4,9 +4,13 @@
 
 Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 
-Formation des jeunes bénévoles
+Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 
 Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+
+[engagez-vous](https://www.repaircafe-orsay.org/engagez-vous/)
 
 # 2023
 
