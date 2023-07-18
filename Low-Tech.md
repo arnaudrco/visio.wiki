@@ -13,6 +13,9 @@ construction d'une éolienne verticale de ville avec des matériaux de récupér
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b3acb0eb-8729-4c13-a189-93ec709faf85)
 
+Montage avec un mât de planche à voile
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/01f7e327-c415-49e0-be2e-619016aa1c70)
 
 Voici un véhicule low tech très performant : très faible consommation d'eau et alimentation en cours de randonnée possible
 
