@@ -36,6 +36,11 @@ https://www.repaircafe-orsay.org/distribution-de-banderoles/
 
 # 2022
 
+## Prix SIOM
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/bf116d41-5701-4b73-8368-928d13204c31)
+
+[source](https://www.siom.fr/appel-a-projets-participatifs/)
 
 ## Ateliers numériques du Repair Café 
 MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
@@ -88,6 +93,8 @@ Les ateliers numériques [O-Tomat](https://github.com/arnaudrco/visio/wiki/Visio
 # 2019 
 
 Création du repair café Orsay
+![image](https://github.com/arnaudrco/visio/assets/90700891/206d040f-f76c-470e-887b-a35470a87cd3)
+
 
 [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
 
