@@ -122,6 +122,8 @@ Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftpr
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e071444f-2deb-4db3-809f-96341adb3e5c)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/56d8adbe-6325-40be-8ae8-6b2aeebdcd86)
+
 Pages connexes
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
