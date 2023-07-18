@@ -14,18 +14,18 @@ https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 
 ## Ateliers numériques du Repair Café 
 MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
-## Mars 2022 : Le Repair Café d’Orsay s’agrandit 
+## Mars : Le Repair Café d’Orsay s’agrandit 
 Un nouveau bâtiment le “Proto 204”, séances tous les mercredi matin, en prêt par convention sera accessible au public et aux étudiants. Le Proto 204 mis à disposition par l’Université est situé rue Ampère à Bures-sur-Yvette. On pourra y réaliser soudure pour l’électronique, soudure à l’arc, soudure par points, etc...
 ## 4 juin 2022 Grand Repair Café à Montpellier (4 réparateurs y sont allés)
 Le Repair Café Montpellier a organisé le samedi 4 juin 2022 un événement régional avec une soixantaine de Repair Café invités sur une journée complète de réparation : une excellente idée pour fédérer le mouvement nationalement, rencontrer pleins de passionnés et participer dans un cadre différent de celui d’Orsay.
 
 ## 18 juin Repair-Café Orsay et Répare Café Palaiseau
 Le 18 juin le repair café d’Orsay prête main forte pour la première fois à Palaiseau pour son habituel « Répare Café », en parallèle de notre séance Orcéenne. Il y aura d’autre sessions en en 2022 et 2023.
-## 1 juillet 2022 L’expérience du Repair Café d’Orsay à Massy
+## 1 juillet L’expérience du Repair Café d’Orsay à Massy
 Le Repair Café d’Orsay était invité vendredi 1 juillet 2022 dans un centre de bricolage à Massy pour le lancement d’un nouveau repair café de LM.
-## 2 juillet 2022 : Dernière séance de l’été
+## 2 juillet : Dernière séance de l’été
 
-## mercredi 31 août 2022 : Rentrée au proto 204
+## mercredi 31 août : Rentrée au proto 204
 Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghislaine et Georges qui proposent de créer un atelier textile ouvert principalement aux étudiants.
 ## Septembre : Le Repair Café Orsay lauréat du second Prix SIOM.
 ## Début octobre : Nouvel atelier textile
