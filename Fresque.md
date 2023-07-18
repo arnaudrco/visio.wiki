@@ -36,12 +36,6 @@ https://www.repaircafe-orsay.org/distribution-de-banderoles/
 
 # 2022
 
-## Prix SIOM
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/bf116d41-5701-4b73-8368-928d13204c31)
-
-[source](https://www.siom.fr/appel-a-projets-participatifs/)
-
 ## Ateliers numériques du Repair Café 
 MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
 ## Mars : Le Repair Café d’Orsay s’agrandit 
@@ -58,6 +52,11 @@ Le Repair Café d’Orsay était invité vendredi 1 juillet 2022 dans un centre 
 ## mercredi 31 août : Rentrée au proto 204
 Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghislaine et Georges qui proposent de créer un atelier textile ouvert principalement aux étudiants.
 ## Septembre : Le Repair Café Orsay lauréat du second Prix SIOM.
+
+Prix SIOM [source](https://www.siom.fr/appel-a-projets-participatifs/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/bf116d41-5701-4b73-8368-928d13204c31)
+
 ## Début octobre : Nouvel atelier textile
  Nouvel atelier textile de réparation de tissus avec  Marianne, François. Diversification des type de réparations.
 ## Mardi 29 novembre réparations avec service entretien de la Mairie d’Orsay
