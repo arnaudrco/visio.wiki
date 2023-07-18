@@ -12,6 +12,8 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 [engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen)
 
+[Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+
 # 2023
 
 Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
