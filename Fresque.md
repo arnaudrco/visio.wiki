@@ -57,8 +57,11 @@ Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghisl
  Nouvel atelier textile de réparation de tissus avec  Marianne, François. Diversification des type de réparations.
 ## Mardi 29 novembre réparations avec service entretien de la Mairie d’Orsay
 ![image](https://github.com/arnaudrco/visio/assets/90700891/80ba3095-6cf1-4466-82af-9e094b022064)
-Lire https://www.repaircafe-orsay.org/animation-du-repair-cafe-a-la-mairie-dorsay/
+
 séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay. Nous avions organisé des petits ateliers par groupes avec l’idée de « dédramatiser » la réparation, de la rendre possible et tenter de réparer. Avec cinq réparateurs nous avons aidé à mieux comprendre les pannes pour ne pas jeter l’objet. 
+
+Blog https://www.repaircafe-orsay.org/animation-du-repair-cafe-a-la-mairie-dorsay/
+
 ## 18 au 4 décembre : Festisol 
 3 associations ont participé à l’après midi de samedi à Festisol avec le Repair-Café d’Orsay : SNL et ANUMBY.
 ## 17 décembre : le Chalet des Merveilles
