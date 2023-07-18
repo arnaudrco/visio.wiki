@@ -12,7 +12,8 @@ https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 # 2022
 
 
-## Ateliers numériques du Repair Café à la MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
+## Ateliers numériques du Repair Café 
+MJC du mercredi matin 10H 12H : 2 mercredi / mois année 2022 : 7-21/09, 5-19/10, 09-23/11, 7/12 : 7 ateliers en 2022 orientés réparation et création (automates...).
 ## Mars 2022 : Le Repair Café d’Orsay s’agrandit 
 Un nouveau bâtiment le “Proto 204”, séances tous les mercredi matin, en prêt par convention sera accessible au public et aux étudiants. Le Proto 204 mis à disposition par l’Université est situé rue Ampère à Bures-sur-Yvette. On pourra y réaliser soudure pour l’électronique, soudure à l’arc, soudure par points, etc...
 ## 4 juin 2022 Grand Repair Café à Montpellier (4 réparateurs y sont allés)
@@ -28,8 +29,10 @@ Le Repair Café d’Orsay était invité vendredi 1 juillet 2022 dans un centre 
 Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghislaine et Georges qui proposent de créer un atelier textile ouvert principalement aux étudiants.
 ## Septembre : Le Repair Café Orsay est lauréat du second Prix SIOM.
 ## Début octobre : Nouvel atelier textile de réparation de tissus avec  Marianne, François. Diversification des type de réparations.
-## Mardi 29 novembre : séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay. Nous avions organisé des petits ateliers par groupes avec l’idée de « dédramatiser » la réparation, de la rendre possible et tenter de réparer. Avec cinq réparateurs nous avons aidé à mieux comprendre les pannes pour ne pas jeter l’objet. 
-## 18 au 4 décembre : Festisol : 3 associations ont participé à l’après midi de samedi à Festisol avec le Repair-Café d’Orsay : SNL et ANUMBY.
+## Mardi 29 novembre réparations avec service entretien de la Mairie d’Orsay
+séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay. Nous avions organisé des petits ateliers par groupes avec l’idée de « dédramatiser » la réparation, de la rendre possible et tenter de réparer. Avec cinq réparateurs nous avons aidé à mieux comprendre les pannes pour ne pas jeter l’objet. 
+## 18 au 4 décembre : Festisol 
+3 associations ont participé à l’après midi de samedi à Festisol avec le Repair-Café d’Orsay : SNL et ANUMBY.
 ## 17 décembre : Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fête de “Orsay sous les sapins”.
 
 # 2020
