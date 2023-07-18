@@ -86,6 +86,10 @@ scène de plage : un père et sa fille passent devant une coupelle en plastique 
 
 https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs
 
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
+
+3 actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
 ### Projets repair café Orsay
 
 https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
