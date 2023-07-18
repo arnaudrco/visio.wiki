@@ -2,11 +2,15 @@
 
 # 2024 
 
-Nouveaux développements
+Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 
-https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
+Formation des jeunes bénévoles
+
+Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
 # 2023
+
+Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 
 ## 16 septembre Nouveau repair café à Gomez le Chatel
 le REPAIR CAFE de GOMETZ LE CHATEL vous accueille. Le samedi 16 septembre de 9h30 à 12h prochaines dates 2023: 7 octobre 25 novembre 16 décembre
@@ -59,7 +63,9 @@ Réalisation de l'opération [Zéro déchet](https://github.com/arnaudrco/visio/
 
 # 2020
 
-Présentation en AG d'un projet de [Tiers Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) 
+## 29 février Ouverture du Repair Café
+
+Présentation en AG du projet de [Tiers Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) 
 
 [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 
