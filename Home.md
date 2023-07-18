@@ -29,8 +29,6 @@ Objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/ma
 * réparer bénévolement 
 * transmettre aux utilisateurs un savoir-faire 
 
-Mémoire de l'université de Nanterre de [Adja](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#travaux-universitaires)
-
 # Jetez, pas question !
 
 Le Repair Café d’Orsay fait partie d’un réseau de 2000 associations dans le monde dont l’idée est d’introduire le réflexe de réparer des objets dans la vie quotidienne, réduisant ainsi les déchets et promouvant une consommation plus responsable. Les Repair Cafés sont aussi des espaces de rencontres conviviaux où autour d’un café, les bénévoles partagent passion et savoir-faire avec les visiteurs en essayant ensemble de donner une seconde vie à tout type d’objets du quotidien et de transmettre des techniques.
@@ -85,8 +83,11 @@ confit pendant le confinement, la création de l'a des objectifs décrits dans l
 l'ajout du Proto 204, le SIOM, les extensions à Massy, Palaiseau,
 Boulogne, [GOMETZ-LE-CHATEL](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL) ...
 
-
 [Animation avec audio](https://user-images.githubusercontent.com/90700891/159453511-cbb73408-28be-446e-a57d-40171141b97b.mp4)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7e9b4401-5812-45ed-bad7-a18061055ee4)
+
+climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
