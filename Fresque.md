@@ -8,6 +8,20 @@ https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
 
 # 2023
 
+## 16 septembre Nouveau repair café à Gomez le Chatel
+le REPAIR CAFE de GOMETZ LE CHATEL vous accueille. Le samedi 16 septembre de 9h30 à 12h prochaines dates 2023: 7 octobre 25 novembre 16 décembre
+
+https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL
+
+## 5 juillet Distribution de banderoles
+
+https://www.repaircafe-orsay.org/distribution-de-banderoles/
+
+## 28 juin Ecole d’été au Proto 204
+
+## 12 avril Opération PC au Bâtiment 204
+
+
 
 # 2022
 
@@ -34,7 +48,8 @@ Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghisl
 séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay. Nous avions organisé des petits ateliers par groupes avec l’idée de « dédramatiser » la réparation, de la rendre possible et tenter de réparer. Avec cinq réparateurs nous avons aidé à mieux comprendre les pannes pour ne pas jeter l’objet. 
 ## 18 au 4 décembre : Festisol 
 3 associations ont participé à l’après midi de samedi à Festisol avec le Repair-Café d’Orsay : SNL et ANUMBY.
-## 17 décembre : Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fête de “Orsay sous les sapins”.
+## 17 décembre : le Chalet des Merveilles
+Le Repair Café d’Orsay dans le Chalet des Merveilles sous le tipi pour la fête de “Orsay sous les sapins”.
 
 # 2020
 # 2019 
