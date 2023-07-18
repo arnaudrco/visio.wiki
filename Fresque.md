@@ -27,8 +27,9 @@ Le Repair Café d’Orsay était invité vendredi 1 juillet 2022 dans un centre 
 
 ## mercredi 31 août 2022 : Rentrée au proto 204
 Première réunion de rentrée au proto 204 le mercredi 31 août 2022 avec Ghislaine et Georges qui proposent de créer un atelier textile ouvert principalement aux étudiants.
-## Septembre : Le Repair Café Orsay est lauréat du second Prix SIOM.
-## Début octobre : Nouvel atelier textile de réparation de tissus avec  Marianne, François. Diversification des type de réparations.
+## Septembre : Le Repair Café Orsay lauréat du second Prix SIOM.
+## Début octobre : Nouvel atelier textile
+ Nouvel atelier textile de réparation de tissus avec  Marianne, François. Diversification des type de réparations.
 ## Mardi 29 novembre réparations avec service entretien de la Mairie d’Orsay
 séance de sensibilisation à la réparation avec le service entretien de la Mairie d’Orsay. Nous avions organisé des petits ateliers par groupes avec l’idée de « dédramatiser » la réparation, de la rendre possible et tenter de réparer. Avec cinq réparateurs nous avons aidé à mieux comprendre les pannes pour ne pas jeter l’objet. 
 ## 18 au 4 décembre : Festisol 
@@ -38,8 +39,6 @@ séance de sensibilisation à la réparation avec le service entretien de la Mai
 # 2020
 # 2019 
 
-Fresque du climat dans /arnaudrco/visio/wiki/CLIMAT
-
-
-
 Création du repair café Orsay
+
+Fresque du climat dans /arnaudrco/visio/wiki/CLIMAT
