@@ -43,7 +43,7 @@ repair café académie, transmission des savoirs, des connaissances et des comp�
 
 ne pas jeter, la meilleure façon de recycler est de ne pas produire de déchets
 
-ne pas laisser les industriels concevoir des objets de consommation
+ne pas laisser les industriels concevoir des objets de consommation sans les consommateurs
 
 obsolescence des objets du quotidien comme les imprimantes, les batteries, les smartphones
 
