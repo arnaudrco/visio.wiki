@@ -21,7 +21,7 @@ Voici un véhicule low tech très performant : très faible consommation d'eau e
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d574bab6-697a-4b5d-9e4f-869179c77af6)
 
-# Table ronde
+# Table ronde MJC à préparer
 
 ## Low Tech ou High Tech ?
 
@@ -71,7 +71,20 @@ Un truc génial sur instructables ! pour ceux qui ne connaissent pas, les Oyas s
 Fred : Un peu de low tech : Humidifiez un pot de terre cuite que vous aurez arrosé dans une bassine et placez-le à l'endroit où le logement est ensoleillé : en séchant, la terre cuite dégage de l'eau évaporée, ce qui crée une climatisation naturelle, recommande Julien Dossier, directeur du cabinet de conseil Quattrolibri et auteur de Renaissance écologique, 24 chantiers pour le monde de demain (Editions Actes Sud).  En Inde, la méthode du beehive cooling, qui consiste à empiler des pots en terre cuite devant les maisons, crée une différence de température de plus de 10 °C entre l'extérieur et l'intérieur.
 
 
-Définition du site https://lowtechlab.org/fr/la-low-tech
+
+
+
+## Définition
+
+###  https://lowtechvalleechevr.wixsite.com/asso
+
+Les low techs (également appelées "low technologies" ou "technologies douces" en français) sont des technologies simples, peu coûteuses, durables et respectueuses de l'environnement. Elles visent à répondre aux besoins essentiels des individus et des communautés de manière efficace, sans recourir à des technologies de pointe ou à des infrastructures complexes.
+
+Les low techs peuvent être utilisées dans différents domaines tels que l'agriculture, l'énergie, l'eau potable, l'habitat, la santé, les transports, etc. Elles peuvent inclure des techniques ancestrales ou traditionnelles, des méthodes manuelles, des matériaux recyclés ou récupérés, ou encore des solutions innovantes à petite échelle.
+
+Les low techs sont souvent considérées comme une alternative durable et accessible aux technologies de haute technologie coûteuses et énergivores, et sont par conséquent de plus en plus utilisées dans les pays en développement ainsi que dans les initiatives locales et durables dans les pays développés.
+
+###  https://lowtechlab.org/fr/la-low-tech
 
 Utile
 
