@@ -19,6 +19,11 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 
+## Participation au festival 2-3 septembre 
+
+https://lowtechvalleechevr.wixsite.com/asso
+![image](https://github.com/arnaudrco/visio/assets/90700891/45bb3fc3-f3ba-4b0a-8a92-f1cee0e2db1e)
+
 ## 16 septembre Nouveau repair café à Gomez le Chatel
 le REPAIR CAFE de GOMETZ LE CHATEL vous accueille. Le samedi 16 septembre de 9h30 à 12h prochaines dates 2023: 7 octobre 25 novembre 16 décembre
 
