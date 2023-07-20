@@ -24,7 +24,11 @@ Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 https://lowtechvalleechevr.wixsite.com/asso
 ![image](https://github.com/arnaudrco/visio/assets/90700891/45bb3fc3-f3ba-4b0a-8a92-f1cee0e2db1e)
 
-présentation du repair café dans l’espace d’exposition des acteurs locaux
+présentation du repair café dans l’espace d’exposition des acteurs locaux avec une éolienne construite en matériaux de récupération
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c9d6f319-4969-48c4-a0ac-f38391a8b94a)
+
+moteur pas à pas de l'éolienne utilisé pour orienter un mini panneau solaire
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d39ab36d-4818-44c0-b7bf-6c2133074cc7)
 
