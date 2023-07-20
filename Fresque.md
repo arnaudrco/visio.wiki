@@ -11,7 +11,9 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 
-[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen)
+[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
 
 [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 
