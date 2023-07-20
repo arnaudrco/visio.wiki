@@ -21,13 +21,15 @@ Nous sommes ouverts au montage de nouveaux projets. Les multiples projets de l'a
 
 # engagement citoyen
 
-l’environnement est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' [ADEME](https://presse.ademe.fr/2023/06/les-jeunes-de-15-a-25-ans-et-la-crise-environnementale-une-preoccupation-qui-se-traduit-encore-timidement-dans-les-comportements.html?utm_campaign=Newsletter_ADEME_ACTUS_359&utm_source=Connect&utm_medium=email). Certains recherchent un engagement citoyen ; José, Maxime, et les étudiants Quentin quentin.do@gmail.com et Marc moutarde.marc@gmail.com vous accueillent : participer comme bénévoles pour effectuer des missions au repair café Orsay ! Contacts pour les missions [ici]( https://github.com/arnaudrco/visio/wiki/Organigramme)  
+l’environnement est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' [ADEME](https://presse.ademe.fr/2023/06/les-jeunes-de-15-a-25-ans-et-la-crise-environnementale-une-preoccupation-qui-se-traduit-encore-timidement-dans-les-comportements.html?utm_campaign=Newsletter_ADEME_ACTUS_359&utm_source=Connect&utm_medium=email). Certains recherchent un engagement citoyen ; José, Maxime, et les étudiants Quentin quentin.do@gmail.com et Marc moutarde.marc@gmail.com vous accueillent : participer comme bénévoles pour effectuer des missions au repair café Orsay ! Contacts pour les missions [ici]( https://github.com/arnaudrco/visio/wiki/Organigramme) et [travaux-universitaires](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#travaux-universitaires)
 
 Objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 * promouvoir une consommation responsable
 * proposer un espace convivial d'échange
 * réparer bénévolement 
 * transmettre aux utilisateurs un savoir-faire 
+
+
 
 # Jetez, pas question !
 
