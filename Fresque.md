@@ -132,9 +132,11 @@ Les ateliers numériques [O-Tomat](https://github.com/arnaudrco/visio/wiki/Visio
 # 2019 
 
 Création du repair café Orsay
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e80e422a-a91e-48bc-91cb-79e9210f9260)
 
 Première journée des associations à Orsay
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/206d040f-f76c-470e-887b-a35470a87cd3)
 
 
