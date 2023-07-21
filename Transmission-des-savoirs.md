@@ -44,7 +44,7 @@ Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-p
 
 # Tutos
 
-J'utilise les [tutoriels-de-reparation]( https://www.repaircafe.org/fr/community/tutoriels-de-reparation/) sur internet
+Impossible de trouver ? J'utilise les [tutoriels-de-reparation]( https://www.repaircafe.org/fr/community/tutoriels-de-reparation/) sur internet. Celui du Repair café international est très bien fait : venez réparer et partager au repair café ! 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7ab54bcd-8c52-4329-9db7-6c0376061ab7)
 
