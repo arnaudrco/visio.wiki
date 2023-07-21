@@ -49,6 +49,10 @@ Réparation de jouets, d'ordinateurs, d'appareils pour les redonner
 
 ## profils recherchons nous ?
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/9318ce70-b048-4b60-a63e-7ae390d558b5)
+
+[devenir-benevole](https://www.repaircafe.org/fr/rejoindre/devenir-benevole/) au repair café
+
 Des réparateurs, des communicants, des personnes accueillantes 
 
 Le Repair Café d’Orsay cherche des habitants avec des compétences différentes pour être présents comme experts en réparation pendant les réunions des Repair Cafés. Nous allons monter aussi un atelier de soudure dans les locaux de la faculté d’Orsay au Proto204.
