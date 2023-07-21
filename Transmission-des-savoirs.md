@@ -42,6 +42,12 @@ Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-p
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e8d52837-173d-4faa-875b-619fd5407d22)
 
+# Tutos
+
+J'utilise les [tutoriels-de-reparation]( https://www.repaircafe.org/fr/community/tutoriels-de-reparation/) sur internet
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7ab54bcd-8c52-4329-9db7-6c0376061ab7)
+
 Pages connexes
 * [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) dans le wiki  [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires) dans le wiki  [Festisol](https://github.com/arnaudrco/festisol/wiki)
