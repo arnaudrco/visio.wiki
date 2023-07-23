@@ -77,7 +77,7 @@ Boulogne, [GOMETZ-LE-CHATEL](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE
 
 [Animation avec audio](https://user-images.githubusercontent.com/90700891/159453511-cbb73408-28be-446e-a57d-40171141b97b.mp4)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/7e9b4401-5812-45ed-bad7-a18061055ee4)
+
 
 Pages connexes :
 
@@ -90,6 +90,7 @@ Pages connexes :
 1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
 1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
 1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 *   [Video](https://github.com/arnaudrco/visio/wiki/Video)
