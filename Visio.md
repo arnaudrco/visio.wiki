@@ -15,16 +15,22 @@ La boite à outils OTOMAT s'appelle pour nos amis anglo-saxons TOMATO ( TOols fo
 
 [visio n°3](https://github.com/arnaudrco/visio/blob/main/Presentation2021-05_visio_3.pdf)
 
-Pages associées
-
-* [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
-* [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-* [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
-* [Automates](https://github.com/arnaudrco/visio/wiki/Automates)
-* [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
-* [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
-* [Videos](https://github.com/arnaudrco/visio/wiki/Video)
-
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
+
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
