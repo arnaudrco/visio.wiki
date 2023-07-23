@@ -98,8 +98,6 @@ Durable
 
 Éco-conçue, résiliente, robuste, réparable, recyclable, agile, fonctionnelle : la low-tech invite à réfléchir et optimiser les impacts tant écologiques que sociaux ou sociétaux liés au recours à la technique et ce, à toutes les étapes de son cycle de vie (de la conception, production, usage, fin de vie), même si cela implique parfois, de recourir à moins de technique, et plus de partage ou de collaboration !
 
-
-Pages connexes
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
@@ -111,5 +109,20 @@ Pages connexes
 * [Eolienne](    https://github.com/arnaudrco/exemples/wiki/Eolienne)
 * [Plusieurs-panneaux-solaires](    https://github.com/arnaudrco/exemples/wiki/Plusieurs-panneaux-solaires)
 
+Pages connexes :
 
-[Proto 204](https://github.com/arnaudrco/exemples/wiki/Proto-204)
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
