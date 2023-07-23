@@ -81,7 +81,8 @@ Boulogne, [GOMETZ-LE-CHATEL](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE
 
 Pages connexes :
 
-*  [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
 1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
