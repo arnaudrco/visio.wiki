@@ -22,12 +22,17 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 # 2023
 
+## novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/6473c1d6-8518-4e82-9644-acb45d48e2c5)
+
 ##  20, 21 et 22 octobre 2023 [Journées Nationales de la Réparation](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/)
 
 Pour la première fois en France. Les organisateurs nous ont contactés parce qu’ils veulent inviter tous les Repair Cafés en France à participer à cet événement national dédié à la réparation qui est également lié à l’International Repair Day, le 21 octobre.
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/dbbe6782-d717-4a94-88fc-104d8d5bca12)
 
+##  MJC en préparation pour octobre
 
 Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 
