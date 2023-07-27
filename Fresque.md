@@ -22,6 +22,13 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 # 2023
 
+##  20, 21 et 22 octobre 2023 [Journées Nationales de la Réparation](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/)
+
+Pour la première fois en France. Les organisateurs nous ont contactés parce qu’ils veulent inviter tous les Repair Cafés en France à participer à cet événement national dédié à la réparation qui est également lié à l’International Repair Day, le 21 octobre.
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/dbbe6782-d717-4a94-88fc-104d8d5bca12)
+
+
 Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 
 ##  2-3 septembre Participation au festival Low Tech 
