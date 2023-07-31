@@ -52,6 +52,9 @@ je n'ai pas trouvé comment réparer mes alimentations à découpage mais [ifixi
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8d912ffd-aa90-4601-92ab-c198ecac566c)
 
+Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/2b010336-c31c-4126-9e7c-b53940dee65d)
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
