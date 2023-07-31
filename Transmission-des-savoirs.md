@@ -48,6 +48,11 @@ Impossible de trouver ? J'utilise les [tutoriels-de-reparation]( https://www.rep
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7ab54bcd-8c52-4329-9db7-6c0376061ab7)
 
+je n'ai pas trouvé comment réparer mes alimentations à découpage mais [ifixit](https://fr.ifixit.com/Device/Computer_Hardware) est bien documenté aussi
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/8d912ffd-aa90-4601-92ab-c198ecac566c)
+
+
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
