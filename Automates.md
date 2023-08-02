@@ -28,6 +28,7 @@ Voici ma boite à outils d'automates
 
 Pages connexes :
 
+1. [Montages](https://github.com/arnaudrco/visio/wiki/Montages)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
