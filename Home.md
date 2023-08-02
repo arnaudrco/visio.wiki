@@ -1,9 +1,16 @@
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Les multiples projets de l'association repair café Orsay 
+![image](https://github.com/arnaudrco/visio/assets/90700891/b1bdb501-ac26-424a-a106-c2f92183307c)
+
+Les multiples projets de l'association repair café Orsay avec la [Fresque du repair café](https://github.com/arnaudrco/visio/wiki/Fresque), le [Tiers-Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) a l'origine de multiples projets comme le Proto204 avec des[Montages](https://github.com/arnaudrco/visio/wiki/Montages) à partir d'[Automates](https://github.com/arnaudrco/visio/wiki/Automates) les propositions concrètes pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT), [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs) ...
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
+
+Découvrez les présentations du repair café Orsay 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/0f2bde6a-33d2-4ae2-b5f6-bfd52beab4f7)
+
 
 # engagement citoyen
 
