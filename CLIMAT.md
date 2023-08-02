@@ -105,7 +105,7 @@ le traitement des données statistiques est un "tir au canard"
 
 L'imposture climatique ou la fausse écologie, de Claude Allègre
 
-La scène se déroule le 10 mars 2010 sur le plateau de « l’Objet du scandale » animé par le journaliste Guillaume Durand avec Claude Allegre et Valerie Masson-Delmotte trois mois après la COP
+Revoir le débat du 10 mars 2010 sur le plateau de « l’Objet du scandale » animé par le journaliste Guillaume Durand avec Claude Allègre et Valerie Masson-Delmotte trois mois après la COP
 
 
 ## les codes 
