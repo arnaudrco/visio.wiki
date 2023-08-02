@@ -80,7 +80,7 @@ Les émetteurs historiques de CO2 : émissions territoriales cumulées de CO2 de
 
 scène de plage : un père et sa fille passent devant une coupelle en plastique ; sa fille veut la ramasser ; le père lui fait un discours mais ne fait rien : "c'est sale le plastique ne le touche pas" ;  un autre couple ramasse la coupelle et va la ranger dans le bac à marée à l'entrée de la plage juste à côté. 
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/2e3224d7-710c-4bb5-8054-0b600455c48e)
+![bla](https://github.com/arnaudrco/visio/assets/90700891/e805d182-fe82-4f0d-acde-9ae4e1e470ef)
 
 ### changer les usages 
 
