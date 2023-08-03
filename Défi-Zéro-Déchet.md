@@ -1,7 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 # Défi Zéro Déchet 2024
 
-Les applications du "défi zéro déchet" sont nombreuses et se retrouvent dans plusieurs wikis : réparation d'outils de jardin et batterie d'outils pendant [Festisol](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet), des formations sur les actions climat avec une partie de jeu sur la fresque du climat pour les bénévoles, formation à la réparation du service entretien de la Mairie d'Orsay... 
+Les applications du "défi zéro déchet" sont nombreuses et se retrouvent dans plusieurs wikis : réparation d'outils de jardin et batterie d'outils pendant [Festisol](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet), des formations sur les actions  [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT) avec une partie de jeu sur la fresque du climat pour les bénévoles, formation à la réparation du service entretien de la Mairie d'Orsay... 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c70af4fc-3356-485e-b1cc-218b732dd391)
 
