@@ -3,7 +3,7 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b1bdb501-ac26-424a-a106-c2f92183307c)
 
-Les multiples projets de l'association repair café Orsay avec la [Fresque du repair café](https://github.com/arnaudrco/visio/wiki/Fresque), le [Tiers-Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) a l'origine de multiples projets comme le Proto204 avec des[Montages](https://github.com/arnaudrco/visio/wiki/Montages) à partir d'[Automates](https://github.com/arnaudrco/visio/wiki/Automates) les propositions concrètes pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT), [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs) ...
+Les multiples projets de l'association repair café Orsay avec la [Fresque du repair café](https://github.com/arnaudrco/visio/wiki/Fresque), le [Tiers-Lieu](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu) a l'origine de multiples projets comme le Proto204 avec des[Montages](https://github.com/arnaudrco/visio/wiki/Montages) à partir d'[Automates](https://github.com/arnaudrco/visio/wiki/Automates) les propositions concrètes pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT), [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs) ... Le repair café d'Orsay est un café propice aux échanges. Les montages ne cherchent pas l'originalité et je n'ai pas donné d'explications complètes : les sources sont données le plus possible ou des renvois sur les excellents tutos qui existent sur internet ; ce sont tous des montages qui ont été réalisés : venez partager avec nous vos projets  !
 
 ![Visio](https://github.com/arnaudrco/visio/blob/main/repair-cafe.gif)
 
