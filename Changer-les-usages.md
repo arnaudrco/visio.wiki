@@ -20,9 +20,13 @@ je prends le contre sens autorisé pour les vélos. Un jeune conducteur est pres
 
 # au supermarché
 
-les savonnettes plutôt que les bouteilles plastiques
+scène de supermarché
 
-le café en poudre plutôt que les dosettes
+Je regarde la largeur dans les rayons pour les produits courants. Les produits évoluent "plus bio" mais pas toujours pour la planète
+
+* les savonnettes plutôt que les bouteilles plastiques de savon liquide 
+* le café en poudre plutôt que les dosettes
+* le sirop plutôt que les sodas
 
 le sac à provision
 
