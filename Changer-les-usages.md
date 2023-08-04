@@ -22,7 +22,7 @@ scène de bord de mer
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d8aae7d3-dbb3-41ea-b413-4d613808dd73)
 
-tout le monde est venu voir la tempête. Le parking de l'école de voile est plein de voitures. Aucun passage piéton à moins de 50 m. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux : Vous ne pouvez pas prendre le passage piéton ?
+C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Le parking de l'école de voile est plein de voitures. Aucun passage piéton à moins de 50 m. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux : Vous ne pouvez pas prendre le passage piéton ?
 
 ## Vous ne pouvez pas prendre la piste cyclable ?
 
