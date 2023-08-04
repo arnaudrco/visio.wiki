@@ -16,8 +16,9 @@ tout le monde est venu voir la tempête. Le parking de l'école de voile est ple
 
 scène de ville
 
-je prends le contre sens autorisé pour les vélos. Un jeune conducteur est pressé et je fais un soleil face à un conducteur pressé. Je roule la route dans le bon sens. Il y a une piste cyclable à sens unique mais de l'autre côté 
+je prends le contre sens autorisé pour les vélos. Un jeune conducteur est pressé et je fais un soleil face à un conducteur pressé. Hopital et bras cassé. Je roule la route dans le bon sens. Il y a une piste cyclable à sens unique mais de l'autre côté. Le conducteur ouvre sa fenêtre : Vous ne pouvez pas prendre la piste cyclable ?
 
+# au supermarché
 
 les savonnettes plutôt que les bouteilles plastiques
 
