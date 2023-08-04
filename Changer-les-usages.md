@@ -6,12 +6,6 @@ rien de neuf mais très parlant comme démonstration. Dans le jardin public de C
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/55dd6364-2e5b-41b7-b1fe-ee6488cffab9)
 
-# références 
-
-Les voitures chassées d'Amsterdam
-
-Les bouchons supprimés en Asie
-
 # Vous ne pouvez pas prendre le passage piéton ?
 
 scène de bord de mer
@@ -34,4 +28,13 @@ le sac à provision
 retrouvez le filet pratique pour faire ses courses ! 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a48ec491-9124-49f1-91eb-a97f42611f1d)
+
+# références 
+
+Les voitures chassées d'[Amsterdam](https://www.alamyimages.fr/demonstration-de-velos-contre-la-circulation-des-voitures-dans-le-centre-ville-d-amsterdam-apercu-des-manifestants-de-velo-12-octobre-1974-manifestations-bicyclettes-pays-bas-agence-de-presse-du-xxe-siecle-photo-nouvelles-a-retenir-documentaire-photographie-historique-1945-1990-histoires-visuelles-l-histoire-humaine-du-xxe-siecle-immortaliser-des-moments-dans-le-temps-image429145515.html)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/0e799f88-e301-4b0f-8458-4f604aab63e0)
+
+
+Les bouchons supprimés en Asie
 
