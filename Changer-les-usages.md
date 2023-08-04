@@ -22,7 +22,7 @@ je prends le contre sens autorisé pour les vélos. Un jeune conducteur est pres
 
 scène de supermarché
 
-Je regarde la largeur dans les rayons pour les produits courants. Les produits évoluent "plus bio" mais pas toujours pour la planète
+Je regarde la largeur dans les rayons pour les produits courants. Les produits évoluent "plus bio" mais pas toujours pour la planète et notre santé
 
 * les savonnettes plutôt que les bouteilles plastiques de savon liquide 
 * le café en poudre plutôt que les dosettes
