@@ -10,7 +10,7 @@ rien de neuf mais très parlant comme démonstration. Dans le jardin public de C
 
 scène de bord de mer
 
-tout le monde est venu voir la tempête. Le parking de l'école de voile est plein de voiture. Aucun passage piéton pour venir de la rue. Une voiture regarde le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile
+tout le monde est venu voir la tempête. Le parking de l'école de voile est plein de voitures. Aucun passage piéton pour venir de la rue. Une voiture tourne sans regarde pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux : Vous ne pouvez pas prendre le passage piéton ?
 
 # Vous ne pouvez pas prendre la piste cyclable ?
 
