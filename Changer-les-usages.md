@@ -1,4 +1,8 @@
-Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien !
+Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Au repair café d'Orsay, Marianne évite les contenants en plastique et utilise des couvercles en tissu paraffiné. Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements .. 
+
+# Les sirops plutôt que les sodas
+
+rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutance au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/55dd6364-2e5b-41b7-b1fe-ee6488cffab9)
 
@@ -16,7 +20,10 @@ tout le monde est venu voir la tempête. Le parking de l'école de voile est ple
 
 # Vous ne pouvez pas prendre la piste cyclable ?
 
-Les sirops plutôt que les sodas
+scène de ville
+
+je prends le contre sens autorisé pour les vélos. Un jeune conducteur est pressé et je fais un soleil face à un conducteur pressé. Je roule la route dans le bon sens. Il y a une piste cyclable à sens unique mais de l'autre côté 
+
 
 les savonnettes plutôt que les bouteilles plastiques
 
