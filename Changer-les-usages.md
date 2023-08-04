@@ -18,3 +18,8 @@ les savonnettes plutôt que les bouteilles plastiques
 le café en poudre plutôt que les dosettes
 
 le sac à provision
+
+retrouvez le filet pratique pour faire ses courses ! 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a48ec491-9124-49f1-91eb-a97f42611f1d)
+
