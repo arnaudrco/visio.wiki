@@ -1,5 +1,9 @@
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Au repair café d'Orsay, Marianne évite les contenants en plastique et utilise des couvercles en tissu paraffiné. Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements .. 
 
+# Réparer à tout prix
+
+Ce lave linge était laissé à l'abandon par un professionnel indélicat : le hiblot était démonté, les cables débranchés, mais il n'avait pas oublié de facturer son temps et son déplacement. Réparer les appareils [électroménagers](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#r%C3%A9parer-lirr%C3%A9parable)
+
 # Les sirops plutôt que les sodas
 
 rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutance au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
