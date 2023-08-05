@@ -8,6 +8,12 @@ Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité
 
 Ce lave linge était laissé à l'abandon par un professionnel indélicat : le hublot était démonté, les câbles débranchés, mais il n'avait pas oublié de facturer son temps et son déplacement. Réparer les appareils [électroménagers](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager#r%C3%A9parer-lirr%C3%A9parable). Et le lave linge remarche
 
+# Éviter changer et améliorer
+
+Que faire pour le climat ? Réparer les objets produits par l'industrie contribue directement à réparer le climat. Repair Café International a calculé en 2019 que seules les 420 000 réparations réussies évitent jusqu'à 10 millions de kilos d'émissions de CO2. Éviter changer et améliorer sont 3 types d'action proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/). En réparant et avec la prise de conscience de notre environnement j'agis dans chaque domaine.
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/3382dbe0-3475-4431-ab7e-8c8b79434b38)
+
 # Changer les comportements
 
 ## Les sirops plutôt que les sodas
@@ -52,8 +58,7 @@ Les voitures chassées d'[Amsterdam](https://www.alamyimages.fr/demonstration-de
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0e799f88-e301-4b0f-8458-4f604aab63e0)
 
-
-Les bouchons supprimés en [ville](https://www.swissinfo.ch/fre/go%C3%BBt-de-bouchon-pour-le-pionnier-du-p%C3%A9age-urbain/17982944)
+Les bouchons supprimés à [Singapoure](https://www.swissinfo.ch/fre/go%C3%BBt-de-bouchon-pour-le-pionnier-du-p%C3%A9age-urbain/17982944)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/40071a6d-61de-4bc8-99fd-fa08266d7cf4)
 
