@@ -54,13 +54,19 @@ retrouvez le filet pratique pour faire ses courses !
 
 # références 
 
-Des habitants d'Amsterdam ont utilisé des pots de fleurs  contre la circulation des voitures. 12 octobre 1974 : Démonstration de vélos dans le centre-ville d'Amsterdam. Les voitures sont maintenant chassées d'[Amsterdam](https://www.alamyimages.fr/demonstration-de-velos-contre-la-circulation-des-voitures-dans-le-centre-ville-d-amsterdam-apercu-des-manifestants-de-velo-12-octobre-1974-manifestations-bicyclettes-pays-bas-agence-de-presse-du-xxe-siecle-photo-nouvelles-a-retenir-documentaire-photographie-historique-1945-1990-histoires-visuelles-l-histoire-humaine-du-xxe-siecle-immortaliser-des-moments-dans-le-temps-image429145515.html)
+12 octobre 1974 : Démonstration de vélos dans le centre-ville d'Amsterdam. Les voitures sont maintenant chassées d'[Amsterdam](https://www.alamyimages.fr/demonstration-de-velos-contre-la-circulation-des-voitures-dans-le-centre-ville-d-amsterdam-apercu-des-manifestants-de-velo-12-octobre-1974-manifestations-bicyclettes-pays-bas-agence-de-presse-du-xxe-siecle-photo-nouvelles-a-retenir-documentaire-photographie-historique-1945-1990-histoires-visuelles-l-histoire-humaine-du-xxe-siecle-immortaliser-des-moments-dans-le-temps-image429145515.html)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0e799f88-e301-4b0f-8458-4f604aab63e0)
 
 Les bouchons supprimés à [Singapoure](https://www.swissinfo.ch/fre/go%C3%BBt-de-bouchon-pour-le-pionnier-du-p%C3%A9age-urbain/17982944)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/40071a6d-61de-4bc8-99fd-fa08266d7cf4)
+
+# Aide toi !
+
+Des habitants d'Amsterdam ont utilisé des pots de fleurs contre les accidents de circulation dans le centre ville. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle ! 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c247d209-2494-4934-a994-b28f2fa34a39)
 
 
 Pages connexes :
