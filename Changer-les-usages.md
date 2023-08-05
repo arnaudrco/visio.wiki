@@ -12,7 +12,7 @@ Ce lave linge était laissé à l'abandon par un professionnel indélicat : le h
 
 Que faire pour le climat ? Réparer les objets produits par l'industrie contribue directement à réparer le climat. Repair Café International a calculé en 2019 que seules les 420 000 réparations réussies évitent jusqu'à 10 millions de kilos d'émissions de CO2. Éviter changer et améliorer sont 3 types d'action proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/). En réparant et avec la prise de conscience de notre environnement j'agis dans chaque domaine.
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/525fca26-5eb9-4e87-b02c-4be65e236a93)
+![image](https://github.com/arnaudrco/visio/assets/90700891/11f92c26-3ac0-4781-911a-524a55e6346a)
 
 # Changer les comportements
 
