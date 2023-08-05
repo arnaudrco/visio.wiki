@@ -64,6 +64,14 @@ Les bouchons supprimés à [Singapoure](https://www.swissinfo.ch/fre/go%C3%BBt-d
 
 # Aide toi !
 
+## ne pas subir 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7f351701-43dd-40e7-96dc-d8439a3cbb60)
+
+La devise d'un régiment et de Jean De Lattre
+
+Aide toi, le ciel t'aidera !
+
 Des habitants d'Amsterdam ont utilisé des pots de fleurs contre les accidents de circulation dans le centre ville. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle ! 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c247d209-2494-4934-a994-b28f2fa34a39)
