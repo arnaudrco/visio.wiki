@@ -68,6 +68,17 @@ Des habitants d'Amsterdam ont utilisé des pots de fleurs contre les accidents d
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c247d209-2494-4934-a994-b28f2fa34a39)
 
+résiste ! France Gall
+
+     Résiste
+     Prouve que tu existes
+     Cherche ton bonheur partout, va
+     Refuse ce monde égoïste
+     Résiste
+     Suis ton cœur qui insiste
+     Ce monde n'est pas le tien, viens
+     Bats-toi, signe et persiste
+     Résiste
 
 Pages connexes :
 
