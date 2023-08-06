@@ -96,6 +96,12 @@ Présentation de Nathan jeune éco-délégué du Lycée Blaise Pascal pour Festi
 
 Présentation pour Festisol 2021 [ici](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
 
+* une meilleure connaissance de sa consommation électrique permet de la réduire
+*  utiliser des capteurs intelligents pour réduire sa consommation électrique
+* utiliser des objets communicants : des objets connectés pour mieux contrôler sa consommation
+* des montages frugaux en énergie :  un simple automate "arduino" consomme moins d'énergie qu'un PC qui reste allumé
+*  utiliser des écrans papier à consommation nulle au repos
+
 ## ne pas subir 
 
 Des habitants d'Amsterdam ont utilisé des pots de fleurs pour bloquer les voiture et lutter contre les accidents de circulation dans le centre ville qui paraissaient une fatalité. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle
