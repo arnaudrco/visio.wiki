@@ -16,6 +16,20 @@ Que faire pour le climat ? Réparer les objets produits par l'industrie contribu
 
 Les effets indirects des réparations sur les objets industriels sont difficiles à mesurer ; le plus simple serait de prendre les tables du 6° rapport du GIEC (Éviter changer et améliorer) et les compléter par domaine ; un étudiant peut établir un questionnaire, faire un sondage, établir des listes d'actions possibles. L'industrie est le plus gros contributeur dans le bilan carbone ; cela ne se voit pas trop en France car avec nos achats nous délocalisons nos effets carbone : je suis assez optimiste sur l'effet d’entraînement que nous produisons
 
+## travailler par secteur
+
+* Industrie
+* Production énergétique
+* Transports
+* Bâtiment
+* Agriculture, Foresterie, et affectations des terres (AFAT)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1c04a2e2-950d-46de-a6f6-8ea8d69aac91)
+
+Extrait du rapport Shift [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+L’industrie est le plus gros émetteur de GES, avec 34% du total mondial. Les émissions liées à la production des matières premières pourront être compensées en combinant électrification des processus de production, recours aux biocarburants, captage et stockage du CO2, et efficacité technologique. L’industrie manufacturière pourra être largement décarbonée en basculant à des combustibles peu émissifs, comme l’hydrogène par exemple. La gestion raisonnée de la demande et le développement de l’économie circulaire aideront également à réduire le besoin en matières premières.
+
 # Changer les comportements
 
 ## Les sirops plutôt que les sodas
@@ -65,6 +79,23 @@ Les bouchons supprimés à [Singapoure](https://www.swissinfo.ch/fre/go%C3%BBt-d
 ![image](https://github.com/arnaudrco/visio/assets/90700891/40071a6d-61de-4bc8-99fd-fa08266d7cf4)
 
 # Aide toi !
+
+## l'enfer c'est les autres 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/68ba10c8-ecc5-4b09-94ca-2852f4cf9cd4)
+
+l'enfer c'est les autres mais ce n'est pas une raison de rejeter la faute sur les chinois qui polluent plus que nous ou sur les autres domaines pour continuer à prendre l'avion ou utiliser le numérique sans raison 
+
+## le numérique contribue au bilan carbone
+
+Présentation de Nathan pour Festisol 2021 
+
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
+
+
+
+
 
 ## ne pas subir 
 
