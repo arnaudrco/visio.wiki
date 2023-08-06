@@ -104,6 +104,8 @@ Présentation pour Festisol 2021 [ici](https://github.com/arnaudrco/visio/assets
 
 ## ne pas subir 
 
+Le maire de Villebon décide de donner la [priorité aux voitures](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-voitures)
+
 Des habitants d'Amsterdam ont utilisé des pots de fleurs pour bloquer les voiture et lutter contre les accidents de circulation dans le centre ville qui paraissaient une fatalité. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7f351701-43dd-40e7-96dc-d8439a3cbb60)
