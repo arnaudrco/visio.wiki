@@ -30,7 +30,7 @@ scène de bord de mer
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d8aae7d3-dbb3-41ea-b413-4d613808dd73)
 
-C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Aucun passage piéton à moins de 50 m. Un enfant a failli être écrasé. C'est un spectacle impressionnant et les effets de l'augmentation du niveau de la mer et de la destruction de la fin de la digue protégeant les maisons sont visibles. Le parking de l'école de voile est plein de voitures : tout le monde veut voir si possible depuis sa voiture. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux et me crie à travers sa vitre : Vous ne pouvez pas prendre le passage piéton ?
+C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Aucun passage piéton à moins de 50 m. Un enfant a failli être écrasé. C'est un spectacle impressionnant et les effets de l'augmentation du niveau de la mer et de la destruction de la fin de la digue protégeant les maisons sont visibles. Le parking de l'école de voile est plein de voitures : tout le monde veut voir si possible depuis sa voiture. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour des cours de natation. Le conducteur est furieux et me crie à travers sa vitre : Vous ne pouvez pas prendre le passage piéton ?
 
 ## Vous ne pouvez pas prendre la piste cyclable ?
 
