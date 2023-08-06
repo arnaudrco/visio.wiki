@@ -14,11 +14,13 @@ Que faire pour le climat ? Réparer les objets produits par l'industrie contribu
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/11f92c26-3ac0-4781-911a-524a55e6346a)
 
+Les effets indirects des réparations sur les objets industriels sont difficiles à mesurer ; le plus simple serait de prendre les tables du 6° rapport du GIEC (Éviter changer et améliorer) et les compléter par domaine ; un étudiant peut établir un questionnaire, faire un sondage, établir des listes d'actions possibles. L'industrie est le plus gros contributeur dans le bilan carbone ; cela ne se voit pas trop en France car avec nos achats nous délocalisons nos effets carbone : je suis assez optimiste sur l'effet d’entraînement que nous produisons
+
 # Changer les comportements
 
 ## Les sirops plutôt que les sodas
 
-rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutance au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
+rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutances (Manche) au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/55dd6364-2e5b-41b7-b1fe-ee6488cffab9)
 
@@ -28,7 +30,7 @@ scène de bord de mer
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d8aae7d3-dbb3-41ea-b413-4d613808dd73)
 
-C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Le parking de l'école de voile est plein de voitures. Aucun passage piéton à moins de 50 m. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux : Vous ne pouvez pas prendre le passage piéton ?
+C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Aucun passage piéton à moins de 50 m. Un enfant a failli être écrasé. C'est un spectacle impressionnant et les effets de l'augmentation du niveau de la mer et de la destruction de la fin de la digue protégeant les maisons sont visibles. Le parking de l'école de voile est plein de voitures : tout le monde veut voir si possible depuis sa voiture. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour les cours de voile. Le conducteur est furieux et me crie à travers sa vitre : Vous ne pouvez pas prendre le passage piéton ?
 
 ## Vous ne pouvez pas prendre la piste cyclable ?
 
