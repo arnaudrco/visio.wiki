@@ -90,7 +90,7 @@ l'enfer c'est les autres mais ce n'est pas une raison de rejeter la faute sur le
 
 ## le numérique contribue au bilan carbone
 
-Présentation de Nathan pour Festisol 2021 [ici](https://github.com/arnaudrco/festisol/blob/main/Pr%C3%A9sentation%201.0.pptx)
+Présentation de Nathan jeune éco-délégué du Lycée Blaise Pascal pour Festisol 2021 [ici](https://github.com/arnaudrco/festisol/blob/main/Pr%C3%A9sentation%201.0.pptx)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e901cd36-c3c3-4cee-8b72-9d3249c80881)
 
