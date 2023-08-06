@@ -80,6 +80,8 @@ Les bouchons supprimés à [Singapoure](https://www.swissinfo.ch/fre/go%C3%BBt-d
 
 # Aide toi !
 
+Réparer plutôt que jeter, recycler plutôt qu'acheter du neuf, améliorer sa consommation énergétique ... La liste des développements possibles reste à dessiner avec toutes les bonnes volontés [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+
 ## l'enfer c'est les autres 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/68ba10c8-ecc5-4b09-94ca-2852f4cf9cd4)
@@ -88,14 +90,11 @@ l'enfer c'est les autres mais ce n'est pas une raison de rejeter la faute sur le
 
 ## le numérique contribue au bilan carbone
 
-Présentation de Nathan pour Festisol 2021 
+Présentation de Nathan pour Festisol 2021 [ici](https://github.com/arnaudrco/festisol/blob/main/Pr%C3%A9sentation%201.0.pptx)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/e901cd36-c3c3-4cee-8b72-9d3249c80881)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
-
-
-
-
+Présentation pour Festisol 2021 [ici](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
 
 ## ne pas subir 
 
