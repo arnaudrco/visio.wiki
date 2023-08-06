@@ -32,7 +32,7 @@ L’industrie est le plus gros émetteur de GES, avec 34% du total mondial. Les 
 
 # Changer les comportements
 
-## Les sirops plutôt que les sodas
+## De l'eau plutôt que les sodas
 
 rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutances (Manche) au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
 
@@ -44,7 +44,7 @@ scène de bord de mer
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d8aae7d3-dbb3-41ea-b413-4d613808dd73)
 
-C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Aucun passage piéton à moins de 50 m. Un enfant a failli être écrasé. C'est un spectacle impressionnant et les effets de l'augmentation du niveau de la mer et de la destruction de la fin de la digue protégeant les maisons sont visibles. Le parking de l'école de voile est plein de voitures : tout le monde veut voir si possible depuis sa voiture. Une voiture s'arrête puis tourne sans regarder pour être le plus prêt possible. Je bloque la route pour faire passer des enfants venus pour des cours de natation. Le conducteur est furieux et me crie à travers sa vitre : Vous ne pouvez pas prendre le passage piéton ?
+C'est les vacances, les touristes logent à moins de 2 km de la mer, tout le monde est venu voir la tempête. Aucun passage piéton à moins de 50 m. Un enfant a failli être écrasé. C'est un spectacle impressionnant et les effets de l'augmentation du niveau de la mer et de la destruction de la fin de la digue protégeant les maisons sont visibles. Le parking de l'école de voile est plein de voitures : tout le monde veut voir si possible depuis sa voiture. Une voiture s'arrête puis tourne sans regarder pour être le plus prés possible. Je bloque la route pour faire passer des enfants venus pour des cours de natation. Le conducteur est furieux et me crie à travers sa vitre : Vous ne pouvez pas prendre le passage piéton ?
 
 ## Vous ne pouvez pas prendre la piste cyclable ?
 
@@ -60,7 +60,7 @@ Je regarde la largeur dans les rayons pour les produits courants. Les produits �
 
 * les savonnettes plutôt que les bouteilles plastiques de savon liquide 
 * le café en poudre plutôt que les dosettes
-* le sirop plutôt que les sodas
+* de l'eau plutôt que des sodas sucrés
 
 le sac à provision
 
