@@ -106,13 +106,26 @@ Présentation de Nathan jeune éco-délégué du Lycée Blaise Pascal pour Festi
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e901cd36-c3c3-4cee-8b72-9d3249c80881)
 
-Présentation pour Festisol 2021 [ici](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
+Présentation Festisol 2021 [ici](https://github.com/arnaudrco/visio/assets/90700891/7694c093-0728-4fe6-ac7f-a2229d4e3550)
 
 * une meilleure connaissance de sa consommation électrique permet de la réduire
 *  utiliser des capteurs intelligents pour réduire sa consommation électrique
 * utiliser des objets communicants : des objets connectés pour mieux contrôler sa consommation
 * des montages frugaux en énergie :  un simple automate "arduino" consomme moins d'énergie qu'un PC qui reste allumé
 *  utiliser des écrans papier à consommation nulle au repos
+
+* atelier du Repair Café en salle Baker  MJC
+* proposer un atelier autour du numérique "vert" 
+* utilisation des logiciels libres, 
+* surfer sur internet en limitant son impact écologique, ...
+
+montages 2021
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/34158630-e7b1-4271-b89e-45e36915b254)
+
+* Utiliser l’énergie solaire
+* Détecter le CO2
+* Recycler les objets en panne
 
 ## ne pas subir 
 
