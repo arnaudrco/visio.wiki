@@ -14,7 +14,7 @@ Que faire pour le climat ? Réparer les objets produits par l'industrie contribu
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/11f92c26-3ac0-4781-911a-524a55e6346a)
 
-Les effets indirects des réparations sur les objets industriels sont difficiles à mesurer ; le plus simple serait de prendre les tables du 6° rapport du GIEC (Éviter changer et améliorer) et les compléter par domaine ; un étudiant peut établir un questionnaire, faire un sondage, établir des listes d'actions possibles. L'industrie est le plus gros contributeur dans le bilan carbone ; cela ne se voit pas trop en France car avec nos achats nous délocalisons nos effets carbone : je suis assez optimiste sur l'effet d’entraînement que nous produisons
+Les effets indirects des réparations sur les objets industriels sont difficiles à mesurer ; le plus simple serait de prendre les tables du 6° rapport du GIEC (Éviter changer et améliorer) et les compléter par domaine ; un étudiant peut établir un questionnaire, faire un sondage, établir des listes d'actions possibles. L'industrie est le plus gros contributeur dans le bilan carbone ; cela ne se voit pas trop en France car avec nos achats nous délocalisons nos effets carbone : je suis assez optimiste sur l'effet d’entraînement que nous produisons. 
 
 ## travailler par secteur
 
@@ -29,6 +29,13 @@ Les effets indirects des réparations sur les objets industriels sont difficiles
 Extrait du rapport Shift [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
 L’industrie est le plus gros émetteur de GES, avec 34% du total mondial. Les émissions liées à la production des matières premières pourront être compensées en combinant électrification des processus de production, recours aux biocarburants, captage et stockage du CO2, et efficacité technologique. L’industrie manufacturière pourra être largement décarbonée en basculant à des combustibles peu émissifs, comme l’hydrogène par exemple. La gestion raisonnée de la demande et le développement de l’économie circulaire aideront également à réduire le besoin en matières premières.
+
+## Proposez des actions 
+
+### [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
+
+### [donner la priorité aux mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces)
+
 
 # Changer les comportements
 
