@@ -2,7 +2,19 @@
 
 # Références des associations
 
-partenaires de bures en transition [image](https://www.buresentransition.org/partenaires/)
+## Anumby
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/9a6cb2c6-853d-40d1-9554-9a663a2a9ebd)
+
+https://www.anumby.org/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/134f164c-bf04-4808-8606-54550fc916c4)
+
+partenaires de Orsay en transition
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/cc4d2823-4e3d-47b6-8ecd-7f7aed8f9e4e)
+
+partenaires de Bures en transition [image](https://www.buresentransition.org/partenaires/)
 
 Alma Mater 
 
@@ -10,8 +22,7 @@ Alma Mater
 
 # arbres
 
-
-Les références datent un peu (2016) ; la liste d'ouvrages est impressionnante ; travail remarquable
+Références complètes dans [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres) et les [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5581128e-149d-46d7-803e-ad5a5252b16d)
 
