@@ -50,6 +50,13 @@ Livre de Jancovici sur le Shift Project
 
 Timothée Parrique Ralentir ou périr: L'économie de la décroissance
 
+### IJC lab
+
+Partenaire [ijclab](https://www.ijclab.in2p3.fr/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/4cc69159-5731-469e-babc-cb9d4b0cd3d2)
+
+
 ## Engagement-civique
 
 lire les [travaux-universitaires]( https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#travaux-universitaires) dans [engagement-civique](https://github.com/arnaudrco/visio/wiki/Organigramme#engagement-civique)
@@ -58,7 +65,7 @@ lire les [travaux-universitaires]( https://github.com/arnaudrco/exemples/wiki/At
 
 Références de la page [Low Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech#r%C3%A9f%C3%A9rences)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/5218a267-c22b-4688-b279-44e6d070cf0f)
+![image](https://github.com/arnaudrco/visio/assets/90700891/c7fde258-a121-43f6-832d-97f4bcd297b8)
 
 
 ##  Jardins
