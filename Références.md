@@ -20,7 +20,7 @@ Alma Mater
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/268113b5-ef3b-4f7c-ad6d-71d1f097a9b6)
 
-# arbres
+# Jardins
 
 Références complètes dans [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres) et les [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 
