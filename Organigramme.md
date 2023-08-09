@@ -63,11 +63,16 @@ Arnaud arnaud@repaircafe-orsay.org
 Ghislaine et Georges  ghg.audi@gmail.com
 Françoise ( sympathisante )
 
-
 ## associations en collaboration
-* mdb
-* orsay en transition
-* Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
+
+### mdb
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/59d425d9-545c-4f0c-b705-e5bcb7302b64)
+
+### orsay et bures en transition
+
+### Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
+
 ## sponsors
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8393a772-c220-49e5-acdc-52d1a4375777)
 
