@@ -82,8 +82,17 @@ Françoise ( sympathisante )
 * MJC
 
 ## engagement civique
-* uni-cité
-* impact campus
+
+### uni-cité
+
+Adja a réalisé au repair café "Un temps pour les autres, un temps pour soi", le Service civique avec[uni-cité](https://www.uniscite.fr/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/e646af87-1173-43b8-8e58-0a1189975791)
+
+### impact campus
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6161254d-f54a-46eb-b485-942a4d1fffa6)
+
 
 moutarde.marc@gmail.com
 quentin.do@gmail.com
