@@ -14,7 +14,7 @@ partenaires de Orsay en transition
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/cc4d2823-4e3d-47b6-8ecd-7f7aed8f9e4e)
 
-partenaires de Bures en transition [image](https://www.buresentransition.org/partenaires/)
+[partenaires](https://www.buresentransition.org/partenaires/) de Bures en transition
 
 Alma Mater 
 
