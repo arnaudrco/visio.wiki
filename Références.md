@@ -20,7 +20,23 @@ Alma Mater
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/268113b5-ef3b-4f7c-ad6d-71d1f097a9b6)
 
-# Jardins
+# Références thématiques
+
+## climat
+
+références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b92aa081-7c7c-4911-9ea7-b4f1e442d537)
+
+Lire « La Glace et le Ciel » du français Claude Lorius 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/308676d2-96c3-4921-b45a-cf6689e67dc4)
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
+
+Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+##  Jardins
 
 Références complètes dans [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres) et les [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 
@@ -77,7 +93,9 @@ Claude BOURGUIGNON – Éditions Sang de la Terre
 L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
+1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
+1. [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
