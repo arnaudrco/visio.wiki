@@ -24,6 +24,14 @@ Association Low tech pour le [festival-low-tech](https://github.com/arnaudrco/vi
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/017734cc-3b5a-4946-a4ec-3b931d96989e)
 
+ [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces avec [mdb](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/be43f52e-ff73-4c63-bfb0-026640c13485)
+
+
+Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
+
+
 # Références thématiques
 
 ## climat
@@ -39,6 +47,16 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
 
 Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+### Lire 
+
+Livre de Jancovici sur le Shift Project
+
+Timothée Parrique Ralentir ou périr: L'économie de la décroissance
+
+## engagement-civique
+
+lire les [travaux-universitaires]( https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#travaux-universitaires) dans [engagement-civique](https://github.com/arnaudrco/visio/wiki/Organigramme#engagement-civique)
 
 ## Low Tech
 
