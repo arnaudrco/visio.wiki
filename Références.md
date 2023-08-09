@@ -42,8 +42,6 @@ références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLI
 
 Lire « La Glace et le Ciel » du français Claude Lorius 
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/308676d2-96c3-4921-b45a-cf6689e67dc4)
-
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
 
 Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
