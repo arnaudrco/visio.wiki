@@ -93,9 +93,13 @@ Adja a réalisé au repair café "Un temps pour les autres, un temps pour soi", 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6161254d-f54a-46eb-b485-942a4d1fffa6)
 
+Contacts Repair café Orsay
+* arnaud@repaircafe-orsay.org
+* patrick@repaircafe-orsay.org
 
-moutarde.marc@gmail.com
-quentin.do@gmail.com
+Contacts bénévoles étudiants au Repair café Orsay
+* moutarde.marc@gmail.com
+* quentin.do@gmail.com
 
 Archives des visios [ici](https://github.com/arnaudrco/visio/wiki)
 
