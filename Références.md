@@ -1,37 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# Références des associations
-
-## Anumby
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/9a6cb2c6-853d-40d1-9554-9a663a2a9ebd)
-
-https://www.anumby.org/
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/134f164c-bf04-4808-8606-54550fc916c4)
-
-partenaires de Orsay en transition [ici](https://www.facebook.com/orsayentransition/)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/cc4d2823-4e3d-47b6-8ecd-7f7aed8f9e4e)
-
-[partenaires](https://www.buresentransition.org/partenaires/) de Bures en transition
-
-Alma Mater 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/268113b5-ef3b-4f7c-ad6d-71d1f097a9b6)
-
-Association Low tech pour le [festival-low-tech](https://github.com/arnaudrco/visio/wiki/Fresque#2-3-septembre-participation-au-festival-low-tech) de St Rémy
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/017734cc-3b5a-4946-a4ec-3b931d96989e)
-
-Les [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces) avec [mdb](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/be43f52e-ff73-4c63-bfb0-026640c13485)
-
-
-Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
-
-
 # Références thématiques
 
 ## climat
@@ -145,6 +113,39 @@ Vision avec un [développement-IA-en-python](https://github.com/anumby-source/de
 
 
 intelligence-artificielle [ici](https://github.com/anumby-source/developpement-voiture/wiki#utilisation-de-lintelligence-artificielle-ia)
+
+
+# Références des associations
+
+## Anumby
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/9a6cb2c6-853d-40d1-9554-9a663a2a9ebd)
+
+https://www.anumby.org/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/134f164c-bf04-4808-8606-54550fc916c4)
+
+partenaires de Orsay en transition [ici](https://www.facebook.com/orsayentransition/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/cc4d2823-4e3d-47b6-8ecd-7f7aed8f9e4e)
+
+[partenaires](https://www.buresentransition.org/partenaires/) de Bures en transition
+
+Alma Mater 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/268113b5-ef3b-4f7c-ad6d-71d1f097a9b6)
+
+Association Low tech pour le [festival-low-tech](https://github.com/arnaudrco/visio/wiki/Fresque#2-3-septembre-participation-au-festival-low-tech) de St Rémy
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/017734cc-3b5a-4946-a4ec-3b931d96989e)
+
+Les [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces) avec [mdb](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/be43f52e-ff73-4c63-bfb0-026640c13485)
+
+
+Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
+
 
 # Sponsors
 
