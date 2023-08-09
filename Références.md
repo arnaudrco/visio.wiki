@@ -14,8 +14,6 @@ les sites institutionnels sont bien documentés :
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/317c764f-f834-42a3-b629-67cd590fc038)
 
-
-
 références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b92aa081-7c7c-4911-9ea7-b4f1e442d537)
@@ -29,6 +27,8 @@ Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC
 Livre de Jancovici sur le Shift Project
 
 Timothée Parrique Ralentir ou périr: L'économie de la décroissance
+
+Merci à Chris de Bures pour sa compilation
 
 ### IJC lab
 
