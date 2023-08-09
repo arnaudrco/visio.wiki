@@ -10,7 +10,7 @@ https://www.anumby.org/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/134f164c-bf04-4808-8606-54550fc916c4)
 
-partenaires de Orsay en transition
+partenaires de Orsay en transition [ici](https://www.facebook.com/orsayentransition/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/cc4d2823-4e3d-47b6-8ecd-7f7aed8f9e4e)
 
