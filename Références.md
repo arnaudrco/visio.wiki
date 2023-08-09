@@ -48,13 +48,11 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 
 Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
-### Lire 
-
 Livre de Jancovici sur le Shift Project
 
 Timothée Parrique Ralentir ou périr: L'économie de la décroissance
 
-## engagement-civique
+## Engagement-civique
 
 lire les [travaux-universitaires]( https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration#travaux-universitaires) dans [engagement-civique](https://github.com/arnaudrco/visio/wiki/Organigramme#engagement-civique)
 
