@@ -36,6 +36,18 @@ Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Un
 
 ## climat
 
+les sites institutionnels sont bien documentés :
+
+* http://geoconfluences.ens-lyon.fr/glossaire/reference-en-ecologie
+* https://www.ecologie.gouv.fr/sites/default/files/EIT%20-%20le%20guide%20pour%20agir%20dans%20les%20territoires.pdf
+* https://bonpote.com/les-livres-incontournables-sur-lenvironnement-et-le-climat/
+* https://www.genieecologique.fr/references-bibliographiques
+* https://www.persee.fr/doc/revec_1168-3651_2002_sup_57_9_6213
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/317c764f-f834-42a3-b629-67cd590fc038)
+
+
+
 références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b92aa081-7c7c-4911-9ea7-b4f1e442d537)
