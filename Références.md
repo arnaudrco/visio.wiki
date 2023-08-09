@@ -65,7 +65,7 @@ lire les [travaux-universitaires]( https://github.com/arnaudrco/exemples/wiki/At
 
 Références de la page [Low Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech#r%C3%A9f%C3%A9rences)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/c7fde258-a121-43f6-832d-97f4bcd297b8)
+![image](https://github.com/arnaudrco/visio/assets/90700891/c3de03f3-01f1-459b-aead-bb647ed11c7d)
 
 
 ##  Jardins
