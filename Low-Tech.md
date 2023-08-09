@@ -50,6 +50,9 @@ obsolescence des objets du quotidien comme les imprimantes, les batteries, les s
 # références
 
 ## Jean-Marc Jancovici
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1bcc266e-697a-4d99-ace5-744c3fee7798)
+
 tirer le maximum de pas grand chose, et c'est le meilleur défi pour un ingénieur ...
 Faire avec peu de moyens
 
