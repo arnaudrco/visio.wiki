@@ -24,7 +24,7 @@ Association Low tech pour le [festival-low-tech](https://github.com/arnaudrco/vi
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/017734cc-3b5a-4946-a4ec-3b931d96989e)
 
- [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces avec [mdb](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
+Les [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces) avec [mdb](https://mdb-idf.org/accident-mortel-a-villebon-yvette/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/be43f52e-ff73-4c63-bfb0-026640c13485)
 
