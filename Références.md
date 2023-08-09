@@ -20,6 +20,10 @@ Alma Mater
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/268113b5-ef3b-4f7c-ad6d-71d1f097a9b6)
 
+Association Low tech pour le [festival-low-tech](https://github.com/arnaudrco/visio/wiki/Fresque#2-3-septembre-participation-au-festival-low-tech) de St Rémy
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/017734cc-3b5a-4946-a4ec-3b931d96989e)
+
 # Références thématiques
 
 ## climat
@@ -35,6 +39,13 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
 
 Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+## Low Tech
+
+Références de la page [Low Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech#r%C3%A9f%C3%A9rences)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/5218a267-c22b-4688-b279-44e6d070cf0f)
+
 
 ##  Jardins
 
