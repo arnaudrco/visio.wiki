@@ -137,6 +137,15 @@ Claude BOURGUIGNON – Éditions Sang de la Terre
 L’élagage et la taille des arbres d’ornement
 Emmanuel MICHAU – Éditions IDF
 
+## Robots
+
+Vision avec un [développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/25443c7e-0b29-4c83-a12d-05c982ad1c72)
+
+
+intelligence-artificielle [ici](https://github.com/anumby-source/developpement-voiture/wiki#utilisation-de-lintelligence-artificielle-ia)
+
 # Sponsors
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f9731d15-de0d-45ad-8a9e-82c98af28698)
