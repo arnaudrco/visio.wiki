@@ -157,16 +157,15 @@ Les [mobilités douces](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#don
 
 Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Université, l’Association Bures-Orsay-Nature (ABON) et le Verger de l’Université
 
-### références des auteurs
+### autres références
 
 article de [Chris](https://arxiv.org/abs/2009.10185)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/acf2f582-e56a-4091-9e3f-72c450a83d2b)
 
-article [Arnaud](https://opg.optica.org/abstract.cfm)
+article de [Arnaud] (https://opg.optica.org/abstract.cfm?uri=cleo-2003-CThH5)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/22afe843-f070-48b1-a485-3d794456734d)
-?uri=cleo-2003-CThH5
 
 # Sponsors
 
