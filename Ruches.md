@@ -2,6 +2,11 @@
 
 # Réalisez une ruche connectée
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/528208e3-92b8-4238-ac10-e224c24741f9)
+
+
+[source](https://eduscol.education.fr/sti/sites/eduscol.education.fr.sti/files/ressources/pedagogiques/10629/10629-ruche-connectee.pdf)
+
 [source](https://www.pollinis.org/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a7925a47-708d-4c95-90f5-b180b08a76db)
