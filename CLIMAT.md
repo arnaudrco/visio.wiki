@@ -70,6 +70,9 @@ un ami m'a demandé la fin de la période glacière ; je ne savais pas mais sur 
 
 Le climat est mystérieux ; prévoir le temps à une semaine est difficile mais ... il est possible de prévoir sur le long terme en calculant notre bilan carbone !
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/ebcafdb5-4d38-4f7e-aca1-3d3a37646f10)
+
+Les variations ont pu être brutales : soyons optimistes pour le retour à des températures plus clémentes pour la vie !
 ### climat et CO2 sont directement reliés
 
 le lien entre climat et CO2 est clairement démontré 
