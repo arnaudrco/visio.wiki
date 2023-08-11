@@ -64,7 +64,7 @@ les accidents du climat sont nombreux et la Terre a subi des [période_glaciaire
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d5178e86-f30f-4000-b4a6-ea8e6a9a471a)
 
-un ami m'a demandé la fin de la période glacière : c'était il y a 17 000 ans
+un ami m'a demandé la fin de la période glacière ; je ne savais pas mais sur la fiche Wikipédia : c'était il y a 17 000 ans
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/67d85ae6-ccd0-4e94-a17f-33ca1b6daa1c)
 
