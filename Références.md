@@ -163,7 +163,7 @@ article de [Chris](https://arxiv.org/abs/2009.10185)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/acf2f582-e56a-4091-9e3f-72c450a83d2b)
 
-article de [Arnaud](https://opg.optica.org/abstract.cfm?uri=cleo-2003-CThH5) référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017/05/CTI_Expert_REICHART_Arnaud_201710.pdf)
+article de [Arnaud](https://opg.optica.org/abstract.cfm?uri=cleo-2003-CThH5) référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017/05/CTI_Expert_REICHART_Arnaud_201710.pdf) Aspects algorithmiques d'une vision fruste d'un robot embarquable  [ici](https://www.theses.fr/1988PA112328)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/22afe843-f070-48b1-a485-3d794456734d)
 
