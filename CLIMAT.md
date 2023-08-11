@@ -8,15 +8,15 @@
 
 Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
 
-Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _
+J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _. Cela me paraissait pourtant intéressant et des labos avaient répondus positivement pour un sujet pas très étayé pour un scientifique. J'ai pris mon courage à deux mains pour expliquer mon projet au grand public
 
-Etudiants hollandais au Repair Cafe Lab [source2020]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
+Étudiants hollandais au Repair Cafe Lab [source2020]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/77b2af5f-2257-4e7d-88b6-7d899637b80b)
 
 "impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab "
 
-Nous rentrons dans l'ére de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, soyons attentifs à l'environnement, changeons nos habitudes ! 
+Nous rentrons dans l’ère de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, soyons attentifs à l'environnement, changeons nos habitudes ! 
 
 ### réparer le climat
 
