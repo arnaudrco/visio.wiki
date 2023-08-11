@@ -58,6 +58,20 @@ Pour mémoire les 5 chantiers de 2002 [source](https://fr.m.wikipedia.org/wiki/N
 
 ## Climat et CO2
 
+### les accidents du climat 
+
+les accidents du climat sont nombreux et la Terre a subi des [période_glaciaire](https://fr.m.wikipedia.org/wiki/Derni%C3%A8re_p%C3%A9riode_glaciaire) très brutales 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d5178e86-f30f-4000-b4a6-ea8e6a9a471a)
+
+un ami m'a demandé la fin de la période glacière : c'était il y a 17 000 ans
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/67d85ae6-ccd0-4e94-a17f-33ca1b6daa1c)
+
+Le climat est mystérieux ; prévoir le temps à une semaine est difficile mais ... il est possible de prévoir sur le long terme en calculant notre bilan carbone !
+
+### climat et CO2 sont directement reliés
+
 le lien entre climat et CO2 est clairement démontré 
 
 Lire « La Glace et le Ciel » du français Claude Lorius 
@@ -65,6 +79,12 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 ![image](https://github.com/arnaudrco/visio/assets/90700891/308676d2-96c3-4921-b45a-cf6689e67dc4)
 
 « Qui aurait pu prédire la crise climatique ? » : Emmanuel Macron lors des vœux 2023 pense qu'il a été mal compris et il assure avoir voulu délivrer « plutôt un message d'alerte écologique ». [source](https://www.lemonde.fr/politique/article/2023/01/18/qui-aurait-pu-predire-la-crise-climatique-emmanuel-macron-s-explique-sur-sa-formulation_6158306_823448.html)
+
+### un problème de baignoire
+
+maintenant que nous savons que la température dépend du CO2, nous devons régler la production de CO2 : combien est produit, combien est consommé, c'est le bilan carbone, c'est un problème de baignoire. 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/da0eefef-b680-4c1c-b50b-fe3b7bbb325e)
 
 ## CO2 et industrie
 
