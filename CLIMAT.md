@@ -16,7 +16,7 @@ J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas ét�
 
 "impact de la mise en place d'un cycle vertueux de réparation sur le climat avec les ateliers participatifs que nous mettons en place au proto 204 avec le repair café d'Orsay, l'association ANUMBY Bures  et  le groupe environnement d’IJClab "
 
-Nous rentrons dans l’ère de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, soyons attentifs à l'environnement, changeons nos habitudes ! 
+Nous rentrons dans l’ère de l'anthropocène : nous pouvons agir sur le climat ; le lien entre climat et CO2 est clairement démontré ; 40% des émissions de CO2 viennent de l'industrie : ne plus jetez, soyons attentifs à l'environnement, [changeons nos habitudes](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
 ### réparer le climat
 
