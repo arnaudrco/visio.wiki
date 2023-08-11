@@ -15,7 +15,7 @@ Une station météo avec des capteurs [eduscol](https://eduscol.education.fr/sti
 
 les abeilles sont fragiles  ; comment distinguer une abeille d'un frelon asiatique ; j'ai commencé à discuter avec Patrick de reconnaissance de prédateurs 
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/84e4a06d-2d8a-4d19-89a7-6906556544d8)
+![image](https://github.com/arnaudrco/visio/assets/90700891/81ee09ed-9442-44a5-926b-9dee4c06cc7b)
 
 # références
 
