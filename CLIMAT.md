@@ -8,7 +8,7 @@
 
 Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
 
-J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _. Cela me paraissait pourtant intéressant et des labos avaient répondus positivement pour un sujet pas très étayé pour un scientifique. J'ai pris mon courage à deux mains pour expliquer mon projet au grand public
+J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _. Cela me paraissait pourtant intéressant et des labos avaient répondu positivement pour un sujet pas très étayé pour un scientifique. J'ai pris mon courage à deux mains pour expliquer mon projet au grand public
 
 Étudiants hollandais au Repair Cafe Lab [source2020]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
 
@@ -88,6 +88,11 @@ Lire « La Glace et le Ciel » du français Claude Lorius
 maintenant que nous savons que la température dépend du CO2, nous devons régler la production de CO2 : combien est produit, combien est consommé, c'est le bilan carbone, c'est un problème de baignoire. 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/da0eefef-b680-4c1c-b50b-fe3b7bbb325e)
+
+Actuellement notre bilan est mauvais : nous consommons en environ 6 mois notre quota admissible annuel ( à vérifier )
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d7085968-8e5e-4a6a-9da4-93c4c0757853)
+
 
 ## CO2 et industrie
 
