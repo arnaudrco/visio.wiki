@@ -92,7 +92,7 @@ maintenant que nous savons que la température dépend du CO2, nous devons régl
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/da0eefef-b680-4c1c-b50b-fe3b7bbb325e)
 
-Actuellement notre bilan est mauvais : nous consommons en environ 6 mois notre quota admissible annuel ( à vérifier )
+Actuellement notre bilan est mauvais : nous consommons en environ 6 mois notre quota admissible annuel ( à mettre à jour )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/2dd0eebb-7d47-458e-aabb-ba13e7f64774)
 
