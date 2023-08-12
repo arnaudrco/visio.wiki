@@ -8,7 +8,7 @@
 
 Appel à projets « science avec et pour la société - SAPS 2023 » réservé aux associations et destiné à soutenir des projets favorisant les échanges entre la communauté scientifique et la société dans une optique de partage des connaissances et de diffusion de la culture scientifique, technique et industrielle et/ou d'implication citoyenne.
 
-J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _. Cela me paraissait pourtant intéressant et des labos avaient répondu positivement pour un sujet pas très étayé pour un scientifique. J'ai pris mon courage à deux mains pour expliquer mon projet au grand public
+J'étais très vexé. Le Repair Café Orsay a propose un projet qui n'a pas été accepté parce qu'il était _sans demande de financement _. Cela me paraissait pourtant intéressant et des labos avaient répondu positivement pour un sujet qui n'était pas très étayé et avec peu de mesures objectives pour un scientifique. J'ai pris mon courage à deux mains pour expliquer mon projet au grand public.   
 
 Étudiants hollandais au Repair Cafe Lab [source2020]( https://repaircafe.org/wp-content/uploads/2020/12/Jaarverslag_2019_web-2.pdf)
 
