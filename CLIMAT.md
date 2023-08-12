@@ -37,6 +37,9 @@ ne jetons pas les objets, soyons attentifs à notre environnement, changeons nos
 
 pour réparer nous même, nous observons le mieux possible, et nous prenons conscience de la fragilité des objets pour les faire durer plus longtemps (ou pas), de la façon dont leur conception nous rend frugaux (ou pas).
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/861de8ef-85d6-4cf9-a08f-2652ad2f17ca)
+
+
 Pour mémoire les 5 chantiers de 2002 [source](https://fr.m.wikipedia.org/wiki/Notre_maison_br%C3%BBle_et_nous_regardons_ailleurs)
 
 * Le premier est le réchauffement climatique, concernant lequel, partant du constat que celui-ci peut encore être réversible, il appelle à la solidarité internationale, notamment à la ratification du Protocole de Kyoto par les grands pays industrialisés.
