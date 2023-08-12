@@ -171,8 +171,7 @@ J'ai utilisé des références lorsqu'elles existaient [rapport-sur-l-etat-de-l-
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c5354ef8-93b7-443c-8ff7-d6e657129146)
 
-
-Pages connexes
+* [références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 * [Atelier Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
