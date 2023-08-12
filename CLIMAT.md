@@ -165,6 +165,13 @@ Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftpr
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/56d8adbe-6325-40be-8ae8-6b2aeebdcd86)
 
+# références
+
+J'ai utilisé des références lorsqu'elles existaient [rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales](https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c5354ef8-93b7-443c-8ff7-d6e657129146)
+
+
 Pages connexes
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
