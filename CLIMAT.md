@@ -93,7 +93,7 @@ Actuellement notre bilan est mauvais : nous consommons en environ 6 mois notre q
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/2dd0eebb-7d47-458e-aabb-ba13e7f64774)
 
-mais les efforts sont payants
+mais les efforts sont payants [source](https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/77c05a71-e2d4-4ea2-b523-40e62e75d070)
 
