@@ -128,6 +128,16 @@ intelligence-artificielle [ici](https://github.com/anumby-source/developpement-v
 
 # Références des associations
 
+## associations d'accueil
+
+Solidarités Nouvelles pour le Logement [SNL groupement GLS d'Orsay](https://www.snl-union.org/ou-nous-trouver/snl-essonne/gls-dorsay/)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/5d81254d-9355-4700-8f2a-b7c2ac583381)
+
+Sesame [residence-accueil-sesame-orsay](https://www.fondation-amisdelatelier.org/etablissements/residence-accueil-sesame-orsay)
+
+![image](https://github.com/arnaudrco/festisol/assets/90700891/3d0bc61f-af7f-4347-9a1f-0d7e9fd0e585)
+
 ## Anumby
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/9a6cb2c6-853d-40d1-9554-9a663a2a9ebd)
