@@ -130,7 +130,11 @@ intelligence-artificielle [ici](https://github.com/anumby-source/developpement-v
 
 ## associations d'accueil
 
-Solidarités Nouvelles pour le Logement [SNL groupement GLS d'Orsay](https://www.snl-union.org/ou-nous-trouver/snl-essonne/gls-dorsay/)
+Solidarités Nouvelles pour le Logement [ici](https://www.solidarites-nouvelles-logement.org/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d43ddf25-4881-47c5-9312-be19682554b3)
+
+[SNL groupement GLS d'Orsay](https://www.snl-union.org/ou-nous-trouver/snl-essonne/gls-dorsay/)
 
 ![image](https://github.com/arnaudrco/festisol/assets/90700891/5d81254d-9355-4700-8f2a-b7c2ac583381)
 
