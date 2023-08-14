@@ -9,10 +9,9 @@
 * les cours des ECOCLIM niveau mastère  : https://indico.ijclab.in2p3.fr/event/7951/contributions/
 * un livret explicatif plus basique, datant de 2014 mais toujours d'actualité : https://www.cea.fr/comprendre/Pages/climat-environnement/climat.aspx
 
-Eléments de base du cours CEA 
+Éléments de base du cours CEA (Bilan radiatif, moyenne annuelle)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/43ebcc26-7ec3-4aa9-ae1a-80480c12fe8b)
-
 
 les sites institutionnels sont bien documentés :
 
