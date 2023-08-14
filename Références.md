@@ -7,8 +7,7 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/1cef3790-e2df-4a25-b0f5-f6b68ede6d57)
 
 * les cours des ECOCLIM niveau mastère  : https://indico.ijclab.in2p3.fr/event/7951/contributions/
-* un livret explicatif plus basique, datant de 2014 mais toujours d'actualité : http://www.cea.fr/comprendre/Pages/climat-environnement/climat.aspx‌
-
+* un livret explicatif plus basique, datant de 2014 mais toujours d'actualité : https://www.cea.fr/comprendre/Pages/climat-environnement/climat.aspx
 
 les sites institutionnels sont bien documentés :
 
