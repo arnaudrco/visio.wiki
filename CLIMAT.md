@@ -157,6 +157,10 @@ L'atlas interactif du GIEC montre l’avenir de la planète [ici](https://intera
 
 # références
 
+pour le grand public ce numéro spécial est remarquable : non, je n'ai pas été payé !
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/ebc70208-290f-47a2-ac45-684777abcb8b)
+
 J'ai utilisé les références avec leurs dernières mise à jour [rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales](https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c5354ef8-93b7-443c-8ff7-d6e657129146)
