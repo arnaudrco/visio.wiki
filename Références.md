@@ -4,6 +4,12 @@
 
 ## climat
 
+
+
+les cours des ECOCLIM niveau mastère  : http://indico.ijclab.in2p3.fr/event/7951/contributions/‌
+un livret explicatif plus basique, datant de 2014 mais toujours d'actualité : http://www.cea.fr/comprendre/Pages/climat-environnement/climat.aspx‌
+
+
 les sites institutionnels sont bien documentés :
 
 * http://geoconfluences.ens-lyon.fr/glossaire/reference-en-ecologie
