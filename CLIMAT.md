@@ -155,9 +155,13 @@ L'atlas interactif du GIEC montre l’avenir de la planète [ici](https://intera
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/fe1f2a3b-26f1-448e-b75e-38c720c24a7c)
 
-## SHIFT project
+# références
 
-Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+J'ai utilisé les références avec leurs dernières mise à jour [rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales](https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c5354ef8-93b7-443c-8ff7-d6e657129146)
+
+SHIFT project : Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a17232c2-5711-4980-8ff9-c054b74d70ad)
 
@@ -165,11 +169,31 @@ Synthèse vulgarisée du WGIII du 6ème rapport du GIEC [ici](https://theshiftpr
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/56d8adbe-6325-40be-8ae8-6b2aeebdcd86)
 
-# références
+les sites institutionnels sont bien documentés :
 
-J'ai utilisé des références lorsqu'elles existaient [rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales](https://www.notre-environnement.gouv.fr/rapport-sur-l-etat-de-l-environnement/international/comparaisons-internationales/article/l-empreinte-carbone-comparaisons-mondiales)
+* http://geoconfluences.ens-lyon.fr/glossaire/reference-en-ecologie
+* https://www.ecologie.gouv.fr/sites/default/files/EIT%20-%20le%20guide%20pour%20agir%20dans%20les%20territoires.pdf
+* https://bonpote.com/les-livres-incontournables-sur-lenvironnement-et-le-climat/
+* https://www.genieecologique.fr/references-bibliographiques
+* https://www.persee.fr/doc/revec_1168-3651_2002_sup_57_9_6213
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/c5354ef8-93b7-443c-8ff7-d6e657129146)
+![image](https://github.com/arnaudrco/visio/assets/90700891/317c764f-f834-42a3-b629-67cd590fc038)
+
+références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b92aa081-7c7c-4911-9ea7-b4f1e442d537)
+
+Lire « La Glace et le Ciel » du français Claude Lorius 
+
+![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
+
+Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC [source](https://theshiftproject.org/article/climat-synthese-vulgarisee-giec-wg3-shifters/)
+
+Livre de Jancovici sur le Shift Project
+
+Timothée Parrique Ralentir ou périr: L'économie de la décroissance
+
+Merci à Chris de Bures pour sa compilation
 
 * [références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
