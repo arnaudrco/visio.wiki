@@ -179,10 +179,6 @@ les sites institutionnels sont bien documentés :
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/317c764f-f834-42a3-b629-67cd590fc038)
 
-références complètes sur [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/b92aa081-7c7c-4911-9ea7-b4f1e442d537)
-
 Lire « La Glace et le Ciel » du français Claude Lorius 
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/e844657c-03da-4e74-80c4-b2b5f161a1bd)
