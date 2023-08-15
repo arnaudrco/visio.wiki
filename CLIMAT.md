@@ -8,6 +8,18 @@ Un ami français marié à une argentine me faisait la réflexion que les argent
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/5b0adf03-8853-4b35-bdce-3b633e388178)
 
+## S'adapter ou non 
+
+ce n'est pas le pari de Pascal ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas avec la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) : adapter vous plutôt 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/08bc39d9-21bd-4b5e-95ba-3925d9f0ccc6)
+
+## Faire une analyse globale
+
+Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois prendre avoir une vision système
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/71c270a3-468b-4e4c-950c-73a489ba7812)
+
 
 ## dispositifs de soutien et d'accompagnement aux actions sciences-société
 
