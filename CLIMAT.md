@@ -10,13 +10,13 @@ Un ami français marié à une argentine me faisait la réflexion que les argent
 
 ## S'adapter ou non 
 
-ce n'est pas le pari de Pascal ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas avec la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) : adapter vous plutôt 
+ce n'est pas refaire le pari de Pascal que de croire que la technologie va me sauver ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas. Je peux aussi faire de la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) : adaptez vous ! 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/08bc39d9-21bd-4b5e-95ba-3925d9f0ccc6)
 
 ## Faire une analyse globale
 
-Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois prendre avoir une vision système
+Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois  avoir une vision système
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/71c270a3-468b-4e4c-950c-73a489ba7812)
 
