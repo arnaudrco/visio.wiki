@@ -20,6 +20,7 @@ Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/71c270a3-468b-4e4c-950c-73a489ba7812)
 
+Je fais des efforts pour la planète en changeant pour une voiture électrique mais je ne veux pas me restreindre pour mes voyages en avion : quels sont les choix les plus efficaces pour la planète ? lire [éviter-changer-et-améliorer](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#%C3%A9viter-changer-et-am%C3%A9liorer) 
 
 ## dispositifs de soutien et d'accompagnement aux actions sciences-société
 
