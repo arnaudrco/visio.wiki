@@ -16,7 +16,7 @@ ce n'est pas refaire le pari de Pascal que de croire que la technologie va me sa
 
 ## Faire une analyse globale
 
-Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois  avoir une vision système
+Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois  avoir une vision système comme autrefois [les architectes du moyen age](https://github.com/anumby-source/jouets/wiki/Math#architecture-du-moyen-age)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/71c270a3-468b-4e4c-950c-73a489ba7812)
 
