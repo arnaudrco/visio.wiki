@@ -23,6 +23,7 @@ ce n'est pas refaire le pari de Pascal pour la Terre que de croire que la techno
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0ed2ff74-2c5c-4217-8bfe-f5cdd9b5f422)
 
+"Et si la transition énergétique et nos efforts d’innovation devaient se concentrer plutôt sur les technologies sobres, agiles et résilientes, la mise en œuvre d’une sobriété organisée et systémique, la conception d’objets moins perfectionnés mais réparables et durables, un meilleur « discernement technologique » au lieu d’une course en avant effrénée ? [source](https://www.musee-prehistoire-idf.fr/fr/fiche-evenement/la-technologie-va-t-elle-nous-sauver)"
 
 ## Faire une analyse globale
 
