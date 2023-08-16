@@ -33,7 +33,7 @@ L’industrie est le plus gros émetteur de GES, avec 34% du total mondial. Les 
 ## Proposez des actions (liste non exhaustive)
 
 
-* [actions anciennes](https://github.com/arnaudrco/visio/wiki#actions)
+* [actions passées](https://github.com/arnaudrco/visio/wiki#actions)
 * [Le photo voltaïque expliqué aux enfants](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires#le-photo-volta%C3%AFque-expliqu%C3%A9-aux-enfants)
 ...
 * [engagement-citoyen](https://github.com/arnaudrco/visio/wiki#engagement-citoyen)
