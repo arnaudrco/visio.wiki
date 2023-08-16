@@ -4,9 +4,14 @@
 
 ## Une réflexion peu scientifique
 
-Un ami français marié à une argentine me faisait la réflexion que les argentins ne jettent pas : ils réparent. D'autres considérations sont à prendre en compte comme les crises économiques ou les énormes troupeaux .. mais ils sont meilleurs [Liste_des_pays_par_émissions_de_dioxyde_de_carbone_par_habitant](https://fr.wikipedia.org/wiki/Liste_des_pays_par_%C3%A9missions_de_dioxyde_de_carbone_par_habitant)
+Un ami français marié à une argentine me faisait la réflexion que les argentins ne jettent pas : ils réparent. D'autres considérations sont à prendre en compte comme les crises économiques ou les énormes troupeaux argentins pas bons pour le climat .. mais ils sont meilleurs [Liste_des_pays_par_émissions_de_dioxyde_de_carbone_par_habitant](https://fr.wikipedia.org/wiki/Liste_des_pays_par_%C3%A9missions_de_dioxyde_de_carbone_par_habitant)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/5b0adf03-8853-4b35-bdce-3b633e388178)
+
+En 2017, le plus mauvais élève était le Qatar
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d3248270-68fe-4368-bb8d-92e0777fd273)
+
 
 ## S'adapter ou non 
 
