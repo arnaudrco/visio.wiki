@@ -15,9 +15,14 @@ En 2017, le plus mauvais élève était le Qatar
 
 ## S'adapter ou non 
 
-ce n'est pas refaire le pari de Pascal que de croire que la technologie va me sauver ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas. Je peux aussi faire de la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) : adaptez vous ! 
+Le pari de Pascal portait sur notre vie future au Ciel.
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/08bc39d9-21bd-4b5e-95ba-3925d9f0ccc6)
+
+ce n'est pas refaire le pari de Pascal pour la Terre que de croire que la technologie va me sauver ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas. Je peux aussi faire de la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech) : adaptez vous ! 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/0ed2ff74-2c5c-4217-8bfe-f5cdd9b5f422)
+
 
 ## Faire une analyse globale
 
