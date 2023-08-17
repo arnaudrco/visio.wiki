@@ -11,10 +11,7 @@ voici une [boite-a-musique](https://github.com/arnaudrco/exemples/blob/main/read
 et plein d'autres [exemples](https://github.com/arnaudrco/exemples)
 
 
-
-
-Pages connexes :
-
+1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages) dans  [jouets](https://github.com/anumby-source/jouets/wiki)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
