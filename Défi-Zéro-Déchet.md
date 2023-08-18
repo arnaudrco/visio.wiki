@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
+![image](https://github.com/arnaudrco/visio/assets/90700891/50db69eb-814c-45ab-ada4-613934da0c89)
 
 # Défi Zéro Déchet 2024
 
