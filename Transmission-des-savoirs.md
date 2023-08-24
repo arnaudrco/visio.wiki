@@ -4,12 +4,15 @@ RC Académie : la transmission des savoirs pour le repair café
 
 # Nouveaux repair café
 
+Ce n'est pas simple d'ouvrir un nouveau repair café et il n'y a pas toujours un repair café près de chez vous ? Les bénévoles sont très heureux de donner des conseils pour ouvrir un nouveau repair café. Claudia qui vient de Bièvre, est nouvelle mais elle remplit déjà très bien les fiches des objets à réparer de notre application Kawapp sous l’oeil de Marianne !
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/94e1573a-0d79-4dcd-8f77-34058e18e28d)
+
+Venez prendre des conseils avec nous. Magny-les-Hameaux a son repair café depuis la fin du confinement https://magny-les-hameaux.fr/agenda/repair-cafe-2
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a1af5e9f-6f90-4082-b829-f38e7692826c)
 
-https://magny-les-hameaux.fr/agenda/repair-cafe-2
-
-
-nous ne sommes pas des professionnels de la réparation mais des bonnes volontés bénévoles qui s'entraident et se complètent 
+Nous ne sommes pas des professionnels de la réparation mais des bonnes volontés bénévoles qui s'entraident et se complètent 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ec89cd82-a33c-4edd-b3a0-d10cdd978609)
 
