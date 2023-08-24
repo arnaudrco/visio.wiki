@@ -6,7 +6,7 @@
 
 ## réparer plutôt que détruire
 
-"Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' ADEME ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
+"Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' ADEME pour [lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes](https://github.com/arnaudrco/visio/wiki/CLIMAT#lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes) ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
 
 ## Une réflexion peu scientifique
 
