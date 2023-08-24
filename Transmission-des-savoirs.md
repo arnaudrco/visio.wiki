@@ -2,6 +2,13 @@ RC Académie : la transmission des savoirs pour le repair café
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Nouveaux repair café
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a1af5e9f-6f90-4082-b829-f38e7692826c)
+
+https://magny-les-hameaux.fr/agenda/repair-cafe-2
+
+
 nous ne sommes pas des professionnels de la réparation mais des bonnes volontés bénévoles qui s'entraident et se complètent 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ec89cd82-a33c-4edd-b3a0-d10cdd978609)
