@@ -2,11 +2,13 @@ RC Académie : la transmission des savoirs pour le repair café
 
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# Nouveaux repair café
+# Ouvrir un nouveau repair café
 
 Ce n'est pas simple d'ouvrir un nouveau repair café et il n'y a pas toujours un repair café près de chez vous ? Les bénévoles sont très heureux de donner des conseils pour ouvrir un nouveau repair café. Claudia qui vient de Bièvre, est nouvelle mais elle remplit déjà très bien les fiches des objets à réparer de notre application Kawapp sous l’oeil de Marianne !
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/94e1573a-0d79-4dcd-8f77-34058e18e28d)
+
+A lire aussi sur le site https://www.repaircafe-orsay.org/vacances-au-proto/
 
 Venez prendre des conseils avec nous. Magny-les-Hameaux a son repair café depuis la fin du confinement https://magny-les-hameaux.fr/agenda/repair-cafe-2
 
