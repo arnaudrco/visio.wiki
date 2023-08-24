@@ -4,6 +4,10 @@
 
 # Le climat et le repair café Orsay
 
+## réparer plutôt que détruire
+
+"Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' ADEME ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
+
 ## Une réflexion peu scientifique
 
 Un ami français marié à une argentine me faisait la réflexion que les argentins ne jettent pas : ils réparent. D'autres considérations sont à prendre en compte comme les crises économiques ou les énormes troupeaux argentins pas bons pour le climat .. mais ils sont meilleurs [Liste_des_pays_par_émissions_de_dioxyde_de_carbone_par_habitant](https://fr.wikipedia.org/wiki/Liste_des_pays_par_%C3%A9missions_de_dioxyde_de_carbone_par_habitant)
