@@ -6,7 +6,11 @@
 
 ## réparer plutôt que détruire
 
-"Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' ADEME pour [lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes](https://github.com/arnaudrco/visio/wiki/CLIMAT#lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes) ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
+"Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' [ADEME](https://presse.ademe.fr/2023/06/les-jeunes-de-15-a-25-ans-et-la-crise-environnementale-une-preoccupation-qui-se-traduit-encore-timidement-dans-les-comportements.html?utm_campaign=Newsletter_ADEME_ACTUS_359&utm_source=Connect&utm_medium=email) pour [lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes](https://github.com/arnaudrco/visio/wiki/CLIMAT#lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes) ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
+
+Source  : 
+!
+
 
 ## Une réflexion peu scientifique
 
