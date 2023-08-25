@@ -73,12 +73,6 @@ Références complètes dans [planter-des-arbres](https://github.com/arnaudrco/e
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5581128e-149d-46d7-803e-ad5a5252b16d)
 
-## économie
-
-Comment comprendre notre environnement sans eux ; comment choisir ? je rends hommage à Daniel Cohen 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/6dba6649-80b9-4021-a85c-1e50898fbbf2)
-
 
 1001 mots de l’environnement et du développement durable
 Collectif – Éditions Récyconsult
@@ -141,6 +135,12 @@ Vision avec un [développement-IA-en-python](https://github.com/anumby-source/de
 intelligence-artificielle [ici](https://github.com/anumby-source/developpement-voiture/wiki#utilisation-de-lintelligence-artificielle-ia)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b78ae4d7-9d28-4578-8798-4d0c8658d625)
+
+## économie
+
+Comment comprendre notre environnement sans eux ; comment choisir ? je rends hommage à Daniel Cohen 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6dba6649-80b9-4021-a85c-1e50898fbbf2)
 
 # Références des associations
 
