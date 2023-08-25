@@ -39,6 +39,14 @@ Pour la première fois en France. Les organisateurs nous ont contactés parce qu
 
 Table ronde [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low-Tech)
 
+## 10 septembre Forum des associations
+
+dimanche 10 septembre 2023 9:00 - 17:00
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/0cf93e7e-9875-46b9-a158-de20a357022d)
+
+Forum [journee-des-associations](https://www.mairie-orsay.fr/temps-libre/tous-les-evenements/458-temps-forts/5059-journee-des-associations)
+
 ##  2-3 septembre Participation au festival Low Tech 
 
 https://lowtechvalleechevr.wixsite.com/asso
