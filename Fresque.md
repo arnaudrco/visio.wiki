@@ -27,7 +27,7 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 ## novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
-![image](https://github.com/arnaudrco/festisol/assets/90700891/6473c1d6-8518-4e82-9644-acb45d48e2c5)
+![image](https://github.com/arnaudrco/visio/assets/90700891/b5e3d420-c980-478c-811c-8515051c29f2)
 
 ##  20, 21 et 22 octobre 2023 [Journées Nationales de la Réparation](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/)
 
