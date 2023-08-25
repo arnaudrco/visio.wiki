@@ -73,6 +73,13 @@ Références complètes dans [planter-des-arbres](https://github.com/arnaudrco/e
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/5581128e-149d-46d7-803e-ad5a5252b16d)
 
+## économie
+
+Comment comprendre notre environnement sans eux ; comment choisir ? je rends hommage à Daniel Cohen 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6dba6649-80b9-4021-a85c-1e50898fbbf2)
+
+
 1001 mots de l’environnement et du développement durable
 Collectif – Éditions Récyconsult
 Appréciation de la fertilité du sol
