@@ -63,6 +63,8 @@ Page de la ville de Palaiseau [ici]( https://www.ville-palaiseau.fr/epanouissant
 ## [Villebon sur Yvette](https://www.mjcvillebon.org/les-actions/boby-bricole-repair-cafe/?doing_wp_cron=1692982961.1312301158905029296875)
 * MJC Boby Lapointe, 8 rue des maraîchers, 91140 Villebon sur Yvette
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/3623e1f3-363b-4cea-858e-f0e761642d5b)
+
 Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php) ou dans le monde [ici](https://www.repaircafe.org/fr/visiter/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e8d52837-173d-4faa-875b-619fd5407d22)
