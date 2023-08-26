@@ -1,14 +1,13 @@
-
 <table>
 	
-	<tr>
+<tr>
 		<td width="126" style="border: 1px solid #000000; padding: 0cm 0.19cm"><p align="justify">
 			Mercredi</p>
 		</td>
 		<td width="448" style="border: 1px solid #000000; padding: 0cm 0.19cm"><p align="justify">
 			Samedi</p>
 		</td>
-	</tr>
+</tr>
 	<tr>
 		<td rowspan="5" width="126" style="border: 1px solid #000000; padding: 0cm 0.19cm"><p>
 			10h-12h&nbsp;: RC Orsay, Proto 204</p>
