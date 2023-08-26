@@ -1,4 +1,4 @@
-# horaires d'ouverture 
+# Horaires d'ouverture 
 <table>
 	
 <tr>
