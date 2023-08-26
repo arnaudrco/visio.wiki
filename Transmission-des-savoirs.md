@@ -48,16 +48,19 @@ Page de la ville de Palaiseau [ici]( https://www.ville-palaiseau.fr/epanouissant
 
 # Trouver un Repair Café
 
-* Bures sur Yvette : https://labeillecool.org/repair-cafe/
+![image](https://github.com/arnaudrco/visio/assets/90700891/c5ebb03b-ef9c-442e-9ffa-baa94b854311)
+
+
+## Bures sur Yvette : https://labeillecool.org/repair-cafe/
 * Maison de l’Écologie et de la Transition, rue Descartes, Bures-sur-Yvette
 * Gometz le Châtel :
 * Salle Devos, 76 rue Saint Nicolas, Gometz-le-Châtel 
-* Orsay : https://www.repaircafe-orsay.org/
+## Orsay : https://www.repaircafe-orsay.org/
 * Maison des Muses, 7b, avenue Saint-Laurent, Orsay
 * Bâtiment 204 (Proto 204) rue Ampère, Campus Vallée d’Orsay, Bures sur Yvette
-* Palaiseau :
+## Palaiseau :
 * Maison Jacques Audiberti, 56 rue du Moulin, 91120 Palaiseau
-* Villebon sur Yvette : https://www.mjcvillebon.org/les-actions/boby-bricole-repair-cafe/?doing_wp_cron=1692982961.1312301158905029296875
+## Villebon sur Yvette : https://www.mjcvillebon.org/les-actions/boby-bricole-repair-cafe/?doing_wp_cron=1692982961.1312301158905029296875
 * MJC Boby Lapointe, 8 rue des maraîchers, 91140 Villebon sur Yvette
 
 Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-paris-05.ouvaton.org/rc-idf.php) ou dans le monde [ici](https://www.repaircafe.org/fr/visiter/)
