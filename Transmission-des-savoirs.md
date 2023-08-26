@@ -1,24 +1,4 @@
 
-<head>
-	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
-	<title></title>
-	<meta name="generator" content="LibreOffice 6.4.7.2 (Linux)"/>
-	<meta name="author" content="MOUTARDE Marianne"/>
-	<meta name="created" content="2023-08-25T16:50:00"/>
-	<meta name="changed" content="2023-08-26T13:26:56.503037562"/>
-	<meta name="AppVersion" content="16.0000"/>
-	<meta name="Company" content="CEA"/>
-	<meta name="DocSecurity" content="0"/>
-	<meta name="HyperlinksChanged" content="false"/>
-	<meta name="LinksUpToDate" content="false"/>
-	<meta name="ScaleCrop" content="false"/>
-	<meta name="ShareDoc" content="false"/>
-	<style type="text/css">
-		@page { size: 21cm 29.7cm; margin: 2.5cm }
-		p { margin-bottom: 0.25cm; direction: ltr; line-height: 115%; text-align: left; orphans: 2; widows: 2; background: transparent }
-	</style>
-</head>
-<body lang="fr-FR" link="#000080" vlink="#800000" dir="ltr">
 <table width="604" cellpadding="7" cellspacing="0" style="page-break-before: always">
 	<col width="126"/>
 
@@ -67,13 +47,6 @@
 		</td>
 	</tr>
 </table>
-<p align="justify" style="margin-bottom: 0.28cm; line-height: 108%"><br/>
-<br/>
-
-</p>
-</body>
-</html>
-
 
 RC Académie : la transmission des savoirs pour le repair café 
 
