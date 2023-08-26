@@ -1,10 +1,7 @@
 
 <table>
-	<col width="126"/>
-
-	<col width="448"/>
-
-	<tr valign="top">
+	
+	<tr>
 		<td width="126" style="border: 1px solid #000000; padding: 0cm 0.19cm"><p align="justify">
 			Mercredi</p>
 		</td>
