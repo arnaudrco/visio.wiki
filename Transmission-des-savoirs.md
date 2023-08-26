@@ -1,5 +1,5 @@
 
-<table width="604" cellpadding="7" cellspacing="0" style="page-break-before: always">
+<table>
 	<col width="126"/>
 
 	<col width="448"/>
