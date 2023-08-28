@@ -6,7 +6,17 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 ## 8 dépôts github
 
-les dépôts sont créés à partir des groupes de discussion Orsay et Bures qui sont poursuivies au fil de l'eau. Lorsqu'un fil de discussion intéresse un petit groupe de passionnés, un sous groupe est créé ( pannneau solaire, animation robotique, installation électrique ). Les dépôts sont libres avec des nouvelles branches ( fork) ou l'ouverture de droit d'accès en écriture pour des ajouts ( page RUST de Marc .. )
+* exemples-de-montages : ateliers et projets réalisés 
+* festisol : animations et projets réalisés pendant festisol et/ou à la MJC
+* CROUS-micro-python : animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques
+* piano : une nouvelle passion 
+* visio : communication
+* jouets : réparations, récréations mathématiques, création de nouveaux jouets
+* developpement-voiture : robot, intelligence artificielle, et meme des fusées 
+* raspberry-pico : complète le site micro-python
+* Repair Café d'Orsay : blog du site
+
+les dépôts sont créés à partir des groupes de discussion à Orsay ou à Bures qui sont poursuivies au fil de l'eau pour les conserver et enrichir au fur et à mesure. Lorsqu'un fil de discussion intéresse un petit groupe de passionnés, un sous groupe est créé ( pannneau solaire, animation robotique, installation électrique ). Les dépôts sont libres avec des nouvelles branches ( fork) ou l'ouverture de droit d'accès en écriture pour des ajouts ( page RUST de Marc .. ) : bienvenue à tous les nouveaux projets !
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
