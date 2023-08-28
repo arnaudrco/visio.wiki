@@ -20,7 +20,7 @@ les dépôts sont créés à partir des groupes de discussion à Orsay ou à Bur
 
 ![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
 
-Une page peut avoir le même intitulé "zéro déchet" dans plusieurs dépots comme visio pour une communication sur le sujet ou "festisol" s'il s'agit d'un évènement organisé à l'occasion de FESTISOL
+Une page peut avoir le même intitulé "zéro déchet" dans plusieurs dépots comme "visio" pour une communication sur le sujet ou "festisol" s'il s'agit d'un évènement organisé à l'occasion de FESTISOL
 
 ## moteur de recherche
 
