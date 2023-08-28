@@ -1,5 +1,28 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Recherche d'information
+
+Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
+
+## 8 dépôts github
+
+les dépôts sont créés à partir des groupes de discussion Orsay et Bures qui sont poursuivies au fil de l'eau. Lorsqu'un fil de discussion intéresse un petit groupe de passionnés, un sous groupe est créé ( pannneau solaire, animation robotique, installation électrique ). Les dépôts sont libres avec des nouvelles branches ( fork) ou l'ouverture de droit d'accès en écriture pour des ajouts ( page RUST de Marc .. )
+
+![image](https://github.com/anumby-source/raspberry-pico/assets/90700891/c58d7210-4ac1-4ed9-b0b3-e529657a02cd)
+
+Une page peut avoir le même intitulé "zéro déchet" dans plusieurs dépots comme visio pour une communication sur le sujet ou "festisol" s'il s'agit d'un évènement organisé à l'occasion de FESTISOL
+
+## moteur de recherche
+
+pour rester sur un travail de bénévolat, j'ai refusé les propositions commerciales de spécialiste des sites, les référencements payants ou la facilité offerte par des éditeurs de contenu multimédia comme youtube
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/fbc7b70f-7023-4565-b355-16d3c961ed07)
+
+
+le github est juste un dépôt ou tout est entreposé ; le site de l'association attire le public sur des projets et il est ensuite dirigé sur des éléments de github mais l'inverse serait possible ; le wiki de github s'est amélioré depuis la création du repair café et c'est de plus en plus facile d'ajouter des articles ou du contenu multimédia
+
+ 
+
 # Horaires d'ouverture 
 <table>
 	
