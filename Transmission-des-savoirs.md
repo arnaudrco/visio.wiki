@@ -6,7 +6,7 @@ Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis 
 
 ## 8 dépôts github
 
-* exemples-de-montages : ateliers et projets réalisés 
+* exemples-de-montages : ateliers et projets réalisés au repair café
 * festisol : animations et projets réalisés pendant festisol et/ou à la MJC
 * CROUS-micro-python : animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques
 * piano : une nouvelle passion 
@@ -29,9 +29,7 @@ pour rester sur un travail de bénévolat, j'ai refusé les propositions commerc
 ![image](https://github.com/arnaudrco/visio/assets/90700891/fbc7b70f-7023-4565-b355-16d3c961ed07)
 
 
-le github est juste un dépôt ou tout est entreposé ; le site de l'association attire le public sur des projets et il est ensuite dirigé sur des éléments de github mais l'inverse serait possible ; le wiki de github s'est amélioré depuis la création du repair café et c'est de plus en plus facile d'ajouter des articles ou du contenu multimédia
-
- 
+le github est juste un dépôt ou tout est entreposé ; le site de l'association attire le public sur des projets et il est ensuite dirigé sur des éléments de github mais l'inverse serait possible ; le wiki de github s'est amélioré depuis la création du repair café et c'est de plus en plus facile d'ajouter des articles ou du contenu multimédia avec un [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations) et [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles )
 
 # Horaires d'ouverture 
 <table>
