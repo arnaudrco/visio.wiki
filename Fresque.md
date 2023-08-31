@@ -6,24 +6,14 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
-
-# 2024 
-
-Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
-
-Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
-
-Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
-
-[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-
-[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
-
-[Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
-
 # 2023
+
+## 15 octobre 2023 : Fête de la Récup' avec le SIOM
+
+Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023 (de 9h00 à 17h00).
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
+
 
 ## novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
@@ -170,6 +160,23 @@ Création du repair café Orsay
 Première journée des associations à Orsay
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/206d040f-f76c-470e-887b-a35470a87cd3)
+
+
+# 2024 
+
+Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+
+Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+
+Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+
+[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
+
+[Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
