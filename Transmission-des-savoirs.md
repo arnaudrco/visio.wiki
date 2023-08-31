@@ -2,14 +2,14 @@
 
 # Recherche d'information
 
-Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété même dans le numérique !
+Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété avec la réparation !
 
 ## 8 dépôts github
 
 * exemples-de-montages : ateliers et projets réalisés au repair café
 * festisol : animations et projets réalisés pendant festisol et/ou à la MJC
 * CROUS-micro-python : animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques
-* piano : une nouvelle passion 
+* piano : une nouvelle passion réalisée à coup de marteau
 * visio : communication
 * jouets : réparations, récréations mathématiques, création de nouveaux jouets
 * developpement-voiture : robot, intelligence artificielle, et meme des fusées 
