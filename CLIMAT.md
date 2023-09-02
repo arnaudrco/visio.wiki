@@ -8,11 +8,7 @@
 
 "Bla bla bla" : réparer plutôt que détruire, proposer des activités aux jeunes, travailler avec les associations .. il y a pourtant tant de façon d'agir sans désespérer les banlieues ; l’environnement par exemple est une préoccupation majeure se confrontant à un sentiment de fatalité pour les jeunes de 15 à 25 ans constate l' [ADEME](https://presse.ademe.fr/2023/06/les-jeunes-de-15-a-25-ans-et-la-crise-environnementale-une-preoccupation-qui-se-traduit-encore-timidement-dans-les-comportements.html?utm_campaign=Newsletter_ADEME_ACTUS_359&utm_source=Connect&utm_medium=email) pour [lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes](https://github.com/arnaudrco/visio/wiki/CLIMAT#lutter-contre-le-fatalisme-des-jeunes-et-des-moins-jeunes) ; il y a tant de choses à faire. Ou ne pas faire : le traffic aérien n'a jamais aussi bien décollé depuis le confinement ! Réparer fait partie des mesures à prendre pour son environnement 
 
-Source  : 
-!
-
-
-## Une réflexion peu scientifique
+## Une réflexion scientifique
 
 Un ami français marié à une argentine me faisait la réflexion que les argentins ne jettent pas : ils réparent. D'autres considérations sont à prendre en compte comme les crises économiques ou les énormes troupeaux argentins pas bons pour le climat .. mais ils sont meilleurs [Liste_des_pays_par_émissions_de_dioxyde_de_carbone_par_habitant](https://fr.wikipedia.org/wiki/Liste_des_pays_par_%C3%A9missions_de_dioxyde_de_carbone_par_habitant)
 
@@ -39,7 +35,7 @@ ce n'est pas refaire le pari de Pascal pour la Terre que de croire que la techno
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/94ba4327-7849-4039-9857-1a29f4273727)
 
-Le repair café participe aux actions Agir pour demain à Orsay avec festisol 
+Le repair café participe aux actions Agir pour demain à Orsay avec [festisol](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 
 ## Faire une analyse globale
 
