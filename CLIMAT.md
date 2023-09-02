@@ -39,7 +39,7 @@ ce n'est pas refaire le pari de Pascal pour la Terre que de croire que la techno
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/94ba4327-7849-4039-9857-1a29f4273727)
 
-Le repair café participé aux actions Agir pour demain à Orsay
+Le repair café participe aux actions Agir pour demain à Orsay avec festisol 
 
 ## Faire une analyse globale
 
