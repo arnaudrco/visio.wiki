@@ -37,6 +37,10 @@ Je peux aussi faire de la [Low-Tech](https://github.com/arnaudrco/visio/wiki/Low
 
 ce n'est pas refaire le pari de Pascal pour la Terre que de croire que la technologie va me sauver ! je peux faire le choix de ne rien faire en attendant que la technologie trouve des solutions .. ou pas. Engagez vous ! Lire [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/94ba4327-7849-4039-9857-1a29f4273727)
+
+Le repair café participé aux actions Agir pour demain à Orsay
+
 ## Faire une analyse globale
 
 Les bâtisseurs de cathédrales avaient une vision d'architecture pour réussir des constructions presque parfaites. Pour le climat, je dois  avoir une vision système comme autrefois [les architectes du moyen age](https://github.com/anumby-source/jouets/wiki/Math#architecture-du-moyen-age)
