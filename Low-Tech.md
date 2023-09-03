@@ -7,8 +7,6 @@
 
 https://github.com/arnaudrco/visio/assets/90700891/3ec55155-1159-40b7-a48d-d5e2f3494e73
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
-
 vue de profil
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/75c78297-2bec-4aed-a865-2a33bd148190)
@@ -18,6 +16,8 @@ Animation du stand
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ec8a5ccd-9a90-418e-9f97-fae753bca642)
 
 # Pascal, entreteneurs de la Low Tech
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
 
 Blaise Pascal, mathématicien, physicien et philosophe, est cité par Cédric Villani comme un entrepreneur de la Low Tech, créateur de la première ligne de bus avec correspondance avec un carrosse à 5 sols pour relier la porte St Antoine au Palais du Luxembourg 
 
