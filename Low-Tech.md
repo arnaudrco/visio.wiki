@@ -15,6 +15,14 @@ Animation du stand
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ec8a5ccd-9a90-418e-9f97-fae753bca642)
 
+construction d'une éolienne verticale de ville avec des matériaux de récupération [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b3acb0eb-8729-4c13-a189-93ec709faf85)
+
+Montage avec un mât de planche à voile
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/01f7e327-c415-49e0-be2e-619016aa1c70)
+
 # Pascal, entreteneurs de la Low Tech
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
@@ -24,14 +32,6 @@ Blaise Pascal, mathématicien, physicien et philosophe, est cité par Cédric Vi
 # une réparation originale
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8ce49ae6-7c08-4f3b-a3d4-6bc251e40217)
-
-construction d'une éolienne verticale de ville avec des matériaux de récupération [ici](https://github.com/arnaudrco/exemples/wiki/Eolienne)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/b3acb0eb-8729-4c13-a189-93ec709faf85)
-
-Montage avec un mât de planche à voile
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/01f7e327-c415-49e0-be2e-619016aa1c70)
 
 Voici un véhicule low tech très performant : très faible consommation d'eau et alimentation en cours de randonnée possible
 
