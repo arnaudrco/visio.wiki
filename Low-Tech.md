@@ -3,15 +3,25 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/3986bf4e-02da-46a1-8c34-c876305803d5)
 
-éolienne présentée au festival Low Tech
+# éolienne présentée au festival Low Tech
 
 https://github.com/arnaudrco/visio/assets/90700891/3ec55155-1159-40b7-a48d-d5e2f3494e73
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
 
+vue de profil
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/75c78297-2bec-4aed-a865-2a33bd148190)
+
+Animation du stand
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/ec8a5ccd-9a90-418e-9f97-fae753bca642)
+
+# Pascal, entreteneurs de la Low Tech
+
 Blaise Pascal, mathématicien, physicien et philosophe, est cité par Cédric Villani comme un entrepreneur de la Low Tech, créateur de la première ligne de bus avec correspondance avec un carrosse à 5 sols pour relier la porte St Antoine au Palais du Luxembourg 
 
-une réparation originale
+# une réparation originale
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8ce49ae6-7c08-4f3b-a3d4-6bc251e40217)
 
