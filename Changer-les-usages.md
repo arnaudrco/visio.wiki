@@ -4,6 +4,17 @@
 
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Au repair café d'Orsay, Marianne évite les contenants en plastique et utilise des couvercles en tissu paraffiné. Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements .. 
 
+# Travailler ensemble
+
+"On a adhéré à l'UE pour des raisons économiques, pour la défense et la sécurité, pas pour que Bruxelles me dise ce que je dois mettre dans mes poubelles" Sir Donald McCullin [source](https://www.lemonde.fr/series-d-ete-2018-long-format/article/2018/08/17/sir-donald-mccullin-en-son-pays_5343588_5325928.html)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/f407b88a-41e1-48ab-9c44-5ac9eb93b2ef)
+
+le NHS devait aussi être sauvé par le Brexit en mai 2016
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/045733b5-6f07-408d-9861-326faba7c591)
+
+
 # Réparer à tout prix
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/27bafc41-51f9-4ccc-b66b-3a9d1cbeb6fa)
