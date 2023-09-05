@@ -7,19 +7,17 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b3ac1e4e-289c-46ce-94ec-d36e32ed6f3b)
 
-En aidant à réparer (électroménager, électronique, informatique, couture…)
+* En aidant à réparer (électroménager, électronique, informatique, couture…)
 
-En organisant les séances (ouverture et fermeture de la salle, enregistrement des visiteurs, 
-rangement des placards, achat des consommables…)
+* En organisant les séances (ouverture et fermeture de la salle, enregistrement des visiteurs, rangement des placards, achat des consommables…)
 
-En maintenant le site web et l’application
+* En maintenant le site web et l’application
 
-En communiquant sur le site web (articles, reportages vidéo ou photo de réparation, 
-fiches de réparation…)
+* En communiquant sur le site web (articles, reportages vidéo ou photo de réparation, fiches de réparation…)
 
-En trouvant des financements (sponsors, partenariats…)
+* En trouvant des financements (sponsors, partenariats…)
 
-En faisant un don
+* En faisant un don
 
 Bulletin d'adhésion [ici](https://github.com/arnaudrco/visio/blob/main/adh%C3%A9sion.pdf)
 
