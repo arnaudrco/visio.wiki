@@ -12,7 +12,7 @@ Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f407b88a-41e1-48ab-9c44-5ac9eb93b2ef)
 
-le NHS devait aussi être sauvé par le Brexit en mai 2016
+le Brexit voté en mai 2016 devait aider 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/045733b5-6f07-408d-9861-326faba7c591)
 
