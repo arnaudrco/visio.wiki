@@ -161,6 +161,17 @@ Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/2b010336-c31c-4126-9e7c-b53940dee65d)
 
+# Références
+
+Lecture chez Eyrolles
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
+
+le chapitre sur la prévention
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6307ee40-45ea-44d1-97f6-42667de9fd2e)
+
+
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
