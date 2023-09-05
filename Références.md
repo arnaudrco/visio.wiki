@@ -2,9 +2,9 @@
 
 # Références en réparation
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/b343f3a9-0418-4c8e-b9f8-cd1564f1c072)
+Pas facile de trouver les bonnes explications ? J'ai choisi de montrer les réparations réussies dans le wiki [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager) avec le livre interactif [ici](https://issuu.com/eyrolles/docs/extrait-reparez-vous-meme-vos-appar?utm_medium=referral&utm_source=serialmakers.com) ou le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
 
-A lire sur le livre interactif [ici](https://issuu.com/eyrolles/docs/extrait-reparez-vous-meme-vos-appar?utm_medium=referral&utm_source=serialmakers.com) dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
+![image](https://github.com/arnaudrco/visio/assets/90700891/b343f3a9-0418-4c8e-b9f8-cd1564f1c072)
 
 # Références thématiques
 
