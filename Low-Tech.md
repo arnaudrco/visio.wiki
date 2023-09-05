@@ -23,6 +23,8 @@ Montage avec un mât de planche à voile
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/01f7e327-c415-49e0-be2e-619016aa1c70)
 
+Un nouvel empennage en bois pour une [éolienne verticale](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+
 # Pascal, entreteneurs de la Low Tech
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
