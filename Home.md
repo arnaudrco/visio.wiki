@@ -3,7 +3,27 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-Présentation des projets 
+# Comment aider le Repair Café ?
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/b3ac1e4e-289c-46ce-94ec-d36e32ed6f3b)
+
+En aidant à réparer (électroménager, électronique, informatique, couture…)
+
+En organisant les séances (ouverture et fermeture de la salle, enregistrement des visiteurs, 
+rangement des placards, achat des consommables…)
+
+En maintenant le site web et l’application
+
+En communiquant sur le site web (articles, reportages vidéo ou photo de réparation, 
+fiches de réparation…)
+
+En trouvant des financements (sponsors, partenariats…)
+
+En faisant un don
+
+Bulletin d'adhésion [ici](https://github.com/arnaudrco/visio/blob/main/adh%C3%A9sion.pdf)
+
+# Présentation des projets 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b1bdb501-ac26-424a-a106-c2f92183307c)
 
