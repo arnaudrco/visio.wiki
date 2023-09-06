@@ -6,6 +6,9 @@ Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité
 
 # Ne pas jeter !
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/616b9038-bd7c-4b57-baef-341996f76655)
+
+
 ## travailler ensemble
 
 "On a adhéré à l'UE pour des raisons économiques, pour la défense et la sécurité, pas pour que Bruxelles me dise ce que je dois mettre dans mes poubelles" Sir Donald McCullin interview Le Monde 1998 [source](https://www.lemonde.fr/series-d-ete-2018-long-format/article/2018/08/17/sir-donald-mccullin-en-son-pays_5343588_5325928.html)
