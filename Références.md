@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Références pour changer les usages
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a372bf3a-7ef5-4b63-9bc0-a5b06b209e5e)
+
+https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
+
 # Références en réparation
 
 Pas facile de trouver les bonnes explications ? J'ai choisi de montrer les réparations réussies dans le wiki [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager), avec le livre interactif [ici](https://issuu.com/eyrolles/docs/extrait-reparez-vous-meme-vos-appar?utm_medium=referral&utm_source=serialmakers.com) ou dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
