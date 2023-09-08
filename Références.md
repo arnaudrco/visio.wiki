@@ -43,7 +43,7 @@ Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC
 
 Livre de Jancovici sur le Shift Project
 
-BD Jancovici/Blain "un monde sans fin"
+BD Jancovici/Blain "le monde sans fin"
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/051c4c56-6c13-4e6c-9ed2-2c9513c8eab2)
 
