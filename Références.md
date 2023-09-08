@@ -43,6 +43,11 @@ Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC
 
 Livre de Jancovici sur le Shift Project
 
+BD Jancovici/Blain "un monde sans fin"
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/051c4c56-6c13-4e6c-9ed2-2c9513c8eab2)
+
+
 Timothée Parrique Ralentir ou périr: L'économie de la décroissance
 
 Merci à Chris de Bures pour sa compilation
