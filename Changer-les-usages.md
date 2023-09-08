@@ -69,6 +69,18 @@ Je propose une action : contact Arnaud 07 82 60 65 27 ou mel arnaud@repaircafe-o
 
 # Changer les comportements
 
+## motivation et pulsions
+
+Peut-on résister aux injonctions du striatum ? le striatum fait  que l'on veut toujours plus à manger, toujours plus de sexe, toujours plus de grosses voitures parce qu'il libère de la dopamine.
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/d1176262-3a58-45f9-98e9-a0fa925fbffd)
+
+
+Pour que la lutte contre le changement climatique – ou toute autre dégradation environnementale – devienne une réalité à la bonne échelle, il faudra que « la solution », qui passe par beaucoup d’insécurité sur sa consommation individuelle, arrive à créer de la sécurité sur d’autres plans. Cela se constate tous les jours dans mon métier : je n’ai jamais trouvé autre chose, au sein des entreprises, que des gens qui acceptent de bouger parce que la préservation du climat est un corollaire de long terme d’un bénéfice de court terme qui est ailleurs. C’est un arbitrage qui fait gagner en prévisibilité de l’avenir au niveau de l’acteur qui a agi, et alors « ca fait sens ». [jancovici](https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1df25f7b-7405-4e86-89ce-515326d640a5)
+
+
 ## De l'eau plutôt que les sodas
 
 rien de neuf mais très parlant comme démonstration. Dans le jardin public de Coutances (Manche) au milieu des jeux pour enfants. La quantité de sucre est impressionnante pour les sodas 
