@@ -79,7 +79,7 @@ Références de la page [Low Tech](https://github.com/arnaudrco/visio/wiki/Low-T
 ##  Jardins
 
 La  [Charte de l'Arbre ](https://www.saint-medard-en-jalles.fr/page/participer/agir-pour-lenvironnement/charte-de-larbre) est le document de référence concernant la politique de l'Arbre de la Ville de Saint-Médard-en-Jalles
-
+article de [Arnaud](https://opg.optica.org/directpdfaccess/f2dc3adc-016b-42f3-9f81f397c090ca14_108268/cleo-2003-cthh5.pdf?da=1&id=108268&uri=CLEO-2003-CThH5&seq=0&mobile=no)
 ![image](https://github.com/arnaudrco/visio/assets/90700891/64514f41-2f46-4ff1-bfcf-3ed5ee1c6bba)
 
 * L’Atelier de l’Arbre http://arbre.net/fr
@@ -212,7 +212,7 @@ article de [Chris](https://arxiv.org/abs/2009.10185)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/acf2f582-e56a-4091-9e3f-72c450a83d2b)
 
-référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017/05/CTI_Expert_REICHART_Arnaud_201710.pdf) Aspects algorithmiques d'une vision fruste d'un robot embarquable  [ici](https://www.theses.fr/1988PA112328)
+Arnaud : référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017/05/CTI_Expert_REICHART_Arnaud_201710.pdf) Aspects algorithmiques d'une vision fruste d'un robot embarquable  [ici](https://www.theses.fr/1988PA112328)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/22afe843-f070-48b1-a485-3d794456734d)
 
