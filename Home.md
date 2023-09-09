@@ -5,10 +5,9 @@
 
 # Comment aider le Repair Café ?
 
-Le repair café aux Muses
+Affiche Le repair café aux Muses [ici](https://github.com/arnaudrco/visio/blob/main/Affiche%20Repair%20cafe%20rev1%20MM.pdf)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d79daea4-2c17-43e8-b058-41874a0441cf)
-
 
 ![rc](https://github.com/arnaudrco/visio/assets/90700891/7313800a-ae1c-42ad-8ce8-3c1fcdb471af)
 
