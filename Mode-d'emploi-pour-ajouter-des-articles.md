@@ -43,6 +43,6 @@ https://github.com/arnaudrco/exemples/wiki/SIOM
 
 # références
 
-Markdown : https://fr.wikipedia.org/wiki/Markdown
+Markdown "Un langage de balisage avec une syntaxe simple, conçu pour être facile à saisir avec un simple éditeur de texte, et facile à lire dans sa forme non formatée" : https://fr.wikipedia.org/wiki/Markdown
 
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
