@@ -41,4 +41,8 @@ Le code HTML du tableau word préparé pour le projet SIOM par exemple a été r
 
 https://github.com/arnaudrco/exemples/wiki/SIOM
 
+# références
+
+Markdown : https://fr.wikipedia.org/wiki/Markdown
+
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
