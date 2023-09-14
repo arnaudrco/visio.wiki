@@ -208,6 +208,11 @@ Les Jardins Partagés d’Orsay, ALMA MATER pour les Jardins partagés de l’Un
 
 ### autres références
 
+article de [Ajit](https://github.com/arnaudrco/visio/blob/main/epjconf_jnspe2022_01009.pdf) "Coupling a magnetic bottle multi-electron spectrometer with a liquid micro-jet device: a comprehensive study of solvated sodium benzoate at the O 1s threshold"
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a27031a0-654a-4300-bedc-1ee5e4b8e389)
+
+
 article de [Chris](https://arxiv.org/abs/2009.10185)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/acf2f582-e56a-4091-9e3f-72c450a83d2b)
