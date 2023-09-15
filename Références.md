@@ -14,8 +14,8 @@ JM Jancovici
 vous connaîtrez les mécanismes de production des gaz à effet de serre et des solutions proposées idéalement
 
 Sébastien Bohler
-"Le bug humain"
-"ou est le sens"
+* "Le bug humain"
+* "ou est le sens"
 le stratum guide nos envies et le monde
 
 # Références en réparation
