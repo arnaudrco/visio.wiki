@@ -7,7 +7,7 @@
 https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
 
 Marc Dugain 
-"Tsunami" idéal pour comprendre ce que veulent les jeunes
+"Tsunami" idéal pour comprendre ce que veulent les jeunes en étant dans la peau d'un président de la république très actuel
 
 JM Jancovici 
 "le monde sans fin"
