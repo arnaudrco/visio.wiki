@@ -6,6 +6,18 @@
 
 https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
 
+Marc Dugain 
+"Tsunami" idéal pour comprendre ce que veulent les jeunes
+
+JM Jancovici 
+"le monde sans fin"
+vous connaîtrez les mécanismes de production des gaz à effet de serre et des solutions proposées idéalement
+
+Sébastien Bohler
+"Le bug humain"
+"ou est le sens"
+le stratum guide nos envies et le monde
+
 # Références en réparation
 
 Pas facile de trouver les bonnes explications ? J'ai choisi de montrer les réparations réussies dans le wiki [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager), avec le livre interactif [ici](https://issuu.com/eyrolles/docs/extrait-reparez-vous-meme-vos-appar?utm_medium=referral&utm_source=serialmakers.com) ou dans le wiki [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#r%C3%A9f%C3%A9rences)
