@@ -4,8 +4,6 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a372bf3a-7ef5-4b63-9bc0-a5b06b209e5e)
 
-https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
-
 Marc Dugain 
 "Tsunami" idéal pour comprendre ce que veulent les jeunes en étant dans la peau d'un président de la république très actuel
 
@@ -17,6 +15,11 @@ Sébastien Bohler
 * "Le bug humain"
 * "ou est le sens"
 le stratum guide nos envies et le monde
+
+https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a6a8028a-974d-4dbb-a628-1712b7ae140a)
+
 
 # Références en réparation
 
