@@ -31,6 +31,10 @@ Parrainé par le REPAIR CAFE d'ORSAY.
 
 Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, un lieu d'échange d'idées pour éviter de jeter, favoriser le recyclage, tout en apprenant par soi-même des méthodes de réparation.
 
+# Démarrage du repair Café de Gometz le samedi 16 septembre 2023
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/2ae6be9f-f079-4c6a-842a-ff7885841668)
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/61cfcf6b-180b-4cf2-a655-6a64c1f432a8)
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
