@@ -31,10 +31,10 @@ Parrainé par le REPAIR CAFE d'ORSAY.
 
 Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, un lieu d'échange d'idées pour éviter de jeter, favoriser le recyclage, tout en apprenant par soi-même des méthodes de réparation.
 
-## Démarrage du repair Café de Gometz le samedi 16 septembre 2023
+# Démarrage du repair Café de Gometz le samedi 16 septembre 2023
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/2ae6be9f-f079-4c6a-842a-ff7885841668)
-# Une équipe pluridisciplinaire composée d' Arnaud R, Gilles D, José L, Pierre L, Gilles E
+## Une équipe pluridisciplinaire composée d' Arnaud R, Gilles D, José L, Pierre L, Gilles E
 
 a ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,
 on y a vu passer Eve avec sa chaîne audio Sharp, qui est tombée en marche chez nous, et on a diagnostiqué la cause,
