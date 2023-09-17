@@ -34,6 +34,14 @@ Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la r�
 # Démarrage du repair Café de Gometz le samedi 16 septembre 2023
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/2ae6be9f-f079-4c6a-842a-ff7885841668)
+Avec l'aide de Arnaud R (notre hôte ICI), Gilles D, José L, Pierre L
+
+Le Repair Café a pu ouvrir ses portes à Gometz le Châtel ce samedi matin,
+on y a vu passer Eve avec sa chaîne audio Sharp, qui est tombée en marche chez nous, et on a diagnostiqué la cause,
+Esteban avec un sèche-cheveux dépanné dune panne mineure, Françoise qui a maintenant un mixer fonctionnel,
+et Yann dont la centrale vapeur a été diagnostiquée précisément et sera réparée dès réception de la pièce commandée
+C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, par exemple pas de café,
+ce qui nous fait un objectif d'amélioration pour la prochaine session du 7 octobre.
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/61cfcf6b-180b-4cf2-a655-6a64c1f432a8)
 
