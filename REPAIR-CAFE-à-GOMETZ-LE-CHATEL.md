@@ -37,11 +37,11 @@ Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la r�
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
 
-### José L, Harry (visiteur du Repair Café de Gif), Gilles E, Gilles D
+### Une partie de l'équipe: José L, Harry (Repair Café de Chevry), Gilles E, Gilles D
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
 
-### Le reste de l'équipe Arnaud R et Pierre L
+### Et le reste de l'équipe: Arnaud R et Pierre L
 ![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
 
 Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
