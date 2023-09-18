@@ -44,15 +44,12 @@ Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la r�
 ### Le reste de l'équipe Arnaud R et Pierre L
 ![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
 
-C'est l'équipe qui a ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,
-et on y a reçu: 
-Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause,
-
-Esteban avec un sèche-cheveux dépanné dune panne mineure, 
-
-Françoise qui a maintenant un mixer fonctionnel,
-
-Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
+Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
+et on a reçu: 
+* Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause
+* Esteban avec un sèche-cheveux dépanné dune panne mineure
+* Françoise qui a maintenant un mixer fonctionnel
+* Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b)
