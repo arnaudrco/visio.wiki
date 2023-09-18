@@ -34,7 +34,7 @@ Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la r�
 # Démarrage du repair Café de Gometz le samedi 16 septembre 2023
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
-### Une équipe plurielle composée d'Arnaud R (notre hôte ici), Gilles D, José L, Pierre L
+### Une équipe plurielle composée d'Arnaud R (notre hôte ici), Gilles D, Gilles E, José L, Pierre L
 
 a ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,
 on y a vu passer : 
