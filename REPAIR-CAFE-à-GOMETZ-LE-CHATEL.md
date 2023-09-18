@@ -44,7 +44,8 @@ Françoise qui a maintenant un mixer fonctionnel,
 Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
 
-![image](https://github.com/arnaudrco/visio/assets/145000808/5d8a34dd-a57f-46da-b750-d4d30995e298)
+![image](https://github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b)
+### De gauche à droite: Yann et Gilles D en mode diagnostic, José L en réparation, Eric P et ses enfants 
 
 C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
 ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
