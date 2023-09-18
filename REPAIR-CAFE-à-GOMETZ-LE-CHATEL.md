@@ -31,8 +31,12 @@ Parrainé par le REPAIR CAFE d'ORSAY.
 
 Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, un lieu d'échange d'idées pour éviter de jeter, favoriser le recyclage, tout en apprenant par soi-même des méthodes de réparation.
 
-# Démarrage du repair Café de Gometz le samedi 16 septembre 2023
+# Démarrage du Repair Café ce samedi 16 septembre 2023
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
+
+### Localisation du lieu 
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
 
 ### Une équipe plurielle composée d'Arnaud R (notre hôte ici), Gilles D, Gilles E, José L, Pierre L
 
@@ -50,6 +54,19 @@ Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès r
 C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
 ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
 
+Prochaines sessions du Repair Café:
+//----------------2023
+*  7 octobre 
+* 25 novembre
+* 16 décembre
+//----------------2024
+* 27 janvier
+* 10 février
+* 16 mars
+* 27 avril
+* 18 mai
+* 15 juin
+*  6 juillet
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/61cfcf6b-180b-4cf2-a655-6a64c1f432a8)
 
