@@ -51,7 +51,7 @@ et on a reçu:
 * Françoise qui a maintenant un mixer fonctionnel
 * Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
-### De gauche à droite: Yann et Gilles D en mode diagnostic, José L en réparation, le papa, Esteban et son frère 
+### De gauche à droite: Yann et Gilles D investiguent, José L au travail, le papa, Esteban et son frère 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b)
 
 
