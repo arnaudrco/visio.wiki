@@ -2,7 +2,7 @@
 
 # Forum des associations du 3 septembre 2023
 
-Gilles E et Gilles D devant le stand de Gometz
+Gilles D et Gilles E devant le stand de Gometz
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/209e32c0-1935-4094-a2ef-46be63b3be78)
 
@@ -32,11 +32,14 @@ Parrainé par le REPAIR CAFE d'ORSAY.
 Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, un lieu d'échange d'idées pour éviter de jeter, favoriser le recyclage, tout en apprenant par soi-même des méthodes de réparation.
 
 # Démarrage du Repair Café ce samedi 16 septembre 2023
-![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
-### Localisation du lieu 
+![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
+### Localisation de l'endroit
+
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
+### José L, Harry (visiteur du Repair Café de Gif), Gilles E, Gilles D
+
 
 ### Une équipe plurielle composée d'Arnaud R (notre hôte ici), Gilles D, Gilles E, José L, Pierre L
 
