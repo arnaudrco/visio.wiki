@@ -32,22 +32,26 @@ Parrainé par le REPAIR CAFE d'ORSAY.
 Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, un lieu d'échange d'idées pour éviter de jeter, favoriser le recyclage, tout en apprenant par soi-même des méthodes de réparation.
 
 # Démarrage du Repair Café ce samedi 16 septembre 2023
-
-![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 ### Localisation de l'endroit
 
+![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
-![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
+
 ### José L, Harry (visiteur du Repair Café de Gif), Gilles E, Gilles D
 
+![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
 
-### Une équipe plurielle composée d'Arnaud R (notre hôte ici), Gilles D, Gilles E, José L, Pierre L
+### Le reste de l'équipe Arnaud R et Pierre L
+![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
 
-a ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,
-on y a vu passer : 
-Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, et on en a diagnostiqué la cause,
+C'est l'équipe qui a ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,
+et on y a reçu: 
+Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause,
+
 Esteban avec un sèche-cheveux dépanné dune panne mineure, 
+
 Françoise qui a maintenant un mixer fonctionnel,
+
 Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
 
