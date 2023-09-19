@@ -32,7 +32,7 @@ Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
 
-### Une partie de l'équipe: José L, Harry (Repair Café de Chevry), Gilles E, Gilles D
+### Une partie de l'équipe: José L, Harry (visiteur du R C Chevry), Gilles E, Gilles D
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
 
