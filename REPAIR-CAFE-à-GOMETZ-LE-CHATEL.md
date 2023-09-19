@@ -47,18 +47,19 @@ et on a reçu:
 * Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
 ### De gauche à droite: Yann et Gilles D investiguent, José L au travail, le papa, Esteban et son frère 
-![image](https://github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b)
+[//]: # (la photo ci-dessous est en attente d'acceptation pour le droit à l'image)
+[//]: # ( ![image](https://github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b) )
 
 
 C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
 ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
 
 Prochaines sessions du Repair Café:
-> //----------------2023
+> ------------------2023
 *  7 octobre 
 * 25 novembre
 * 16 décembre
-> //----------------2024
+> ------------------2024
 * 27 janvier
 * 10 février
 * 16 mars
