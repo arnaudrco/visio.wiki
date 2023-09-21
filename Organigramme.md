@@ -6,8 +6,7 @@ Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trom
 
 Le trombinoscope s'est agrandit 
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/5966297d-d2f7-4d72-8333-81170a6d3b65)
-
+![image](https://github.com/arnaudrco/visio/assets/90700891/ea4a148a-fb73-4541-b8d3-7df06b921908)
 
 # Axes 
 
