@@ -158,6 +158,10 @@ Emmanuel MICHAU – Éditions IDF
 
 ## Robots
 
+- OpenVino: https://docs.openvino.ai/latest/index.html
+- Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
+
+
 Vision avec un [développement-IA-en-python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/25443c7e-0b29-4c83-a12d-05c982ad1c72)
