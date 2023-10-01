@@ -15,7 +15,30 @@ Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la R�
 ![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
 
 
-## novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
+## 18 novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
+
+Programme de la journée du 18 nov :
+
+    10h à 12h : atelier créatif " L'oignon fait la force ! " - création de pancartes avec des jeux de mots sur les légumes 
+
+    > Devant la médiathèque du centre-ville
+
+    14h-18h30 : atelier disco-soupe " Le gâchis, salsifi ! "
+
+    > Maison Jacques Tati - extérieur
+
+    15h30-18h30 : animations - participez à des animations et festivités pour tous les âges :
+
+        jeu de rôle (CCFD Terre Solidaire) : salle Baker ou accueil
+        langa (Dogondoutchi-Niger) : en extérieur (sous tonnelle)
+        boîte mystère (MJC) : en extérieur, avec disco-soupe
+        ateliers créatifs (MJC) :  salle Baker ou accueil
+        réparation d'objets (Repair Café) : en extérieur
+        jeux de société sur le thème de la solidarité (MJC) : salle Baker ou accueil
+        visite libre des expositions
+
+    Maison Jacques Tati 
+
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b5e3d420-c980-478c-811c-8515051c29f2)
 
