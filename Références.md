@@ -173,6 +173,17 @@ intelligence-artificielle [ici](https://github.com/anumby-source/developpement-v
 
 ## économie
 
+Économie et environnement : les deux faces d'une même médaille
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/ad36e17e-24c5-4ae2-91b4-d074db895c75)
+
+https://www.lesoleil.com/2009/02/13/economie-et-environnement--les-deux-faces-dune-meme-medaille-86423d62b237c492cac3c434c75e2f72/
+
+série parlement sur Arte.tv
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/31de9247-1380-4f77-a99f-d70a20e4ca62)
+
+
 Comment comprendre notre environnement sans eux ; comment choisir ? je rends hommage à Daniel Cohen 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6dba6649-80b9-4021-a85c-1e50898fbbf2)
