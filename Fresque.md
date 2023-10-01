@@ -15,7 +15,7 @@ Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la R�
 ![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
 
 
-## 18 novembre : [Cueillette et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
+## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
 Programme de la journée du 18 nov :
 
