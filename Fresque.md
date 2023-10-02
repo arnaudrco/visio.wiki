@@ -10,9 +10,11 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 
 ## install party mercredi  11 octobre 2023  au proto de 10h à 12h
 
-Jérôme nous invite pour un install party
+Jérôme nous invite pour une install party
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8bed1b0c-d5a9-4b12-b72c-55df0a07a89c)
+
+Comme pour toutes les nouvelles installations, pensez à faire une sauvegarde des données avant de venir !
 
 ## 15 octobre 2023 : Fête de la Récup' avec le SIOM
 
