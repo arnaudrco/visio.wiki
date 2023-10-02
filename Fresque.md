@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+## install party mercredi  11 octobre 2023  au proto de 10h à 12h
+
+Jérôme nous invite pour un install party
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/8bed1b0c-d5a9-4b12-b72c-55df0a07a89c)
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
 Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais chaque bénévole propose des projets, monter un nouveau repair café, m'envoyer quelques photos d'une réparation réussie ou demander des conseils pour en discuter autour d'un café. Petit résumé de nos activités. La Fresque des évènements reprend quelques articles du blog de 2019 aux [travaux d'été](https://www.repaircafe-orsay.org/travaux-dete/) et propose des activités jusqu'en 2024. 
