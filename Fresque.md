@@ -21,7 +21,7 @@ Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
 
-## LUDOMAT  13 au 20 mars 2024
+## LudoMath  13 au 20 mars 2024
 
 Projet d'animations avec la ludothèque du repair café, des petits robots, des montages électriques avec des aimants avec le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay
 
