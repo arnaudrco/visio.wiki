@@ -6,6 +6,29 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
+
+# 2024 
+
+Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+
+Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+
+Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+
+[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
+
+## LUDOMAT  13 au 20 mars 2024
+
+animation avec la ludothèque du repair café, des petits robots, des montages électriques avec des aimants 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/28346005-1058-440a-b7aa-d8c3c24dc364)
+
+
+
 # 2023
 
 ## install party mercredi  11 octobre 2023  au proto de 10h à 12h
@@ -160,7 +183,28 @@ https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/01fe64e7-1bd7-433d-ab96-2e0f9fbce8cf)
 
-https://www.repaircafe-orsay.org/reutiliser-le-papier-reliure-zero-dechet/
+https://www.repaircafe-ors
+# 2024 
+
+Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+
+Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+
+Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+
+[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
+
+## LUDOMAT  13 au 20 mars 2024
+
+animation avec la ludothèque du repair café, des petits robots, des montages électriques avec des aimants 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/28346005-1058-440a-b7aa-d8c3c24dc364)
+
+ay.org/reutiliser-le-papier-reliure-zero-dechet/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d24183f2-19b2-482a-a076-566f7d799130)
 
@@ -192,20 +236,6 @@ Première journée des associations à Orsay
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/206d040f-f76c-470e-887b-a35470a87cd3)
 
-
-# 2024 
-
-Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
-
-Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
-
-Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
-
-[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-
-[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
 
 [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 
