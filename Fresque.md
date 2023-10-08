@@ -53,7 +53,6 @@ Programme de la journée du 18 nov :
         réparation d'objets (Repair Café) : en extérieur
         jeux de société sur le thème de la solidarité (MJC) : salle Baker ou accueil
         visite libre des expositions
-    Maison Jacques Tati 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b5e3d420-c980-478c-811c-8515051c29f2)
 
