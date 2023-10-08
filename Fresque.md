@@ -31,20 +31,6 @@ Projet d'animations avec la ludothèque du repair café, des petits robots, des 
 
 # 2023
 
-## install party mercredi  11 octobre 2023  au proto de 10h à 12h
-
-Jérôme nous invite pour une install party
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/8bed1b0c-d5a9-4b12-b72c-55df0a07a89c)
-
-Comme pour toutes les nouvelles installations, pensez à faire une sauvegarde des données avant de venir !
-
-## 15 octobre 2023 : Fête de la Récup' avec le SIOM
-
-Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023 (de 9h00 à 17h00).
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
-
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
@@ -67,11 +53,25 @@ Programme de la journée du 18 nov :
         réparation d'objets (Repair Café) : en extérieur
         jeux de société sur le thème de la solidarité (MJC) : salle Baker ou accueil
         visite libre des expositions
-
     Maison Jacques Tati 
 
-
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b5e3d420-c980-478c-811c-8515051c29f2)
+
+
+## install party mercredi  11 octobre 2023  au proto de 10h à 12h
+
+Jérôme nous invite pour une install party
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/8bed1b0c-d5a9-4b12-b72c-55df0a07a89c)
+
+Comme pour toutes les nouvelles installations, pensez à faire une sauvegarde des données avant de venir !
+
+## 15 octobre 2023 : Fête de la Récup' avec le SIOM
+
+Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023 (de 9h00 à 17h00).
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
+
 
 ##  20, 21 et 22 octobre 2023 [Journées Nationales de la Réparation](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/)
 
