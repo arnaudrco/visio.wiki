@@ -23,7 +23,7 @@ Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.
 * Avec l'aide du REPAIR CAFE d'ORSAY
 * Membre du réseau des REPAIR CAFE d'Ile de France
 * Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, 
-* un lieu d'échange d'idées pour éviter de jeter et favoriser le recyclage, 
+* un lieu d'échange d'idées pour éviter de jeter et favoriser la réparation et la récupération, 
 * tout en apprenant par soi-même des méthodes de réparation.
 
 # Démarrage du Repair Café ce samedi 16 septembre 2023
@@ -46,17 +46,24 @@ et on a reçu:
 * Françoise qui a maintenant un mixer fonctionnel
 * Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
-[//]: # (la photo ci-dessous est en attente d'acceptation pour le droit à l'image)
-[//]: # ( ### De gauche à droite: Yann et Gilles D investiguent, José L au travail, le papa, Esteban et son frère )
-[//]: # ( github.com/arnaudrco/visio/assets/145000808/4a490b18-e171-412a-b7bb-a9cf4962d56b )
-
+ ### De gauche à droite: Yann et Gilles D investiguent, José L en pleine réparation
+![image](https://github.com/arnaudrco/visio/assets/145000808/4329bead-6305-4792-9bbd-9bb687ca0317)
 
 C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
 ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
 
+# Deuxième samedi du Repair Café ce 7 octobre 2023
+nous avons reçu: 
+* Françoise et sa disqueuse sans charbons, en cours de réparation
+* Eve et son lecteur de CD, qui a résisté à la réparation, on suspecte une pièce en plastique cassée
+* Georges avec une perceuse en panne, bloc électronique à remplacer
+* Muriel et sa TV qui fonctionne après reprogrammation de télécommande
+
+Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
+et le café devient l'axe d'amélioration prioritaire!
+
 ### Prochaines sessions du Repair Café:
 > ------------------2023
-*  7 octobre 
 * 25 novembre
 * 16 décembre
 > ------------------2024
