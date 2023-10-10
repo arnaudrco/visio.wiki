@@ -7,27 +7,6 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
 
-# 2024 
-
-Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
-
-Formation des jeunes bénévoles [projet climat](https://github.com/arnaudrco/visio/wiki/CLIMAT)
-
-Zéro déchet [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
-
-[Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
-
-[engagez-vous](https://github.com/arnaudrco/visio/wiki#engagement-citoyen) comme Adja 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/f355f88e-d139-4523-8f47-8e568b1d44f4)
-
-## LudoMath  13 au 20 mars 2024
-
-Projet d'animations avec la ludothèque du repair café, des petits robots, des montages électriques avec des aimants avec le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/2f4b9cff-2fad-49a7-8e9b-a09430b4644d)
-
-
 
 # 2023
 
