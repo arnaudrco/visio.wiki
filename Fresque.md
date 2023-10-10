@@ -177,9 +177,6 @@ https://www.repaircafe-orsay.org/affutage-maison-des-muses/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/01fe64e7-1bd7-433d-ab96-2e0f9fbce8cf)
 
-https://www.repaircafe-ors
-
-
 reutiliser-le-papier-reliure-zero-dechet
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/d24183f2-19b2-482a-a076-566f7d799130)
