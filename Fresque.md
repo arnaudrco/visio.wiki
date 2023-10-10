@@ -59,6 +59,22 @@ Programme de la journée du 18 nov :
 
 ## install party mercredi  11 octobre 2023  au proto de 10h à 12h
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/1aada463-d315-4bd9-ab6f-002671713a38)
+
+INSTALL PARTY, OU FÊTE D’INSTALLATION
+
+Une Install Party GNU/ Linux est une fête d’installation de logiciels libres.
+Vous venez avec votre PC ou Mac, vous repartez avec un Linux !
+Pourquoi GNU/ Linux  ? :
+Parce que le mouvement GNU était précurseur du mouvement Linux, et que les deux sont intimement liés = pas de Linux sans GNU.
+
+Pensez à sauvegarder vos données avant de venir avec votre ordinateur !
+En effet, il n’y aura pas le temps nécessaire durant l’atelier pour sauvegarder les données, et par précaution, il vaut mieux l’avoir fait auparavant.
+pour,  PC ou Mac 
+
+BONNE INSTALL PARTY !
+
+
 Jérôme nous invite pour une install party
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8bed1b0c-d5a9-4b12-b72c-55df0a07a89c)
