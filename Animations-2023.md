@@ -1,12 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Une illustration de [install-party-au-proto](https://www.repaircafe-orsay.org/jeux-et-install-party-au-proto/)
-
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
+Une illustration de l'article une [install-party-au-proto](https://www.repaircafe-orsay.org/jeux-et-install-party-au-proto/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/42b308bc-0c51-4715-a887-5fca369c14f2)
-
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
