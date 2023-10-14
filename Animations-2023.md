@@ -6,6 +6,8 @@
 
 Comment avons nous tout réparé ? certains bénévoles demandent des explications sur un type de matériel ; une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR salle DEVOS de 10h à 12h
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/dd3c08db-dc3d-4730-a8da-100b05b94397)
+
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
