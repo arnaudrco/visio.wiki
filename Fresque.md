@@ -9,6 +9,7 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 Liste complète Animations-2024 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2024)
 Liste complète Animations-2023 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2023)
 Liste complète Animations-2022 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2022)
+Liste complète Animations-2021 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2021)
 
 # 2023
 
