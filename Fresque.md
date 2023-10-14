@@ -6,10 +6,11 @@ Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
-
+Liste complète Animations-2024 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2024)
 
 # 2023
 
+Liste complète [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2023)
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
