@@ -2,6 +2,10 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
+#  21 octobre 2023 [Journées Nationales de la Réparation](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/) à Gometz le Chatel 
+
+Comment avons nous tout réparé ? certains bénévoles demandent des explications sur un type de matériel ; une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR 
+
 Une illustration de l'article une [install-party-au-proto](https://www.repaircafe-orsay.org/jeux-et-install-party-au-proto/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/42b308bc-0c51-4715-a887-5fca369c14f2)
