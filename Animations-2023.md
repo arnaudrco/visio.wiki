@@ -6,9 +6,6 @@
 
 Comment avons nous tout réparé ? certains bénévoles demandent des explications sur un type de matériel ; une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR 
 
-Une illustration de l'article une [install-party-au-proto](https://www.repaircafe-orsay.org/jeux-et-install-party-au-proto/)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/42b308bc-0c51-4715-a887-5fca369c14f2)
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
@@ -37,9 +34,14 @@ Programme de la journée du 18 nov :
 
 ## install party mercredi  11 octobre 2023  au proto de 10h à 12h
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/1aada463-d315-4bd9-ab6f-002671713a38)
+
+Une illustration de l'article une [install-party-au-proto](https://www.repaircafe-orsay.org/jeux-et-install-party-au-proto/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/42b308bc-0c51-4715-a887-5fca369c14f2)
 
 INSTALL PARTY, OU FÊTE D’INSTALLATION
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1aada463-d315-4bd9-ab6f-002671713a38)
 
 Une Install Party GNU/ Linux est une fête d’installation de logiciels libres.
 Vous venez avec votre PC ou Mac, vous repartez avec un Linux !
