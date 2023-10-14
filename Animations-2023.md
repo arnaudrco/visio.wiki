@@ -8,6 +8,13 @@ Comment avons nous tout réparé ? certains bénévoles demandent des explicatio
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/dd3c08db-dc3d-4730-a8da-100b05b94397)
 
+    Pourquoi réparer les objets?
+	Les réseaux internationaux, nationaux et locaux de Repair Café.
+	Quels objets répare-t-on le plus souvent?
+	Quelle pannes voit-on le plus souvent ?
+	Exemples de dépannages, questions - réponses.
+
+
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
