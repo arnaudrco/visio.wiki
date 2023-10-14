@@ -11,7 +11,7 @@ Comment avons nous tout réparé ? certains bénévoles demandent des explicatio
     Pourquoi réparer les objets?
 	Les réseaux internationaux, nationaux et locaux de Repair Café.
 	Quels objets répare-t-on le plus souvent?
-	Quelle pannes voit-on le plus souvent ?
+	Quelles pannes voit-on le plus souvent ?
 	Exemples de dépannages, questions - réponses.
 
 
