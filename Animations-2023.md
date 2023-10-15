@@ -72,6 +72,8 @@ Comme pour toutes les nouvelles installations, pensez à faire une sauvegarde de
 
 ## 15 octobre 2023 : Fête de la Récup' avec le SIOM
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/c328b00b-754c-4bc0-add9-249064432ee7)
+
 Le Siom organise avec le Repair Café Orsay la 13e édition de la Fête de la Récup’ le dimanche 15 octobre 2023 (de 9h00 à 17h00).
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/834fc1a3-efd2-4129-8fe9-aae548b54773)
