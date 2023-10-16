@@ -25,7 +25,7 @@ Montage avec un mât de planche à voile
 
 Un nouvel empennage en bois pour une [éolienne verticale](https://github.com/arnaudrco/exemples/wiki/Eolienne)
 
-# Pascal, entrepreneurs de la Low Tech
+# Pascal, entrepreneur de la Low Tech
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/97799c26-0bab-41b9-8cbd-93115f26a0a0)
 
