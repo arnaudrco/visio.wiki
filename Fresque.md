@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
-Nous avons beaucoup réparé au Repair café d'Orsay. Tout n'est pas noté mais chaque bénévole propose des projets, monter un nouveau repair café, m'envoyer quelques photos d'une réparation réussie ou demander des conseils pour en discuter autour d'un café. Petit résumé de nos activités. La Fresque des évènements reprend quelques articles du blog de 2019 aux [travaux d'été](https://www.repaircafe-orsay.org/travaux-dete/) et propose des activités jusqu'en 2024. 
+Tout n'est pas noté ! Nous avons beaucoup réparé au Repair café d'Orsay :+1:  chaque bénévole peut proposer des projets, monter un nouveau repair café, m'envoyer quelques photos d'une réparation réussie ou demander des conseils pour en discuter autour d'un café. Petit résumé de nos activités. La Fresque des évènements reprend quelques articles du blog de 2019 comme les [travaux d'été](https://www.repaircafe-orsay.org/travaux-dete/) et propose des activités jusqu'en 2024. 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
@@ -128,9 +128,12 @@ https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires
 ## 12 avril Opération PC au Bâtiment 204
 
 
-[Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+Liste complète Animations-2024 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2024)
+Liste complète Animations-2023 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2023)
+Liste complète Animations-2022 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2022)
+Liste complète Animations-2021 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2021)
 
-1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
