@@ -4,6 +4,9 @@
 
 #  21 octobre 2023 [JNR](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/) à Gometz le Chatel 
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/3ef69c4d-bda4-42fb-8a2c-2d0543a62e82)
+
+
 Comment avons nous tout réparé ? certains bénévoles demandent des explications sur un type de matériel ; une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR salle DEVOS de 10h à 12h
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/dd3c08db-dc3d-4730-a8da-100b05b94397)
