@@ -62,6 +62,10 @@ nous avons reçu:
 Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
 et le café devient l'axe d'amélioration prioritaire!
 
+# Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le 21 octobre 2023
+![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
+
+
 ### Prochaines sessions du Repair Café:
 > ------------------2023
 * 25 novembre
