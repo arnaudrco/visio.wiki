@@ -6,6 +6,7 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/3ef69c4d-bda4-42fb-8a2c-2d0543a62e82)
 
+https://openagenda.com/jn-reparation/events/7203661
 
 Comment avons nous tout réparé ? certains bénévoles demandent des explications sur un type de matériel ; une repair café académie se tiendra le 21 octobre à Gometz le Chatel pour les JNR salle DEVOS de 10h à 12h
 
