@@ -49,7 +49,6 @@ https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 1. [Animations-2023](https://github.com/arnaudrco/visio/wiki/Animations-2023)
 1. [Animations-2022](https://github.com/arnaudrco/visio/wiki/Animations-2022)
 1. [Animations-2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
-1. [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
 1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
