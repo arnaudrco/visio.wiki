@@ -12,10 +12,6 @@ le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay 
 
 # jouets réparés programmables 
 
-L’objectif est de lancer un collecte dans les écoles pour les redonner aux enfants ; nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
-
-Après la collecte de jouets cassés : ils seront équipés d'une télécommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
-
 Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
 
     télécommande IR
@@ -28,9 +24,14 @@ En fonction des objets ( voiture télécommandée, tractopelle, camion ... ) il 
     ampli de moteur
     support de piles ... 
 
+Après la collecte de jouets cassés : ils seront équipés d'une télécommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
+
+Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
+
 # référence
 
 1) site [eduscol](https://eduscol.education.fr/document/15409/download)
+Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f491c643-fda7-4750-8711-8c9c5e6f289a)
 
