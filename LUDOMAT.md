@@ -4,9 +4,17 @@ Le Repair Café prépare des animations avec la ludothèque du repair café, des
 
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
 
+# solution Pro Bot
+
 le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a étudié les robots Pro Bot
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/3d223c34-3873-42fd-9b72-4003a4339251)
+
+# jouets réparés programmables 
+
+Nous devons lancer une collecte de jouets cassés ; ils seront équipé d'une télecommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/a2ce3c15-8f94-4888-aed9-2c38017df260)
 
 Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
 
@@ -27,6 +35,12 @@ En fonction des objets ( voiture télécommandée, tractopelle, camion ... ) il 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f491c643-fda7-4750-8711-8c9c5e6f289a)
 
 https://eduscol.education.fr/document/15409/download
+
+2) jouet recyclé programmable 
+
+Un jouet cassé ou sans télécommande ? cela ne fait pas peur aux réparateurs ! Il est maintenant programmable et avance comme une petite tortue
+
+https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [jouets](https://github.com/anumby-source/jouets/wiki)
