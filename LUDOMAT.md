@@ -14,7 +14,7 @@ le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay 
 
 L’objectif est de lancer un collecte les utiliser dans les écoles et pour les redonner aux enfants ; nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
-Après la collecte de jouets cassés : ils seront équipé d'une télécommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
+Après la collecte de jouets cassés : ils seront équipés d'une télécommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
 
 Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
 
