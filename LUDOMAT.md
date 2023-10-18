@@ -6,7 +6,7 @@ Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes
 
 # solution Pro Bot
 
-le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a étudié les robots Pro Bot
+le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a étudié les robots Pro Bot ; suivant les versions, le jouet se programme avec des touches placées sur le robot et avance une fois la programmation terminée ; un contenu pédagogique assez complet est fourni pour les enseignants
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/3d223c34-3873-42fd-9b72-4003a4339251)
 
