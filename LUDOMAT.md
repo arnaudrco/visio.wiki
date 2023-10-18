@@ -40,6 +40,8 @@ https://eduscol.education.fr/document/15409/download
 
 Un jouet cassé ou sans télécommande ? cela ne fait pas peur aux réparateurs ! Il est maintenant programmable et avance comme une petite tortue
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/e6e13d71-6ce9-4d6d-b363-993d94fbde21)
+
 https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
@@ -57,7 +59,7 @@ https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
-1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/TransmissiCapture d’écran du 2023-10-18 19-01-42on-des-savoirs)
 1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
 1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 *   [Video](https://github.com/arnaudrco/visio/wiki/Video)
