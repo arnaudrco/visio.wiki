@@ -31,7 +31,6 @@ Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( o
 # référence
 
 1) site [eduscol](https://eduscol.education.fr/document/15409/download)
-Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f491c643-fda7-4750-8711-8c9c5e6f289a)
 
