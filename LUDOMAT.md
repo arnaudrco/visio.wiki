@@ -12,9 +12,7 @@ le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay 
 
 # jouets réparés programmables 
 
-Nous devons lancer une collecte de jouets cassés ; ils seront équipé d'une télecommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/a2ce3c15-8f94-4888-aed9-2c38017df260)
+Nous devons lancer une collecte de jouets cassés ; ils seront équipé d'une télécommande IR ; en appuyant sur la touche ON/OFF nous rentrons dans un mode programmation pour mémoriser les commandes et les rejouer pour faire avancer le jouet
 
 Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
 
