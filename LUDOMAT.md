@@ -1,13 +1,24 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-[LudoMath 13 au 20 mars 2024](https://github.com/arnaudrco/visio/wiki/Animations-2024#ludomath--13-au-20-mars-2024)
+Le Repair Café prépare des animations avec la ludothèque du repair café, des petits robots, des montages électriques avec le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay pour [LudoMath du 13 au 20 mars 2024](https://github.com/arnaudrco/visio/wiki/Animations-2024#ludomath--13-au-20-mars-2024)
 
-Le Repair Café prépare des animations avec la ludothèque du repair café, des petits robots, des montages électriques avec le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay
+Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
 
-
+le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a étudié les robots Pro Bot
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/3d223c34-3873-42fd-9b72-4003a4339251)
 
+Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
+
+    télécommande IR
+    module esp8266
+    plaquette de montage
+
+En fonction des objets ( voiture télécommandée, tractopelle, camion ... ) il manquera des petites pièces
+
+    câbles
+    ampli de moteur
+    support de piles ... 
 
 # référence
 
@@ -15,10 +26,11 @@ Le Repair Café prépare des animations avec la ludothèque du repair café, des
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f491c643-fda7-4750-8711-8c9c5e6f289a)
 
-
 https://eduscol.education.fr/document/15409/download
 
-
+1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+1. [jouets](https://github.com/anumby-source/jouets/wiki)
+1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Animations-2024](https://github.com/arnaudrco/visio/wiki/Animations-2024)
 1. [Animations-2023](https://github.com/arnaudrco/visio/wiki/Animations-2023)
 1. [Animations-2022](https://github.com/arnaudrco/visio/wiki/Animations-2022)
