@@ -30,7 +30,7 @@ Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( o
 
 # Ludothèque 
 
-Nous avons aussi quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+Nous avons quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 
 Robot intelligent Woki - Buki
 
