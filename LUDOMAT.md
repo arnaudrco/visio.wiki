@@ -28,6 +28,15 @@ Après la collecte de jouets cassés : ils seront équipés d'une télécommande
 
 Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
+# Ludothèque 
+
+Nous avons aussi quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+
+Robot intelligent Woki - Buki
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/497517a9-f021-461d-9a42-765afa7ac162)
+
+
 # références
 
 1) site [eduscol](https://eduscol.education.fr/document/15409/download)
