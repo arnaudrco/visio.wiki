@@ -28,7 +28,7 @@ Après la collecte de jouets cassés : ils seront équipés d'une télécommande
 
 Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
-# référence
+# références
 
 1) site [eduscol](https://eduscol.education.fr/document/15409/download)
 
