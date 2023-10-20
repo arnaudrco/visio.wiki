@@ -1,22 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# Références
+# JNR à Gometz le Chatel
 
-Lecture chez Eyrolles [source](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
+![image](https://github.com/arnaudrco/visio/assets/90700891/46f6d3d9-a641-4e4b-9eb5-869647dc6e40)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
-
-Lire tout le chapitre sur la prévention
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/6307ee40-45ea-44d1-97f6-42667de9fd2e)
-
-Lire tout le chapitre sur la réparation d'un téléviseur
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/1f602ba8-8988-48fe-9e2f-650e74f75502)
-
-# Recherche d'information
-
-Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété avec la réparation !
+https://github.com/arnaudrco/visio/blob/main/conf_JNR2023.pdf
 
 ## 8 dépôts github
 
@@ -175,6 +163,24 @@ Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/2b010336-c31c-4126-9e7c-b53940dee65d)
 
+
+# Références
+
+Lecture chez Eyrolles [source](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
+
+Lire tout le chapitre sur la prévention
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6307ee40-45ea-44d1-97f6-42667de9fd2e)
+
+Lire tout le chapitre sur la réparation d'un téléviseur
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1f602ba8-8988-48fe-9e2f-650e74f75502)
+
+# Recherche d'information
+
+Venez dans les associations, ne restez pas toujours chez vous ! Souvent je suis resté bloqué sur un projet malgré les multiples tutos sur internet ou les multiples kits commerciaux me proposant des solutions. Avec très peu de moyens matériels, beaucoup d'astuces, des composants du Proto ou des objets de récupération, en discutant au repair café d'Orsay ou à l'Anumby, je découvre la sobriété avec la réparation !
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
