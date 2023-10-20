@@ -10,6 +10,7 @@ Projet d'animations avec la ludothèque du repair café, des petits robots, des 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/2f4b9cff-2fad-49a7-8e9b-a09430b4644d)
 
+Fiche LUDOMAT à lire [ici](https://github.com/arnaudrco/visio/wiki/LUDOMAT)
 
 Nouveaux développements [ici](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 
