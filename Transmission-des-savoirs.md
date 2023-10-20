@@ -4,13 +4,10 @@
 
 Gilles est un familier de la Repair Académie du RCP5 ; nous avons préparé une présentation [ICI](https://github.com/arnaudrco/visio/blob/main/conf_JNR2023.pdf)
 
-
-
-Animation [JNR 21-octobre-2023-jnr-à-gometz-le-chatel](https://github.com/arnaudrco/visio/wiki/Animations-2023#21-octobre-2023-jnr-%C3%A0-gometz-le-chatel)
-
 ![image](https://github.com/arnaudrco/visio/assets/90700891/46f6d3d9-a641-4e4b-9eb5-869647dc6e40)
 
 
+Lire la suite dans Animation [JNR 21-octobre-2023-jnr-à-gometz-le-chatel](https://github.com/arnaudrco/visio/wiki/Animations-2023#21-octobre-2023-jnr-%C3%A0-gometz-le-chatel)
 
 ## 8 dépôts github
 
