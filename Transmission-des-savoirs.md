@@ -1,10 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# JNR à Gometz le Chatel
+# Repair Académie à Gometz le Chatel
+
+Gilles est un familier de la Repair Académie du RCP5 ; nous avons préparé une présentation [ICI](https://github.com/arnaudrco/visio/blob/main/conf_JNR2023.pdf)
+
+https://github.com/arnaudrco/visio/wiki/Animations-2023#21-octobre-2023-jnr-%C3%A0-gometz-le-chatel
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/46f6d3d9-a641-4e4b-9eb5-869647dc6e40)
 
-https://github.com/arnaudrco/visio/blob/main/conf_JNR2023.pdf
+
 
 ## 8 dépôts github
 
