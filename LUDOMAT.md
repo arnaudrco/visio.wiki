@@ -28,6 +28,8 @@ Après la collecte de jouets cassés : ils seront équipés d'une télécommande
 
 Avec une collecte dans les écoles nous sensibilisons les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
 
+En cours : Le service communication d'Orsay pour une campagne de récupération de jouet type "voiture télécommandée" inutilisée, dysfonctionnant ou en panne, après les fêtes de Noël auprès des usagers de la ville.
+
 # Ludothèque 
 
 Nous avons quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
