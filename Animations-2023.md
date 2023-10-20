@@ -18,7 +18,7 @@ Comment avons nous tout réparé ? certains bénévoles demandent des explicatio
 	Quelles pannes voit-on le plus souvent ?
 	Exemples de dépannages, questions - réponses.
 
-
+[Animation repair-académie-à-gometz-le-chatel ](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs#repair-acad%C3%A9mie-%C3%A0-gometz-le-chatel)
 
 ## 18 novembre : [Animations et repas partagé au Festival des solidarités ](https://github.com/arnaudrco/festisol/wiki/Festisol-2023-avec-SNL-et-SESAME)
 
