@@ -32,7 +32,9 @@ En cours : Le service communication d'Orsay pour une campagne de récupération 
 
 # Ludothèque 
 
-Nous avons quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
+Les [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math) ne sont pas toujours faciles à expliquer. Nous avons quelques jouets dans la [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que). Transmettre aux utilisateurs un savoir-faire fait partie des status du RCO !
+
+
 
 Robot intelligent Woki - Buki
 
@@ -55,6 +57,7 @@ Un jouet cassé ou sans télécommande ? cela ne fait pas peur aux réparateurs 
 
 https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
 
+1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
 1. [jouets](https://github.com/anumby-source/jouets/wiki)
 1. [Jouets à réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
