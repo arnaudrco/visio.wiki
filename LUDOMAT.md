@@ -4,6 +4,18 @@ Le Repair Café prépare des animations avec la ludothèque du repair café et d
 
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
 
+# groupe de travail RCO
+
+Il reste encore du travail et Gometz va aussi lancer des réparations de jouets pour les fêtes avec les 2 Gilles et des bénévoles dans la salle Devos. Notre groupe de préparation LUDOMAT est prêt à commencer ; Eliott est venu "pour aider" avec Jacques et il a choisi ce projet parmi tous ceux que nous avions en route 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/0cfda338-6fcf-4b50-b385-2be7f67fe37d)
+
+Commentaire de Marianne : Je pense que c'est une excellente idée de sensibiliser les enfants (et leurs parents !) à la possibilité de réparation de nombreux jouets cassés. Et que ça peut tout à fait se faire dans le cadre du Repair Café actuel : il "suffit" que les enfants viennent avec leurs jouets à réparer, le mercredi ou le samedi, et que les parents les réparent avec l'aide du Repair Café. On en a déjà réparé pas mal, du robot dinosaure au doudou chanteur.
+
+Pour faire venir les enfants et les jouets au Repair Café, par contre, pourquoi pas des démonstrations (entièrement faites par le Repair Café, Arnaud ou un autre) dans les écoles ? On arrive avec un jouet vraiment cassé, avec toutes les pièces pour le réparer, et devant les enfants, on ouvre le jouet, on remplace les pièces défectueuses (qu'on garde pour la démonstration suivante) et on remonte le jouet qui, miraculeusement, fonctionne. ça nécessite un peu de recherche pour trouver le jouet de démonstration (assez gros pour que la démonstration soit bien visible, facile à démonter, que les pièces défectueuses soient faciles à remplacer...) mais ça me semble jouable, sans jeu de mot :-)
+
+Pour ma part, posséder quelques jouets de démonstration comme ça (dédiés à être réparés, re-cassés, re-réparés, re-cassés... n fois) me semble être compatible avec les statuts du Repair Café. Par contre, il ne s'agit plus de redonner les jouets de démonstration aux enfants, ni à des associations ni à des écoles.
+
 # solution Pro Bot
 
 le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a regardé les robots Pro Bot ; suivant les versions, le jouet se programme avec des touches placées sur le robot et avance une fois la programmation terminée ; un contenu pédagogique assez complet est fourni pour les enseignants
