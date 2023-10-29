@@ -16,6 +16,11 @@ Pour faire venir les enfants et les jouets au Repair Café, par contre, pourquoi
 
 Pour ma part, posséder quelques jouets de démonstration comme ça (dédiés à être réparés, re-cassés, re-réparés, re-cassés... n fois) me semble être compatible avec les statuts du Repair Café. Par contre, il ne s'agit plus de redonner les jouets de démonstration aux enfants, ni à des associations ni à des écoles.
 
+    réparer bénévolement
+    transmettre aux utilisateurs un savoir-faire
+    promouvoir une consommation responsable
+    proposer un espace convivial d'échange
+
 # solution Pro Bot
 
 le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay a regardé les robots Pro Bot ; suivant les versions, le jouet se programme avec des touches placées sur le robot et avance une fois la programmation terminée ; un contenu pédagogique assez complet est fourni pour les enseignants
