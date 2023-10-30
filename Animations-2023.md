@@ -2,11 +2,11 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 
-#  21 octobre 2023 [JNR](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/) à Gometz le Chatel 
-
 Article à paraître
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/9a0300e7-02dc-454a-9cba-0a90c0596a78)
+
+#  21 octobre 2023 [JNR](https://www.repaircafe.org/fr/20-22-octobre-journees-nationales-de-la-reparation/) à Gometz le Chatel 
 
 Article https://www.repaircafe-orsay.org/presentations-pour-les-jnr-2023/
 
