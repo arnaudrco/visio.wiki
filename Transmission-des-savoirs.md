@@ -169,6 +169,8 @@ Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
 
 # Références
 
+A lire dans les rubriques références [alimentations-a-decoupage](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#r%C3%A9f%C3%A9rences)
+
 Lecture chez Eyrolles [source](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
