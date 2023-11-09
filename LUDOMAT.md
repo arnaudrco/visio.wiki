@@ -14,8 +14,7 @@ Commentaire de Marianne : Je pense que c'est une excellente idée de sensibilise
 
 Pour faire venir les enfants et les jouets au Repair Café, par contre, pourquoi pas des démonstrations (entièrement faites par le Repair Café, Arnaud ou un autre) dans les écoles ? On arrive avec un jouet vraiment cassé, avec toutes les pièces pour le réparer, et devant les enfants, on ouvre le jouet, on remplace les pièces défectueuses (qu'on garde pour la démonstration suivante) et on remonte le jouet qui, miraculeusement, fonctionne. ça nécessite un peu de recherche pour trouver le jouet de démonstration (assez gros pour que la démonstration soit bien visible, facile à démonter, que les pièces défectueuses soient faciles à remplacer...) mais ça me semble jouable, sans jeu de mot :-)
 
-Pour ma part, posséder quelques jouets de démonstration comme ça (dédiés à être réparés, re-cassés, re-réparés, re-cassés... n fois) me semble être compatible avec les statuts du Repair Café. Par contre, il ne s'agit plus de redonner les jouets de démonstration aux enfants, ni à des associations ni à des écoles.
-
+Nous voulons :
     réparer bénévolement
     transmettre aux utilisateurs un savoir-faire
     promouvoir une consommation responsable
