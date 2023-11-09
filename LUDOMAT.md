@@ -6,6 +6,10 @@ Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes
 
 # groupe de travail RCO
 
+Nous avons déjà identifié et récupéré des jouets avec une voiture du repair café de Massy à Leroy Merlin  et un tractopelle avec un fonctionnement différent ( commande de direction en tout ou rien ) ; pour une version spécifique type pro bot une roue codeuse serait utile pour l'odométrie mais pas indispensable ; David a déjà donné des jouets et nous en attendons d'autres
+
+Comme on n’a ni le droit ni la vocation de revendre nous allons redonner aux enfants ou utiliser dans les écoles ; je souhaite sensibiliser les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin/début d'année
+
 Il reste encore du travail et Gometz va aussi lancer des réparations de jouets pour les fêtes avec les 2 Gilles et des bénévoles dans la salle Devos. Notre groupe de préparation LUDOMAT est prêt à commencer ; Eliott est venu pour aider avec Jacques et il a choisi ce projet parmi tous ceux que nous avions en route 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0cfda338-6fcf-4b50-b385-2be7f67fe37d)
