@@ -6,7 +6,7 @@ Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes
 
 # groupe de travail RCO
 
-Il reste encore du travail et Gometz va aussi lancer des réparations de jouets pour les fêtes avec les 2 Gilles et des bénévoles dans la salle Devos. Notre groupe de préparation LUDOMAT est prêt à commencer ; Eliott est venu "pour aider" avec Jacques et il a choisi ce projet parmi tous ceux que nous avions en route 
+Il reste encore du travail et Gometz va aussi lancer des réparations de jouets pour les fêtes avec les 2 Gilles et des bénévoles dans la salle Devos. Notre groupe de préparation LUDOMAT est prêt à commencer ; Eliott est venu pour aider avec Jacques et il a choisi ce projet parmi tous ceux que nous avions en route 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0cfda338-6fcf-4b50-b385-2be7f67fe37d)
 
