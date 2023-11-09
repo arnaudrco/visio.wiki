@@ -8,9 +8,9 @@ Le trombinoscope s'est agrandit
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ea4a148a-fb73-4541-b8d3-7df06b921908)
 
-Nos nouveaux bénévoles
+Nos bénévoles
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/924fdad6-3a6a-44be-b3e8-ba6c6fbafb48)
+![image](https://github.com/arnaudrco/visio/assets/90700891/fd1101d7-6fb7-4de4-89c2-f843d9f3d874)
 
 # Axes 
 
