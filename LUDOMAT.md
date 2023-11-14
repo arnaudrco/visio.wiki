@@ -28,6 +28,11 @@ le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay 
 
 # jouets réparés programmables 
 
+voici des jouets trouvés sans télécommande et réparés
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/ab279965-8fd1-4705-92d1-d98d6fe90856)
+
+
 Le Repair Café propose le recyclage de jouets à réparer en les équipant des pièces manquantes  
 
     télécommande IR
