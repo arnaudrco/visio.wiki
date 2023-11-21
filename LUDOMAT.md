@@ -4,6 +4,17 @@ Le Repair Café prépare des animations avec la ludothèque du repair café et d
 
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
 
+Bienvenue à Ludomat, un atelier captivant qui allie plaisir et apprentissage, et qui ouvre les portes de la programmation dans une atmosphère ludique et enrichissante ! Installé sur le plateau de Saclay, cet atelier est bien plus qu'une simple introduction à la programmation : c'est une invitation à explorer les bases de la logique algorithmique à travers des activités interactives et gratuites.
+
+Chez Ludomat, nous croyons en l'accessibilité de l'éducation, c'est pourquoi notre atelier est ouvert à tous, sans frais. Nous considérons que la programmation représente une part essentielle de l'éducation de demain, un langage qui ouvre des portes vers la créativité, la résolution de problèmes et l'innovation.
+
+Notre mission est de rendre la programmation non seulement accessible, mais également excitante et stimulante pour tous. En encourageant la créativité et la pensée logique à travers des jeux, des énigmes et des activités interactives, Ludomat offre un environnement propice à l'exploration et à l'apprentissage.
+
+Nous pensons que la maîtrise des concepts de programmation devrait être une compétence fondamentale pour les générations futures. C'est pourquoi Ludomat s'engage à offrir cet atelier gratuitement, afin d'encourager un accès égal à cette expertise, quelle que soit la situation financière des participants.
+
+Rejoignez-nous pour découvrir l'excitation de la programmation dans un environnement où le plaisir et l'apprentissage vont de pair. Ludomat vous offre une opportunité unique d'explorer les bases de la programmation dans un atelier gratuit, représentant une pierre angulaire de l'éducation de demain sur le plateau de Saclay.
+
+
 # groupe de travail RCO
 
 Nous avons déjà identifié et récupéré des jouets avec une voiture du repair café de Massy à Leroy Merlin  et un tractopelle avec un fonctionnement différent ( commande de direction en tout ou rien ) ; pour une version spécifique type pro bot une roue codeuse serait utile pour l'odométrie mais pas indispensable ; David a déjà donné des jouets et nous en attendons d'autres
