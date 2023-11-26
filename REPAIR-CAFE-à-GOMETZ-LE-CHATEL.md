@@ -75,6 +75,7 @@ malgré de vraies températures d'hiver, avec Benoit (nouveau venu) et l'aide de
 * Sophie avec une guirlande lumineuse USB, réparée
 * Frédéric avec une perceuse électrique, réparée
 * Jacques qui est venu en voisin 
+
 On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
 
