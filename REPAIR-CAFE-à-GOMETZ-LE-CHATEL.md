@@ -32,7 +32,7 @@ Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
 
 
-### Une partie de l'équipe: José L, Harry (visiteur du R C Chevry), Gilles E, Gilles D
+### Une partie de l'équipe: José L, Harry (visiteur), Gilles E, Gilles D
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
 
@@ -66,9 +66,19 @@ et le café devient l'axe d'amélioration prioritaire!
 
 ![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
 
-### Prochaines sessions du Repair Café:
+# troisième samedi du Repair Café, 25 novembre 2023
+malgré de vraies températures d'hiver, avec Benoit (nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
+* Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
+* Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, on progresse
+* Marie Laure et le Moulinex Cookéo, qui semble en bon état mais ne fonctionne pas bien et résiste -pour l'instant- au diagnostic
+* Yann avec un batteur à oeufs, réparé
+* Sophie avec une guirlande lumineuse USB, réparée
+* Frédéric avec une perceuse électrique, réparée
+* Jacques qui est venu en voisin 
+
+### Prochaines sessions :
+
 > ------------------2023
-* 25 novembre
 * 16 décembre
 > ------------------2024
 * 27 janvier
