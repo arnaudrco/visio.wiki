@@ -67,6 +67,8 @@ et le café devient l'axe d'amélioration prioritaire!
 ![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
 
 # troisième samedi du Repair Café, 25 novembre 2023
+![image](https://github.com/arnaudrco/visio/assets/145000808/14c9e09a-b9d1-416d-a226-19cdf98df107)
+
 malgré de vraies températures d'hiver, avec Benoit (nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
 * Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
 * Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, on progresse
