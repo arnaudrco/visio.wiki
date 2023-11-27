@@ -67,9 +67,9 @@ et le café devient l'axe d'amélioration prioritaire!
 # troisième samedi du Repair Café, 25 novembre 2023
 ![image](https://github.com/arnaudrco/visio/assets/145000808/14c9e09a-b9d1-416d-a226-19cdf98df107)
 
-malgré de vraies températures d'hiver, avec Benoit (nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
+malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
 * Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
-* Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, on progresse
+* Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, en progrès vers le fonctionnement
 * Marie Laure et le Moulinex Cookéo, qui semble en bon état mais ne fonctionne pas bien et résiste -pour l'instant- au diagnostic
 * Yann avec un batteur à oeufs, réparé
 * Sophie avec une guirlande lumineuse USB, réparée
