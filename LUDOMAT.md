@@ -2,6 +2,7 @@
 
 Le Repair Café prépare des animations avec la ludothèque du repair café et de l'association ANUMBY de Bures des petits robots, des montages électriques pour le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay avec l'évènement [LudoMath du 13 au 20 mars 2024](https://github.com/arnaudrco/visio/wiki/Animations-2024#ludomath--13-au-20-mars-2024)
 
+
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
 
 Bienvenue à Ludomat, un atelier captivant qui allie plaisir et apprentissage, et qui ouvre les portes de la programmation dans une atmosphère ludique et enrichissante ! Installé sur le plateau de Saclay, cet atelier est bien plus qu'une simple introduction à la programmation : c'est une invitation à explorer les bases de la logique algorithmique à travers des activités interactives et gratuites.
@@ -88,6 +89,13 @@ Un jouet cassé ou sans télécommande ? cela ne fait pas peur aux réparateurs 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e6e13d71-6ce9-4d6d-b363-993d94fbde21)
 
 https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-Grave-Digger
+
+3) BEEBOT/BLUEBOT
+
+Fiche [fiche_technique_beebot](https://github.com/arnaudrco/visio/blob/main/fiche_technique_beebot.pdf)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c5ff2322-0183-45c4-a9d4-6cf052d4af87)
+
 
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
