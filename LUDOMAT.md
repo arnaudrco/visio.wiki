@@ -19,16 +19,15 @@ Nous pensons que la maîtrise des concepts de programmation devrait être une co
 
 Rejoignez-nous pour découvrir l'excitation de la programmation dans un environnement où le plaisir et l'apprentissage vont de pair. Ludomat vous offre une opportunité unique d'explorer les bases de la programmation dans un atelier gratuit, représentant une pierre angulaire de l'éducation de demain sur le plateau de Saclay.
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/0cfda338-6fcf-4b50-b385-2be7f67fe37d)
 
-# groupe de travail RCO
+# groupe de travail RCO (Orsay)
 
 Nous avons déjà identifié et récupéré des jouets avec une voiture du repair café de Massy à Leroy Merlin  et un tractopelle avec un fonctionnement différent ( commande de direction en tout ou rien ) ; pour une version spécifique type pro bot une roue codeuse serait utile pour l'odométrie mais pas indispensable ; David a déjà donné des jouets et nous en attendons d'autres
 
 Comme on n’a ni le droit ni la vocation de revendre nous allons redonner aux enfants ou utiliser dans les écoles ; je souhaite sensibiliser les enfants en janvier ( ou avant Noel ) sur la réparation des trop nombreux robots qui sont achetés ou jetés en fin ou en début d'année
 
 Il reste encore du travail et Gometz va aussi lancer des réparations de jouets pour les fêtes avec les 2 Gilles et des bénévoles dans la salle Devos. Notre groupe de préparation LUDOMAT est prêt à commencer ; Eliott est venu pour aider avec Jacques et il a choisi ce projet parmi tous ceux que nous avions en route 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/0cfda338-6fcf-4b50-b385-2be7f67fe37d)
 
 Commentaire de Marianne : Je pense que c'est une excellente idée de sensibiliser les enfants (et leurs parents !) à la possibilité de réparation de nombreux jouets cassés. Et que ça peut tout à fait se faire dans le cadre du Repair Café actuel : il "suffit" que les enfants viennent avec leurs jouets à réparer, le mercredi ou le samedi, et que les parents les réparent avec l'aide du Repair Café. On en a déjà réparé pas mal, du robot dinosaure au doudou chanteur.
 
