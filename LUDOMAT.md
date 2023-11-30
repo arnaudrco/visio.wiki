@@ -3,11 +3,13 @@
 Le Repair Café prépare des animations avec la ludothèque du repair café et de l'association ANUMBY de Bures des petits robots, des montages électriques pour le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay avec l'évènement [LudoMath du 13 au 20 mars 2024](https://github.com/arnaudrco/visio/wiki/Animations-2024#ludomath--13-au-20-mars-2024)
 
 
-Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2
+Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2. L'association de Bures ANUMBY est associée au projet
+
+# Présentation ( en cours )
+
+Une partie "introduction à l'algorithmie" est en préparation ( Chris). Premier texte proposé par Elliot sur la partie programmation du projet
 
 Bienvenue à Ludomat, un atelier captivant qui allie plaisir et apprentissage, et qui ouvre les portes de la programmation dans une atmosphère ludique et enrichissante ! Installé sur le plateau de Saclay, cet atelier est bien plus qu'une simple introduction à la programmation : c'est une invitation à explorer les bases de la logique algorithmique à travers des activités interactives et gratuites.
-
-Premier texte proposé par Elliot sur l'ensemble du projet
 
 Chez Ludomat, nous croyons en l'accessibilité de l'éducation, c'est pourquoi notre atelier est ouvert à tous, sans frais. Nous considérons que la programmation représente une part essentielle de l'éducation de demain, un langage qui ouvre des portes vers la créativité, la résolution de problèmes et l'innovation.
 
