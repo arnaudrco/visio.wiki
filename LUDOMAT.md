@@ -7,6 +7,8 @@ Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes
 
 Bienvenue à Ludomat, un atelier captivant qui allie plaisir et apprentissage, et qui ouvre les portes de la programmation dans une atmosphère ludique et enrichissante ! Installé sur le plateau de Saclay, cet atelier est bien plus qu'une simple introduction à la programmation : c'est une invitation à explorer les bases de la logique algorithmique à travers des activités interactives et gratuites.
 
+Premier texte proposé par Elliot sur l'ensemble du projet
+
 Chez Ludomat, nous croyons en l'accessibilité de l'éducation, c'est pourquoi notre atelier est ouvert à tous, sans frais. Nous considérons que la programmation représente une part essentielle de l'éducation de demain, un langage qui ouvre des portes vers la créativité, la résolution de problèmes et l'innovation.
 
 Notre mission est de rendre la programmation non seulement accessible, mais également excitante et stimulante pour tous. En encourageant la créativité et la pensée logique à travers des jeux, des énigmes et des activités interactives, Ludomat offre un environnement propice à l'exploration et à l'apprentissage.
