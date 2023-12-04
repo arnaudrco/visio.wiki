@@ -2,9 +2,6 @@
 
 
 	
-</head>
-
-<body>
 
 LUDOMATH | SEMAINE MATHEMATIQUES 2024 | Du 13 au 17 Mars
 -- | -- | --
