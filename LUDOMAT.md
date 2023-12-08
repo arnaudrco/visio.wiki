@@ -16,9 +16,6 @@ Le Repair Café prépare des animations avec la ludothèque du repair café et d
 
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2. L'association de Bures ANUMBY est associée au projet
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/7a11ed07-e4b9-4bad-8030-657aa39f40ea)
-
-
 # Présentation ( version 11/2023  )
 
 Une partie "introduction à l'algorithmie" est en préparation ( Chris). Premier texte proposé par Elliot sur la partie programmation du projet
@@ -113,13 +110,16 @@ Fiche [fiche_technique_beebot](https://github.com/arnaudrco/visio/blob/main/fich
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/c5ff2322-0183-45c4-a9d4-6cf052d4af87)
  
-Code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
-
 4) codeur optique
 
-https://rco.fr.nf/index.php/2016/07/06/codeurs-et-robotique/
+pour déterminer la position du robot nous utilisons un codeur optique [codeurs-et-robotique](https://rco.fr.nf/index.php/2016/07/06/codeurs-et-robotique/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7a11ed07-e4b9-4bad-8030-657aa39f40ea)
 
 Le codeur optique dispose d’un disque avec de nombreuses fenêtres (le nom technique est tic). Ces fenêtres laissent passer la lumière. Une LED dans le codeur émet un faisceau lumineux qui tente de passer au travers du disque, lorsque qu’une fenêtre se présente la lumière passe et est captée par un phototransistor. 
+
+Code du robot avec codeur optique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
+
 
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
