@@ -16,7 +16,10 @@ Le Repair Café prépare des animations avec la ludothèque du repair café et d
 
 Concerne 3 écoles d'Orsay  ( Mondétour, Le Guichet et Centre) avec des classes niveau CP, CE1 et CE2. L'association de Bures ANUMBY est associée au projet
 
-# Présentation ( en cours )
+![image](https://github.com/arnaudrco/visio/assets/90700891/7a11ed07-e4b9-4bad-8030-657aa39f40ea)
+
+
+# Présentation ( version 11/2023  )
 
 Une partie "introduction à l'algorithmie" est en préparation ( Chris). Premier texte proposé par Elliot sur la partie programmation du projet
 
