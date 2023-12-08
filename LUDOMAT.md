@@ -115,6 +115,11 @@ Fiche [fiche_technique_beebot](https://github.com/arnaudrco/visio/blob/main/fich
  
 Code [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
 
+4) codeur optique
+
+https://rco.fr.nf/index.php/2016/07/06/codeurs-et-robotique/
+
+Le codeur optique dispose d’un disque avec de nombreuses fenêtres (le nom technique est tic). Ces fenêtres laissent passer la lumière. Une LED dans le codeur émet un faisceau lumineux qui tente de passer au travers du disque, lorsque qu’une fenêtre se présente la lumière passe et est captée par un phototransistor. 
 
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
