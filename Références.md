@@ -158,6 +158,12 @@ Emmanuel MICHAU – Éditions IDF
 
 ## Robots
 
+Code pour construire les robots
+
+* [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
+* [Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
+
+
 - OpenVino: https://docs.openvino.ai/latest/index.html
 - Kit Réseau neurones: https://docs.rs-online.com/aa5a/A700000007838951.pdf
 
