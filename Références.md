@@ -158,10 +158,17 @@ Emmanuel MICHAU – Éditions IDF
 
 ## Robots
 
-Code pour construire les robots
+![image](https://github.com/arnaudrco/visio/assets/90700891/53892a44-d155-4440-bf60-9c607929a158)
 
-* [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
-* [Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
+Au début je ne voulais pas faire de liste (commerciale) d'achat de composants ni de liste de projets ; Pierre, Gilles et Chris souhaitent documenter les projets réalisés ; nous avons retroussé nos manches avec KiCad et Fritzing  
+
+Documentation (README) pour construire les robots
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/c1cb241c-f005-42a2-bfc4-e164b053736d)
+
+* [ProjetLUDOMAT](https://github.com/ProjetLUDOMAT/Prototypes/blob/main/README.md)
+* [robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
+* [robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
 
 
 - OpenVino: https://docs.openvino.ai/latest/index.html
