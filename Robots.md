@@ -28,19 +28,18 @@ L'avantage de cet ampli est qu'il est tout petit pour réparer des voitures avec
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/79f7a347-5cad-4f60-8072-7e4edc61f69e)
 
-
-# Nomenclature
-
 Ecriture en cours du schéma
 
 https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md
 
 
+# Fonctions
+
 Ampli moteur | Fonctions | Lien
 -- | -- | --
 L293 | Wifi 			solaire 			ultrason+neopixel 			 IR  | Festisol
-L298 | esp-cam+IR |  Anumby
-L9110 | IR 			Solaire+IR+ultrason |  Jouets réparés
+L298 | caméra esp-cam+IR |  Anumby
+L9110 | IR ou Solaire+IR+ultrason |  Jouets réparés
 
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
