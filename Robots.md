@@ -8,7 +8,7 @@
 Ampli moteur | Fonctions | Lien
 -- | -- | --
 L293 | Wifi 			solaire 			ultrason+neopixel 			[SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md) IR [Jerome](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md) | Festisol
-L298 | esp-cam+IR [ProjetLUDOMAT](https://github.com/ProjetLUDOMAT/Prototypes/blob/main/README.md)|  Anumby
+L298 | esp-cam+IR [LUDOMAT](https://github.com/ProjetLUDOMAT/Prototypes/blob/main/README.md)|  Anumby
 L9110 | IR 			Solaire+IR+ultrason |  Jouets réparés
 
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
