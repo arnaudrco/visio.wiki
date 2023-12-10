@@ -263,7 +263,7 @@ Arnaud : référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f9731d15-de0d-45ad-8a9e-82c98af28698)
 
 Liste des [Sponsors](https://github.com/arnaudrco/visio/wiki/Organigramme#sponsors)
-
+1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
 1. [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
