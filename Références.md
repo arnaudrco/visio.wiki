@@ -158,8 +158,6 @@ Emmanuel MICHAU – Éditions IDF
 
 ## Robots
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/53892a44-d155-4440-bf60-9c607929a158)
-
 Au début je ne voulais pas faire de liste (commerciale) d'achat de composants ni de liste de projets ; Pierre, Gilles et Chris souhaitent documenter les projets réalisés ; nous avons retroussé nos manches avec KiCad et Fritzing  
 
 Documentation (README) pour construire les robots
