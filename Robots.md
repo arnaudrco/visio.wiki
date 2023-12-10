@@ -5,7 +5,7 @@
 
 # Les robots
 
-Les nouveaux ont du mal à se retrouver dans l'arborescence github ; nous allons le structurer suivant voiture-robot prototype et voiture retrofit pour réparer les jouets ; j'ai fait un premier tri suivant les électroniques qui ont évoluées au cours du temps. Nous avons commencé à rédiger des documentations  
+Les nouveaux ont du mal à se retrouver dans l'arborescence github ; nous allons le structurer suivant voiture-robot prototype et voiture retrofit pour réparer les jouets ; j'ai fait un premier tri suivant les électroniques qui ont évolué au cours du temps. Nous avons commencé à rédiger des documentations  
 
 ## avec une plaquette ampli L293 (voiture-robot prototype)
 
