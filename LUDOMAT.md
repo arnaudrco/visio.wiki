@@ -118,7 +118,10 @@ pour déterminer la position du robot nous utilisons un codeur optique [codeurs-
 
 Le codeur optique dispose d’un disque avec de nombreuses fenêtres (le nom technique est tic). Ces fenêtres laissent passer la lumière. Une LED dans le codeur émet un faisceau lumineux qui tente de passer au travers du disque, lorsque qu’une fenêtre se présente la lumière passe et est captée par un phototransistor. 
 
-Code du robot avec codeur optique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
+Code du robot prototype avec codeur optique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
+
+Code du robot pour réparation [ICI](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)
+
 1. [robot-a-deux-roues-motorisé](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
