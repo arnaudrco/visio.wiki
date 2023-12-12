@@ -29,7 +29,7 @@ L'ampli est le plus puissant. Ce sont les dernières maquettes réalisées pour 
 
 L'avantage de cet ampli est qu'il est tout petit pour réparer des voitures avec peu de place ! 
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/79f7a347-5cad-4f60-8072-7e4edc61f69e)
+![image](https://github.com/anumby-source/developpement-voiture/blob/main/D1_l9110.jpg)
 
 Écriture en cours du schéma
 
