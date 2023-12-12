@@ -25,13 +25,17 @@ L'ampli est le plus puissant. Ce sont les dernières maquettes réalisées pour 
 
 [LUDOMAT](https://github.com/ProjetLUDOMAT/Prototypes/blob/main/README.md)
 
-## avec une plaquette ampli L9110 (réparation)
+## avec une plaquette ampli L9110 pour réparation
+
+### réparation
 
 Liste de matériel pour réparation [ICI](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/READ-ME.md)
 
 L'avantage de cet ampli est qu'il est tout petit pour réparer des voitures avec peu de place ! 
 
 ![image](https://github.com/anumby-source/developpement-voiture/blob/main/D1_l9110.jpg)
+
+### prototype pour déplacement de 15 cm pour LUDOMAT
 
 Écriture en cours du schéma
 
