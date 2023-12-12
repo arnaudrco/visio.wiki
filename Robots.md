@@ -27,6 +27,8 @@ L'ampli est le plus puissant. Ce sont les dernières maquettes réalisées pour 
 
 ## avec une plaquette ampli L9110 (réparation)
 
+Liste de matériel pour réparation [ICI](https://github.com/arnaudrco/exemples/blob/main/board-IR-digger-count/READ-ME.md)
+
 L'avantage de cet ampli est qu'il est tout petit pour réparer des voitures avec peu de place ! 
 
 ![image](https://github.com/anumby-source/developpement-voiture/blob/main/D1_l9110.jpg)
