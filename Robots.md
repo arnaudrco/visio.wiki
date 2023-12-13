@@ -49,6 +49,7 @@ L293 | Wifi 			solaire 			ultrason+neopixel 			 IR  | Festisol
 L298 | caméra esp-cam+IR |  Anumby
 L9110 | IR ou Solaire+IR+ultrason |  Jouets réparés
 
+* [LUDOMAT](https://github.com/arnaudrco/visio/wiki/LUDOMAT#r%C3%A9f%C3%A9rences)
 * [électronique-de-voiture prototype wifi](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 * [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
