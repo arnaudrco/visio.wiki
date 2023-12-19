@@ -4,7 +4,7 @@
 
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Au repair café d'Orsay, Marianne évite les contenants en plastique et utilise des couvercles en tissu paraffiné. Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements .. 
 
-Il y a tant de raison pour ne pas agir pour les climato-sceptiques ("on y croit pas"), les climato-fatalistes ("on ne peut rien faire") ou climato-populistes ("ça nous em...bête")? D'apès le sondagen ObsCOP 2022, Ipsos, EDF, la responsabilité de l’Homme dans le changement climatique est de moins en moins reconnue
+Il y a tant de raisons pour ne pas agir : les climato-sceptiques ("on y croit pas"), les climato-fatalistes ("on ne peut rien faire") ou climato-populistes ("ça nous em...bête")? D'apès le sondagen ObsCOP 2022, Ipsos, EDF, la responsabilité de l’Homme dans le changement climatique est de moins en moins reconnue
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/5ad45741-1e86-4476-8bc0-62d3589fa1ae)
 
