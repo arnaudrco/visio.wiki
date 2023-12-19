@@ -2,6 +2,11 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e2df4c8b-5bf3-4740-9e04-9894c55c2781)
 
+La voiture avec un capot : nous voyons les lumières des deux éléments ( ampli en rouge  et calculateur bleu )
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/cb167633-5398-48c5-8fa2-2ae7417b53fe)
+
+
 # Les robots
 
 Les nouveaux bénévoles ont du mal à se retrouver dans l'arborescence github ; nous allons le structurer suivant voiture-robot prototype pour la mise au point et voiture retrofit pour réparer les jouets ; j'ai fait un premier tri suivant les électroniques qui ont évolué au cours du temps. Nous avons commencé à rédiger des documentations et plein de nouveaux modèles et de réparations apparaissent 
