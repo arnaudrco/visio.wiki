@@ -2,6 +2,12 @@
 
 # voiture pour réparer les jouets
 
+Jouet démonté pour ajouter une nouvelle électronique
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/8568f38c-0607-409c-8e64-0d92f274aa66)
+
+voiture servant de modèle 
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e2df4c8b-5bf3-4740-9e04-9894c55c2781)
 
 La voiture avec un capot : nous voyons les lumières des deux éléments ( ampli en rouge  et calculateur bleu )
