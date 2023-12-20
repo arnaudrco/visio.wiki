@@ -25,7 +25,11 @@ Ce sont les premières maquettes réalisées pour Festisol
 
 ## avec une plaquette ampli L298 (voiture-robot prototype)
 
-L'ampli est le plus puissant. Ce sont les dernières maquettes réalisées pour jouer à Qwirkle
+L'ampli est le plus puissant mais de taille plus importante 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/9788de04-a3ab-419f-a166-4334b54b208b)
+
+Ce sont les dernières maquettes réalisées pour jouer à Qwirkle
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/616f373f-daa4-49a0-8583-99537535181f)
 
