@@ -10,9 +10,8 @@ Un algorithme, c'est une suite d'étapes, une liste de consignes que l'on va sui
 
 Du 13 au 20 mars, Orsay  participe à la Semaine des Maths avec le projet Ludomath. Apportez vos jouets  type voitures télécommandées défectueux ou inutilisés, le service des sports, en partenariat avec le Repair Café Orsay et l’Éducation Nationale, les transformera en outils d’apprentissage à la programmation robotique.
 Pendant la Semaine des maths, le service des sports, en collaboration avec le Repair Café Orsay et l’Éducation Nationale, propose une approche ludique des mathématiques à travers diverses activités. Axées sur l’espace, la géométrie et les mesures, ces activités auront pour objectif d’harmoniser le sport et la science, de la programmation informatique à la course d’orientation. Les enfants auront l’opportunité d’expérimenter l’orientation spatiale sous divers angles. Pour préparer les séances de programmation robotique, le Repair Café Orsay lance une collecte de jouets télécommandés usagés après les vacances de Noël. En participant, vous offrez une nouvelle vie à ces jouets et contribuez à réduire le gaspillage. Ces jouets repensés seront ensuite généreusement distribués aux classes participantes au projet Ludomath.
-Jouets à déposer dans les écoles d’Orsay et les structures sportives de la ville (stade Nautique, Gymnase Blondin, MTE, Guichet et Mondétour, le stade André Laurent). dans la box Ludomath fournie par le service des sports durant la campagne de récupération de jouets (tous le mois de Janvier).
+Jouets à déposer dans les écoles d’Orsay et les structures sportives de la ville (stade Nautique, Gymnase Blondin, MTE, Guichet et Mondétour, le stade André Laurent). dans la box Ludomath fournie par le service des sports durant la campagne de récupération de jouets (tout le mois de Janvier 2024).
 
-Liste des robots [ICI](https://github.com/arnaudrco/visio/wiki/Robots)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/4248dab1-9c32-4d90-bab9-eef3a4d4efe1)
 	
@@ -133,6 +132,10 @@ pour déterminer la position du robot nous utilisons un codeur optique [codeurs-
 Le codeur optique dispose d’un disque avec de nombreuses fenêtres (le nom technique est tic). Ces fenêtres laissent passer la lumière. Une LED dans le codeur émet un faisceau lumineux qui tente de passer au travers du disque, lorsque qu’une fenêtre se présente la lumière passe et est captée par un phototransistor. 
 
 Code du robot prototype avec codeur optique [ICI](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
+
+5) Liste des robots 
+
+[ICI](https://github.com/arnaudrco/visio/wiki/Robots)
 
 Code du robot pour réparation [ICI](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)
 
