@@ -2,7 +2,7 @@
 
 # Introduction sur les algorithmes 
 
-Aujourd'hui, on va parler des algorithmes.
+Aujourd'hui, on va parler des algorithmes (Chris).
 
 Un algorithme, c'est une suite d'étapes, une liste de consignes que l'on va suivre pour exécuter une action bien définie. Imaginez que vous donniez des instructions à une personne, à une machine, un robot, pour qu'il ou elle fasse quelque chose de précis. Vous savez, comme quand on suit une recette pour cuisiner !
 
