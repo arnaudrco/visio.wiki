@@ -1000,7 +1000,7 @@ Liste des livres
 5997-Des vents contraires-ADAM Olivier-91o
 5998-La croqueuse-PORTILLO Chantal-91o
 5999-Brefs aperçus de l'Éternel Féminin-GROZDANOUITCH Denis-91o
-# GROZDANOUITCH 
+# 6000 GROZDANOUITCH 
 6000-LETTRE A MONTAND-AMIEL Carole
 6001-ROSEBUD
 6002-DANS LE SECRET DES ROSEAUX
