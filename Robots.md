@@ -2,6 +2,8 @@
 
 # voiture pour réparer les jouets
 
+![image](https://github.com/ProjetLUDOMAT/Retrofits/raw/main/Gilles/Retrofit_1/Nikko.png)
+
 Jouet démonté pour ajouter une nouvelle électronique
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8568f38c-0607-409c-8e64-0d92f274aa66)
@@ -69,6 +71,11 @@ L9110 | IR ou Solaire+IR+ultrason |  Jouets réparés
 # voiture-robot prototype pour la mise au point LUDOMAT
 
 A Lire [ICI](https://github.com/arnaudrco/visio/wiki/LUDOMAT#r%C3%A9f%C3%A9rences)
+https://github.com/ProjetLUDOMAT/Retrofits/blob/main/Gilles/Retrofit_1/README.md
+
+# Références
+
+Retrofit de Gilles [ICI](https://github.com/ProjetLUDOMAT/Retrofits/blob/main/Gilles/Retrofit_1/README.md)
 
 * [électronique-de-voiture prototype wifi](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 * [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
