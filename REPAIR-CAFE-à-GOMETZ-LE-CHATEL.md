@@ -90,6 +90,7 @@ on apprécie le chauffage et la salle confortable, avec maintenant un accès aux
 * Gaëlle et son vélo, réparé
 * Gaëlle avec un four micro-ondes, réparé
 * Alice et son four électrique, réparé - même la minuterie! :-)
+
 On a coché pas mal de cases: du café, des palets bretons, et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
 
