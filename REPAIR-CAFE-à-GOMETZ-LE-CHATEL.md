@@ -79,13 +79,23 @@ malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'
 On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
 
-### Prochaines sessions :
+# dernier samedi pour 2023, 16 décembre
+![RCG_16dec2023_03](https://github.com/arnaudrco/visio/assets/145000808/75e7231e-e598-4275-a897-6ef130cd4c61)
+![RCG_16dec2023_05](https://github.com/arnaudrco/visio/assets/145000808/f9c5ec93-1b5a-46db-bae1-527abce1878c)
 
-> ------------------2023
-* 16 décembre
-> ------------------2024
-* 27 janvier
-* 10 février
+on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu : 
+* Marc et l'aspirateur sous-marin, charbons débloqués, moteur libre mais bobinage coupé: pas de réparation possible (échange moteur trop cher)
+* Frédéric et son ampli de guitare: réparation à confirmer par l'usage
+* Brice et sa hotte de cuisine, réparée
+* Gaëlle et son vélo, réparé
+* Gaëlle avec un four micro-ondes, réparé
+* Alice et son four électrique, réparé - même la minuterie! :-)
+On a coché pas mal de cases: du café, des palets bretons, et des réparations
+avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
+
+### Prochaines sessions :
+* 27 janvier  2024
+* 10 février  2024
 * 16 mars
 * 27 avril
 * 18 mai
