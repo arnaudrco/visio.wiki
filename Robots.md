@@ -2,6 +2,12 @@
 
 Pour jeter des jouets que l'on peut restaurer ? Nous avons construits des robots pour réparer les jouets et des robots pédagogiques pour apprendre à se repérer dans l'espace 
 
+réparation | prototype 
+-- | -- 
+[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md)
+
+https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md
+
 # Robot pour réparer les jouets
 
 ![image](https://github.com/ProjetLUDOMAT/Retrofits/raw/main/Gilles/Retrofit_1/Nikko.png)
