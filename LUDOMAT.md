@@ -137,7 +137,9 @@ Code du robot prototype avec codeur optique [ICI](https://github.com/anumby-sour
 
 [ICI](https://github.com/arnaudrco/visio/wiki/Robots)
 
-Code du robot pour réparation [ICI](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)
+-- | -- | --
+
+[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/odometre-15-decompte.ino)
 
 1. [robot-a-deux-roues-motorisé](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
