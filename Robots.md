@@ -4,9 +4,7 @@ Pour jeter des jouets que l'on peut restaurer ? Nous avons construits des robots
 
 réparation | prototype 
 -- | -- 
-[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md)
-
-https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md
+[réparation](https://github.com/arnaudrco/exemples/tree/main/board-IR-digger-count/READ-ME.md)| [prototype](https://github.com/anumby-source/developpement-voiture/blob/main/odometre/odometre-15-decompte/READ-ME.md)
 
 # Robot pour réparer les jouets
 
