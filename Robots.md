@@ -82,6 +82,7 @@ Retrofit de Gilles [ICI](https://github.com/ProjetLUDOMAT/Retrofits/blob/main/Gi
 
 A Lire dans [LUDOMAT](https://github.com/arnaudrco/visio/wiki/LUDOMAT#r%C3%A9f%C3%A9rences)
 
+* [Robot-avec-bras-manipulateur](https://github.com/anumby-source/jouets/wiki/Robot-avec-bras-manipulateur)
 * [électronique-de-voiture prototype wifi](https://github.com/anumby-source/developpement-voiture/wiki/3-Modeles-d'%C3%A9lectronique-de-voiture)
 * [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
