@@ -94,8 +94,16 @@ on apprécie le chauffage et la salle confortable, avec maintenant un accès aux
 On a coché pas mal de cases: du café, des palets bretons, et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
 
+# premier samedi pour 2024, 27 janvier
+![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
+![27jan2024_10](https://github.com/arnaudrco/visio/assets/145000808/3537d661-d7bd-48e3-97c2-77b2d6fad09a)
+
+Brice et sa hotte de cuisine, réparée
+* Gaëlle et son vélo, réparé
+* Gaëlle avec un four micro-ondes, réparé
+* Alice et son four électrique, réparé - même la minuterie! :-)
+
 ### Prochaines sessions :
-* 27 janvier  2024
 * 10 février  2024
 * 16 mars
 * 27 avril
