@@ -98,10 +98,12 @@ avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
 ![27jan2024_10](https://github.com/arnaudrco/visio/assets/145000808/3537d661-d7bd-48e3-97c2-77b2d6fad09a)
 
-Brice et sa hotte de cuisine, réparée
-* Gaëlle et son vélo, réparé
-* Gaëlle avec un four micro-ondes, réparé
-* Alice et son four électrique, réparé - même la minuterie! :-)
+* Julien et sa console NINTENDO DS, réparée
+* Marie Laure et son MOULINEX Cookeo, réparé
+* Stéphane et Virginie, avec leur table de cuisson à induction, prête pour le prochain atelier
+
+Du côté des réparations, du café et des gâteaux on a bien assuré
+mais ça reste un objectif d'avoir plus d'objets à réparer.
 
 ### Prochaines sessions :
 * 10 février  2024
