@@ -4,10 +4,13 @@
 Projets pour 2024 
 
 
-## JOUET  23 mars 2024
+## Journée JOUET  23 mars 2024
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/279cad0d-1787-4bec-9589-f4d8d0619da0)
+
 
 Journée JOUET le 23/03/24 aux muses, de 9h a 17h
-une com sera faite dans le magazine, et j’ai suggéré une com via les groupes scolaires/périscolaires ou associations de parents, à confirmer/affiner.
+une com sera faite dans le magazine + via les groupes scolaires/périscolaires ou associations de parents, à confirmer/affiner.
 
 ## Journée VELO
 
