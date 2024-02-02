@@ -2,6 +2,8 @@
 
 # Programme 2024
 
+Journée du 12 mars 2024
+
 * mardi matin à 08h30 à l'école du Guichet,
 * mardi après-midi à partir de 13h15 à l'école de Mondétour
 
