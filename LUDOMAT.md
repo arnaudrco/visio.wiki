@@ -22,14 +22,11 @@ Aujourd'hui, on va parler des algorithmes (Chris).
 
 Un algorithme, c'est une suite d'étapes, une liste de consignes que l'on va suivre pour exécuter une action bien définie. Imaginez que vous donniez des instructions à une personne, à une machine, un robot, pour qu'il ou elle fasse quelque chose de précis. Vous savez, comme quand on suit une recette pour cuisiner !
 
-# Publication à paraître 
+# Publication Orsay (extrait)
 
 Du 13 au 20 mars, Orsay  participe à la Semaine des Maths avec le projet Ludomath. Apportez vos jouets  type voitures télécommandées défectueux ou inutilisés, le service des sports, en partenariat avec le Repair Café Orsay et l’Éducation Nationale, les transformera en outils d’apprentissage à la programmation robotique.
 Pendant la Semaine des maths, le service des sports, en collaboration avec le Repair Café Orsay et l’Éducation Nationale, propose une approche ludique des mathématiques à travers diverses activités. Axées sur l’espace, la géométrie et les mesures, ces activités auront pour objectif d’harmoniser le sport et la science, de la programmation informatique à la course d’orientation. Les enfants auront l’opportunité d’expérimenter l’orientation spatiale sous divers angles. Pour préparer les séances de programmation robotique, le Repair Café Orsay lance une collecte de jouets télécommandés usagés après les vacances de Noël. En participant, vous offrez une nouvelle vie à ces jouets et contribuez à réduire le gaspillage. Ces jouets repensés seront ensuite généreusement distribués aux classes participantes au projet Ludomath.
 Jouets à déposer dans les écoles d’Orsay et les structures sportives de la ville (stade Nautique, Gymnase Blondin, MTE, Guichet et Mondétour, le stade André Laurent). dans la box Ludomath fournie par le service des sports durant la campagne de récupération de jouets (tout le mois de Janvier 2024).
-
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/4248dab1-9c32-4d90-bab9-eef3a4d4efe1)
 	
 LUDOMATH | SEMAINE MATHEMATIQUES 2024 | Du 13 au 17 Mars
 -- | -- | --
