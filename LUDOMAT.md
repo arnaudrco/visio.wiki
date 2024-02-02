@@ -13,6 +13,9 @@ Pour chaque école :
 * Jeux ( avec animateurs )
 * Introduction à la réparation (Jean)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/66e63ce4-f461-4efb-ab47-91c2b16b8cbd)
+
+
 # Introduction sur les algorithmes 
 
 Aujourd'hui, on va parler des algorithmes (Chris).
