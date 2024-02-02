@@ -4,6 +4,24 @@
 Projets pour 2024 
 
 
+## JOUET  23 mars 2024
+
+Journée JOUET le 23/03/24 aux muses, de 9h a 17h
+une com sera faite dans le magazine, et j’ai suggéré une com via les groupes scolaires/périscolaires ou associations de parents, à confirmer/affiner.
+
+## Journée VELO
+
+à priori le 27 Avril, en attente de confirmation de la mairie.
+A priori dans le parc boucher, qui semble très bien pour ça.
+Prêt de barnum par la mairie ( à confirmer )
+
+## Journée Extérieur
+
+journée « Extérieur », devant la place du marché.
+Date à confirmer, fin Mai début Juin
+Prêt de barnum par la mairie ( à confirmer )
+
+
 ## LudoMath  13 au 20 mars 2024
 
 Projet d'animations avec la ludothèque du repair café, des petits robots, des montages électriques avec des aimants avec le Service des sports et de l’éducation par le mouvement de la Ville d'Orsay
