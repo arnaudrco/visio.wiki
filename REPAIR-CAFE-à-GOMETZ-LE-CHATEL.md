@@ -20,7 +20,6 @@ Prévu une distribution de note d'information format 1/2 A4 courant février dan
 * 15 juin
 * 6  juillet
 
-
 # premier samedi pour 2024, 27 janvier
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
 
@@ -31,25 +30,15 @@ Prévu une distribution de note d'information format 1/2 A4 courant février dan
 Du côté des réparations, du café et des gâteaux on a bien assuré
 mais ça reste un objectif d'avoir plus d'objets à réparer.
 
-### Prochaines sessions :
-* 10 février  2024
-* 16 mars
-* 27 avril
-* 18 mai
-* 15 juin
-*  6 juillet
-
 # dernier samedi pour 2023, 16 décembre
-![RCG_16dec2023_03](https://github.com/arnaudrco/visio/assets/145000808/75e7231e-e598-4275-a897-6ef130cd4c61)
 ![RCG_16dec2023_05](https://github.com/arnaudrco/visio/assets/145000808/f9c5ec93-1b5a-46db-bae1-527abce1878c)
 
 on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu : 
 * Marc et l'aspirateur sous-marin, charbons débloqués, moteur libre mais bobinage coupé: pas de réparation possible (échange moteur trop cher)
 * Frédéric et son ampli de guitare: réparation à confirmer par l'usage
 * Brice et sa hotte de cuisine, réparée
-* Gaëlle et son vélo, réparé
-* Gaëlle avec un four micro-ondes, réparé
-* Alice et son four électrique, réparé - même la minuterie! :-)
+* Gaëlle et son vélo, four micro-ondes, réparés
+* Alice et son four électrique, réparé - même la minuterie! (merci Benoît)
 
 On a coché pas mal de cases: du café, des palets bretons, et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
