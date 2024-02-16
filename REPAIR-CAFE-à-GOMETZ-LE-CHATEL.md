@@ -1,6 +1,113 @@
-8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
-
 ![image](https://github.com/arnaudrco/visio/assets/90700891/98c13422-90b6-4fcc-8041-5823c836bd5a)
+
+# samedi 10 février 2024
+
+![IMG_20240207_131236](https://github.com/arnaudrco/visio/assets/145000808/ac624a3d-597f-4e67-9e82-f77624bf21d3)
+les réparateurs du jour: Benoît, Christine, Pierre, Gilles E
+
+* Hoang Mai et l'aspirateur au câble en tire-bouchon sectionné - réparé
+* Eliane et ses coupe-bordures - fonctionnels
+* en attente de la friteuse sans huile et table à induction (vus en janvier)
+
+Du côté des réparations, du café et des gâteaux on a bien assuré
+Et on maintient l'objectif d'avoir plus d'objets à réparer.
+Prévu une distribution de note d'information format 1/2 A4 courant février dans des lieux de passage locaux.
+
+### Prochaines sessions :
+* 16 mars 2024
+* 27 avril
+* 18 mai
+* 15 juin
+* 6  juillet
+
+
+# premier samedi pour 2024, 27 janvier
+![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
+
+* Julien et sa console NINTENDO DS, réparée
+* Marie Laure et son MOULINEX Cookeo, réparé
+* Stéphane et Virginie, avec leur table de cuisson à induction, prête pour le prochain atelier
+
+Du côté des réparations, du café et des gâteaux on a bien assuré
+mais ça reste un objectif d'avoir plus d'objets à réparer.
+
+### Prochaines sessions :
+* 10 février  2024
+* 16 mars
+* 27 avril
+* 18 mai
+* 15 juin
+*  6 juillet
+
+# dernier samedi pour 2023, 16 décembre
+![RCG_16dec2023_03](https://github.com/arnaudrco/visio/assets/145000808/75e7231e-e598-4275-a897-6ef130cd4c61)
+![RCG_16dec2023_05](https://github.com/arnaudrco/visio/assets/145000808/f9c5ec93-1b5a-46db-bae1-527abce1878c)
+
+on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu : 
+* Marc et l'aspirateur sous-marin, charbons débloqués, moteur libre mais bobinage coupé: pas de réparation possible (échange moteur trop cher)
+* Frédéric et son ampli de guitare: réparation à confirmer par l'usage
+* Brice et sa hotte de cuisine, réparée
+* Gaëlle et son vélo, réparé
+* Gaëlle avec un four micro-ondes, réparé
+* Alice et son four électrique, réparé - même la minuterie! :-)
+
+On a coché pas mal de cases: du café, des palets bretons, et des réparations
+avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
+
+# troisième samedi du Repair Café, 25 novembre 2023
+![image](https://github.com/arnaudrco/visio/assets/145000808/14c9e09a-b9d1-416d-a226-19cdf98df107)
+
+malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
+* Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
+* Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, en progrès vers le fonctionnement
+* Marie Laure et le Moulinex Cookéo, qui semble en bon état mais ne fonctionne pas bien et résiste -pour l'instant- au diagnostic
+* Yann avec un batteur à oeufs, réparé
+* Sophie avec une guirlande lumineuse USB, réparée
+* Frédéric avec une perceuse électrique, réparée
+* Jacques qui est venu en voisin 
+
+On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
+avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
+
+# Deuxième samedi du Repair Café ce 7 octobre 2023
+nous avons reçu: 
+* Françoise et sa disqueuse sans charbons, en cours de réparation
+* Eve et son lecteur de CD, qui a résisté à la réparation, on suspecte une pièce en plastique cassée
+* Georges avec une perceuse en panne, bloc électronique à remplacer
+* Muriel et sa TV qui fonctionne après reprogrammation de télécommande
+
+Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
+et le café devient l'axe d'amélioration prioritaire!
+
+# Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le samedi 21 octobre 2023 à 10h
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
+
+# Démarrage du Repair Café ce samedi 16 septembre 2023
+### Localisation de l'endroit
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
+
+### Une partie de l'équipe: José L, Harry (visiteur), Gilles E, Gilles D
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
+
+### Et le reste de l'équipe: Arnaud R et Pierre L
+![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
+
+Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
+et on a reçu: 
+* Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause
+* Esteban avec un sèche-cheveux dépanné dune panne mineure
+* Françoise qui a maintenant un mixer fonctionnel
+* Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
+
+ ### De gauche à droite: Yann et Gilles D investiguent, José L en pleine réparation
+![image](https://github.com/arnaudrco/visio/assets/145000808/4329bead-6305-4792-9bbd-9bb687ca0317)
+
+C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
+ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
+
 
 # Forum des associations du 3 septembre 2023
 
@@ -24,98 +131,6 @@ Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.
 * un lieu d'échange d'idées pour éviter de jeter et favoriser la réparation et la récupération, 
 * tout en apprenant par soi-même des méthodes de réparation.
 
-# Démarrage du Repair Café ce samedi 16 septembre 2023
-### Localisation de l'endroit
-
-![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
-
-
-### Une partie de l'équipe: José L, Harry (visiteur), Gilles E, Gilles D
-
-![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
-
-### Et le reste de l'équipe: Arnaud R et Pierre L
-![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
-
-Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
-et on a reçu: 
-* Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause
-* Esteban avec un sèche-cheveux dépanné dune panne mineure
-* Françoise qui a maintenant un mixer fonctionnel
-* Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
-
- ### De gauche à droite: Yann et Gilles D investiguent, José L en pleine réparation
-![image](https://github.com/arnaudrco/visio/assets/145000808/4329bead-6305-4792-9bbd-9bb687ca0317)
-
-C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
-ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
-
-# Deuxième samedi du Repair Café ce 7 octobre 2023
-nous avons reçu: 
-* Françoise et sa disqueuse sans charbons, en cours de réparation
-* Eve et son lecteur de CD, qui a résisté à la réparation, on suspecte une pièce en plastique cassée
-* Georges avec une perceuse en panne, bloc électronique à remplacer
-* Muriel et sa TV qui fonctionne après reprogrammation de télécommande
-
-Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
-et le café devient l'axe d'amélioration prioritaire!
-
-# Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le samedi 21 octobre 2023 à 10h
-
-![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
-
-# troisième samedi du Repair Café, 25 novembre 2023
-![image](https://github.com/arnaudrco/visio/assets/145000808/14c9e09a-b9d1-416d-a226-19cdf98df107)
-
-malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
-* Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
-* Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, en progrès vers le fonctionnement
-* Marie Laure et le Moulinex Cookéo, qui semble en bon état mais ne fonctionne pas bien et résiste -pour l'instant- au diagnostic
-* Yann avec un batteur à oeufs, réparé
-* Sophie avec une guirlande lumineuse USB, réparée
-* Frédéric avec une perceuse électrique, réparée
-* Jacques qui est venu en voisin 
-
-On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
-avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
-
-# dernier samedi pour 2023, 16 décembre
-![RCG_16dec2023_03](https://github.com/arnaudrco/visio/assets/145000808/75e7231e-e598-4275-a897-6ef130cd4c61)
-![RCG_16dec2023_05](https://github.com/arnaudrco/visio/assets/145000808/f9c5ec93-1b5a-46db-bae1-527abce1878c)
-
-on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu : 
-* Marc et l'aspirateur sous-marin, charbons débloqués, moteur libre mais bobinage coupé: pas de réparation possible (échange moteur trop cher)
-* Frédéric et son ampli de guitare: réparation à confirmer par l'usage
-* Brice et sa hotte de cuisine, réparée
-* Gaëlle et son vélo, réparé
-* Gaëlle avec un four micro-ondes, réparé
-* Alice et son four électrique, réparé - même la minuterie! :-)
-
-On a coché pas mal de cases: du café, des palets bretons, et des réparations
-avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
-
-# premier samedi pour 2024, 27 janvier
-![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
-![27jan2024_10](https://github.com/arnaudrco/visio/assets/145000808/3537d661-d7bd-48e3-97c2-77b2d6fad09a)
-
-* Julien et sa console NINTENDO DS, réparée
-* Marie Laure et son MOULINEX Cookeo, réparé
-* Stéphane et Virginie, avec leur table de cuisson à induction, prête pour le prochain atelier
-
-Du côté des réparations, du café et des gâteaux on a bien assuré
-mais ça reste un objectif d'avoir plus d'objets à réparer.
-
-### Prochaines sessions :
-* 10 février  2024
-* 16 mars
-* 27 avril
-* 18 mai
-* 15 juin
-*  6 juillet
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/61cfcf6b-180b-4cf2-a655-6a64c1f432a8)
-
-Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
 Pages connexes :
 
