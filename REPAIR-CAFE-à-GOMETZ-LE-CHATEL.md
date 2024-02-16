@@ -3,7 +3,12 @@
 # samedi 10 février 2024
 
 ![IMG_20240207_131236](https://github.com/arnaudrco/visio/assets/145000808/ac624a3d-597f-4e67-9e82-f77624bf21d3)
-les réparateurs du jour: Benoît, Christine, Pierre, Gilles E
+
+_[oui, cette photo à la montagne est hors-sujet mais je n'ai aucune photo pour cet atelier.]_
+
+les réparateurs du jour: Benoît, Christine, Pierre, Gilles E.
+
+Deux nouveaux venus: Hoang Mai et Laurent.
 
 * Hoang Mai et l'aspirateur au câble en tire-bouchon sectionné - réparé
 * Eliane et ses coupe-bordures - fonctionnels
