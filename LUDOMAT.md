@@ -9,9 +9,9 @@ Journée du 12 mars 2024
 
 Pour chaque école :
 
-* Introduction sur les algorithmes (Chris)
+* Introduction sur les algorithmes 
 * Jeux ( avec animateurs )
-* Introduction à la réparation (Jean)
+* Introduction à la réparation 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/66e63ce4-f461-4efb-ab47-91c2b16b8cbd)
 
