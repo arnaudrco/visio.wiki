@@ -2,8 +2,11 @@
 
 # Journée du 12 mars 2024 
 
+Jean était passé nous encourager le matin. Éliane, Véronique, Jacques, Gilles et moi avons encadré avec les enseignants, Yann et Marine de la Mairie d'Orsay les 3 classes de 2 écoles ( Le Guichet et Mondétour ) pour toute une journée ludique et mathématique avec une partie programmation 2 par 2 avec  "bluebot" puis une partie avec les robots prototypes avec télécommande pour des groupes ; les niveaux sont très différents et une classe avait déjà programmé sur tablette mais tous les enfants se sont bien amusés !
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/87ba52bd-e65f-4a4f-9e2e-9a5252f0146d)
 
+Aranud
 
 ## Programme 2024
 
