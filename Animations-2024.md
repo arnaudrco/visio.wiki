@@ -6,8 +6,9 @@ Projets pour 2024
 
 ## Journée JOUET  23 mars 2024
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/279cad0d-1787-4bec-9589-f4d8d0619da0)
+Fichier pdf [ICI](https://github.com/arnaudrco/visio/assets/90700891/279cad0d-1787-4bec-9589-f4d8d0619da0)
 
+![image](https://github.com/arnaudrco/visio/blob/main/jouets-23mars.pdf)
 
 Journée JOUET le 23/03/24 aux muses, de 9h a 17h
 une com sera faite dans le magazine + via les groupes scolaires/périscolaires ou associations de parents, à confirmer/affiner.
