@@ -11,19 +11,16 @@ Projets pour 2024
 Fichier pdf [ICI](https://github.com/arnaudrco/visio/blob/main/jouets-23mars.pdf)
 
 Journée JOUET le 23/03/24 aux muses, de 9h a 17h
-une com sera faite dans le magazine + via les groupes scolaires/périscolaires ou associations de parents, à confirmer/affiner.
+une com sera faite dans le magazine + via les groupes scolaires/périscolaires ou associations de parents, 
 
-## Journée VELO
+## Journées ORSAY
 
-à priori le 27 Avril, en attente de confirmation de la mairie.
-A priori dans le parc boucher, qui semble très bien pour ça.
-Prêt de barnum par la mairie ( à confirmer )
+FOIRE A TOUT Mondetour le 7 Avril,  
 
-## Journée Extérieur
+VELO le 4 mai 9h/17h Parc BOUCHER 
 
-journée « Extérieur », devant la place du marché.
-Date à confirmer, fin Mai début Juin
-Prêt de barnum par la mairie ( à confirmer )
+FOIRE A TOUT centre Orsay le 23 juin
+
 
 
 ## LudoMath  13 au 20 mars 2024
