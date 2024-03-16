@@ -8,7 +8,10 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 # samedi 16 mars 2024
+![bol_rcg2](https://github.com/arnaudrco/visio/assets/145000808/3e91ebe5-9837-4bca-9e34-0a529d3a8f50)
+
 les réparateurs du jour: Benoît, Hoang Mai, Gilles E, Laurent
+
 Avec l'arrivée d'un nouveau réparateur : Jacques.
 Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 
@@ -18,7 +21,8 @@ Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 * Centrale vapeur : premiers tests OK - à revoir 
 * pas revu la friteuse sans huile (vus en janvier)
 
-On maintient le cap: objectif plus de réparations.
+Objectif: faire plus de réparations.
+
 ### Prochaines sessions :
 * 27 avril 2024
 * 18 mai
@@ -26,10 +30,7 @@ On maintient le cap: objectif plus de réparations.
 * 6  juillet
 
 # samedi 10 février 2024
-
-![IMG_20240207_131236](https://github.com/arnaudrco/visio/assets/145000808/ac624a3d-597f-4e67-9e82-f77624bf21d3)
-
-_[oui, cette photo à la montagne est hors-sujet mais je n'ai aucune photo pour cet atelier.]_
+![27jan2024_01](https://github.com/arnaudrco/visio/assets/145000808/5b04a62b-740b-45e7-bc6b-8a8851ea5db1)
 
 les réparateurs du jour: Benoît, Christine, Pierre, Gilles E.
 
