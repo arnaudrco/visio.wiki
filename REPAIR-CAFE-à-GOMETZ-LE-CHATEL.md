@@ -7,6 +7,24 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
+# samedi 16 mars 2024
+les réparateurs du jour: Benoît, Hoang Mai, Gilles E, Laurent
+Avec l'arrivée d'un nouveau réparateur : Jacques.
+Et l'annonce de l'arrivée prochaine d'un autre nouveau...
+
+* Yves et sa perceuse - diagnostic fait, axe moteur à remplacer
+* Stéphane et sa table à induction - fonctionnelle, tests à poursuivre in-situ
+* ordinateur portable Acer - circuit de recharge batterie basculé en mode veille - réactivé
+* Centrale vapeur : premiers tests OK - à revoir 
+* pas revu la friteuse sans huile (vus en janvier)
+
+On maintient le cap: objectif plus de réparations.
+### Prochaines sessions :
+* 27 avril 2024
+* 18 mai
+* 15 juin
+* 6  juillet
+
 # samedi 10 février 2024
 
 ![IMG_20240207_131236](https://github.com/arnaudrco/visio/assets/145000808/ac624a3d-597f-4e67-9e82-f77624bf21d3)
@@ -24,13 +42,7 @@ Deux nouveaux venus: Hoang Mai et Laurent.
 Du côté des réparations, du café et des gâteaux on a bien assuré
 Et on maintient l'objectif d'avoir plus d'objets à réparer.
 Prévu une distribution de note d'information format 1/2 A4 courant février dans des lieux de passage locaux.
-
-### Prochaines sessions :
-* 16 mars 2024
-* 27 avril
-* 18 mai
-* 15 juin
-* 6  juillet
+Et un affichage format A4 plastifié sur les panneaux municipaux.
 
 # premier samedi pour 2024, 27 janvier
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
