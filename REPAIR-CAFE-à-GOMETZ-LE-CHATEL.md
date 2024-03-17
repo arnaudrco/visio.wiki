@@ -21,7 +21,8 @@ Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 * Stéphane et sa table à induction: fonctionnelle, tests à poursuivre in-situ
 * ordinateur portable Acer: circuit de recharge batterie basculé en mode veille - réactivé
 * Centrale vapeur: premiers tests OK - à revoir 
-* pas revu la friteuse sans huile (vue en janvier)
+* patinette électrique: work in progress
+** pas revu la friteuse sans huile (vue en janvier)
 
 Objectif maintenu: faire savoir qu'on existe.
 
