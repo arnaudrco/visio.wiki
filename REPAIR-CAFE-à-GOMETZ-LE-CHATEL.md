@@ -8,20 +8,22 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 # samedi 16 mars 2024
-![bol_rcg2](https://github.com/arnaudrco/visio/assets/145000808/3e91ebe5-9837-4bca-9e34-0a529d3a8f50)
+![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
 
-les réparateurs du jour: Benoît, Hoang Mai, Gilles E, Laurent
+( pour illustrer une autre activité de Laurent: avis aux amateurs de puzzles en 3D )
+
+les réparateurs du jour: Benoît, Gilles E, Hoang Mai, Laurent
 
 Avec l'arrivée d'un nouveau réparateur : Jacques.
 Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 
-* Yves et sa perceuse - diagnostic fait, axe moteur à remplacer
-* Stéphane et sa table à induction - fonctionnelle, tests à poursuivre in-situ
-* ordinateur portable Acer - circuit de recharge batterie basculé en mode veille - réactivé
-* Centrale vapeur : premiers tests OK - à revoir 
-* pas revu la friteuse sans huile (vus en janvier)
+* Yves et sa perceuse: diagnostic fait, axe moteur à remplacer
+* Stéphane et sa table à induction: fonctionnelle, tests à poursuivre in-situ
+* ordinateur portable Acer: circuit de recharge batterie basculé en mode veille - réactivé
+* Centrale vapeur: premiers tests OK - à revoir 
+* pas revu la friteuse sans huile (vue en janvier)
 
-Objectif: faire plus de réparations.
+Objectif maintenu: faire savoir qu'on existe.
 
 ### Prochaines sessions :
 * 27 avril 2024
@@ -30,9 +32,10 @@ Objectif: faire plus de réparations.
 * 6  juillet
 
 # samedi 10 février 2024
-![27jan2024_01](https://github.com/arnaudrco/visio/assets/145000808/5b04a62b-740b-45e7-bc6b-8a8851ea5db1)
 
-les réparateurs du jour: Benoît, Christine, Pierre, Gilles E.
+![RCG_10fev2024_01](https://github.com/arnaudrco/visio/assets/145000808/68bf7467-039e-497f-bda5-7e18bd228018)
+
+les réparateurs du jour: Benoît, Christine, Gilles E, Pierre.
 
 Deux nouveaux venus: Hoang Mai et Laurent.
 
@@ -40,7 +43,6 @@ Deux nouveaux venus: Hoang Mai et Laurent.
 * Eliane et ses coupe-bordures - fonctionnels
 * en attente de la friteuse sans huile et table à induction (vus en janvier)
 
-Du côté des réparations, du café et des gâteaux on a bien assuré
 Et on maintient l'objectif d'avoir plus d'objets à réparer.
 Prévu une distribution de note d'information format 1/2 A4 courant février dans des lieux de passage locaux.
 Et un affichage format A4 plastifié sur les panneaux municipaux.
