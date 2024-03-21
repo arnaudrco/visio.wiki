@@ -1,5 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+
 Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trombinoscopeRCO2023.pdf)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0da297f5-1c2a-4f9b-8c1f-0bb1270f70bd)
@@ -27,6 +28,9 @@ Voir les développements [Repair Café d'Orsay](https://github.com/arnaudrco/vis
 # Organigramme et structure 
 
 En archive PV ASSOCIATION RCO [AG2023](https://github.com/arnaudrco/visio/blob/main/PV%20AG%20RCO%202023%20VF.pdf) et [Invitation AG 2022](https://github.com/arnaudrco/visio/blob/main/Invitation%20AG%202022%20ASSOCIATION%20RCO.pdf)
+
+PV assemblée constitutive [ICI](https://github.com/arnaudrco/visio/blob/main/PV%20assembl%C3%A9e%20contitutive%20v0.1.doc)
+
 
 ## adhérents
 
