@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Présentation RCO 2021-2022
+
+- présentation à Noël sous les sapins: https://cloud.senellart.com/s/QCzeNkzjcM3yBG8
+- présentation au CROUS en 2021: https://cloud.senellart.com/s/Jadzmyki7wfZYYN - la plus simple et très courte
+- présentation à l’université pour le proto 204: https://cloud.senellart.com/s/kdwPtHa9T3qjzJN
+
 # Visio sur le projet OTOMAT 2021-2022
 
 Les ateliers numériques « O-Tomat » ont été créés par des bénévoles de l’association Repair Café d’Orsay pendant le confinement : nous avons des pannes de capteurs ou de logiciel : un aspirateur qui s'arrête pour un capteur de dépression déréglé, une sécurité bloquant un micro-onde ou une électronique tombée en panne mystérieusement. Une boite à outils matérielle a été créée avec une série amusante de montages faciles à faire et à partager, très pédagogique pour comprendre les composants. 5 niveaux sont disponibles depuis le module électronique jusqu’au système complet. 
