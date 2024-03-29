@@ -3,7 +3,7 @@
 # Présentation RCO 2021-2022
 
 - présentation à Noël sous les sapins [ICI](https://cloud.senellart.com/s/QCzeNkzjcM3yBG8)
-- présentation au CROUS en 2021: [ICI](https://cloud.senellart.com/s/Jadzmyki7wfZYYN) - la plus simple et très courte ou  ici https://github.com/arnaudrco/visio/blob/main/Pr%C3%A9sentation%20CROUS-2021%20-%2022%201er%20semestre.pptx
+- présentation au CROUS en 2021: [ICI](https://cloud.senellart.com/s/Jadzmyki7wfZYYN) - la plus simple et très courte ou  [ICI]( https://github.com/arnaudrco/visio/blob/main/Pr%C3%A9sentation%20CROUS-2021%20-%2022%201er%20semestre.pptx)
 - présentation à l’université pour le [proto 204](https://cloud.senellart.com/s/kdwPtHa9T3qjzJN)
 
 # Visio sur le projet OTOMAT 2021-2022
