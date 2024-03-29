@@ -46,7 +46,7 @@ Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki
 
 Mots clés [en cours]
 
-[Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 [Animations2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
 [Animations2022](https://github.com/arnaudrco/visio/wiki/Animations-2022)
@@ -114,5 +114,5 @@ Mots clés [en cours]
 [Transmission](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 [Video](https://github.com/arnaudrco/visio/wiki/Video)
 [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-[Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+Z [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
