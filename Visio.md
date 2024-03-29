@@ -44,7 +44,7 @@ La boite à outils OTOMAT s'appelle pour nos amis anglo-saxons TOMATO ( TOols fo
 
 Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
 
-Mots clés [en cours]
+[Mots clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
 A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
@@ -55,6 +55,7 @@ A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Archives](https://github.com/arnaudrco/exemples/wiki/Archives)
 B
 [Boite à outils](https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils)
+[Boomerang](https://github.com/arnaudrco/exemples/wiki/Boomerang)
 C
 [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
@@ -91,11 +92,14 @@ L
 [LUDOMAT](https://github.com/arnaudrco/visio/wiki/LUDOMAT)
 [ludothèque](https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que)
 M
+[Machine à café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9)
 [Math](https://github.com/anumby-source/jouets/wiki/Math)
 [micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
 [Mini-Austin-avec-batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
 [Mode-d'emploi](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+N
+[nvme](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
 O
 [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
@@ -131,4 +135,8 @@ V
 [Video](https://github.com/arnaudrco/visio/wiki/Video)
 [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 Z [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+
+
+
+
 
