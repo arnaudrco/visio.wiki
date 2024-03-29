@@ -6,6 +6,9 @@
 - présentation au CROUS en 2021: [ICI](https://cloud.senellart.com/s/Jadzmyki7wfZYYN) - la plus simple et très courte ou  [ICI]( https://github.com/arnaudrco/visio/blob/main/Pr%C3%A9sentation%20CROUS-2021%20-%2022%201er%20semestre.pptx)
 - présentation à l’université pour le [proto 204](https://cloud.senellart.com/s/kdwPtHa9T3qjzJN)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/16ea9451-109c-4111-a566-2c592de8428a)
+
+
 # Visio sur le projet OTOMAT 2021-2022
 
 Les ateliers numériques « O-Tomat » ont été créés par des bénévoles de l’association Repair Café d’Orsay pendant le confinement : nous avons des pannes de capteurs ou de logiciel : un aspirateur qui s'arrête pour un capteur de dépression déréglé, une sécurité bloquant un micro-onde ou une électronique tombée en panne mystérieusement. Une boite à outils matérielle a été créée avec une série amusante de montages faciles à faire et à partager, très pédagogique pour comprendre les composants. 5 niveaux sont disponibles depuis le module électronique jusqu’au système complet. 
