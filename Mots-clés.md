@@ -33,10 +33,9 @@ G
 [GPIO](https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA)
 I
 [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-[Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 [IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-[jardin solaire](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 J
+[jardin solaire](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 [Jeux informatiques anciens](https://github.com/arnaudrco/exemples/wiki/Jeux-anciens)
 [Jouets](https://github.com/anumby-source/jouets/wiki)
 [Jouets pour petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
