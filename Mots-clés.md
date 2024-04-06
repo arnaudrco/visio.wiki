@@ -1,8 +1,6 @@
 
 Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/7a45e82f-2f5d-460f-a82d-e43c9a3fa60a)
-
 A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 [Animations2021](https://github.com/arnaudrco/visio/wiki/Animations-2021)
@@ -93,6 +91,7 @@ V
 [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 Z [Zéro déchet](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/7a45e82f-2f5d-460f-a82d-e43c9a3fa60a)
 
 
 
