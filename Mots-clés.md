@@ -1,8 +1,7 @@
 
 Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/56f4ba6c-2645-4361-88a1-b98053b3d0ef)
-
+![image](https://github.com/arnaudrco/visio/assets/90700891/7a45e82f-2f5d-460f-a82d-e43c9a3fa60a)
 
 A [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
