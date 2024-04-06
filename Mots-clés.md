@@ -71,6 +71,7 @@ R
 [Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 [Robot tournesol](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 [Robot](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
+[Ruches](https://github.com/arnaudrco/visio/wiki/Ruches)
 [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 S
 [Service Jeunesse](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
