@@ -54,6 +54,7 @@ M
 [Mode-d'emploi](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 N
+[neurone](https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 [nvme](https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme)
 O
 [Olympiade](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
