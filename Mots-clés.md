@@ -13,6 +13,7 @@ B
 [Boomerang](https://github.com/arnaudrco/exemples/wiki/Boomerang)
 C
 [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+[Chess](https://github.com/arnaudrco/exemples/wiki/Chess-Challenge)
 [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 [code anumby](https://github.com/anumby-source/developpements_raspberry)
 [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
