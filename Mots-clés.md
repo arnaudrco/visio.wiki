@@ -17,7 +17,7 @@ C
 [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
 [code anumby](https://github.com/anumby-source/developpements_raspberry)
 [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
-[cymbales électroniques](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+[cymbales](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets#connexion-des-cymbales-sans-la-console-nintendo)
 D
 [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 [Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
