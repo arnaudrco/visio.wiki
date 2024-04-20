@@ -4,6 +4,7 @@ Commander un robot pour sortir d'un labyrinthe ou éviter des obstacles n'est pa
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f1f88438-a897-4f9e-b4ab-80202f18e8c9)
 
+[réseau-de-neurones](ttps://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones)
 
 # Journée du 12 mars 2024 
 
