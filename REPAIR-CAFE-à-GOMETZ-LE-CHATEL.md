@@ -7,6 +7,27 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
+# samedi 27 avril 2024
+
+![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/76e04467-a0f3-4e4f-ab1c-d2aaf6f441c9)
+
+les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent 
+les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
+
+* Barre de son Bose: diagnostic toujours en cours, en attente de précisions sur l'apparition de la panne
+* Fer à repasser à vapeur: démontage et examen démarrés, pas encore de conclusion
+* Aspirateur à fil réparé
+* Aspirateur autonome réparé
+* scanner - photocopieur: défaut mécanique diagnostiqué (manque ressort type stylo) et nettoyage à prévoir
+* [pas revu la friteuse sans huile (vue en janvier) ]
+
+Objectif prioritaire : se faire connaître.
+
+### Prochaines sessions :
+* 18 mai
+* 15 juin
+* 6  juillet
+
 # samedi 16 mars 2024
 ![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
 
@@ -25,12 +46,6 @@ Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 * [pas revu la friteuse sans huile (vue en janvier) ]
 
 Objectif maintenu: faire savoir qu'on existe.
-
-### Prochaines sessions :
-* 27 avril 2024
-* 18 mai
-* 15 juin
-* 6  juillet
 
 # samedi 10 février 2024
 
