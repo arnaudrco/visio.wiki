@@ -11,11 +11,12 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/76e04467-a0f3-4e4f-ab1c-d2aaf6f441c9)
 
-les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent 
+les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent
+ 
 les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
 
 * Barre de son Bose: diagnostic toujours en cours, en attente de précisions sur l'apparition de la panne
-* Fer à repasser à vapeur: démontage et examen démarrés, pas encore de conclusion
+* Fer à repasser à vapeur: démontage et examen démarrés, pas encore finalisé
 * Aspirateur à fil réparé
 * Aspirateur autonome réparé
 * scanner - photocopieur: défaut mécanique diagnostiqué (manque ressort type stylo) et nettoyage à prévoir
