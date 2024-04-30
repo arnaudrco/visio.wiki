@@ -3,6 +3,12 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+## Journée VELO le 4 mai 
+
+9h/17h Parc BOUCHER 
+
+![image](https://github.com/arnaudrco/visio/blob/main/velo.jpg)
+
 
 ## Journée JOUET  23 mars 2024
 
@@ -17,7 +23,6 @@ une com sera faite dans le magazine + via les groupes scolaires/périscolaires o
 
 FOIRE A TOUT Mondetour le 7 Avril,  
 
-VELO le 4 mai 9h/17h Parc BOUCHER 
 
 FOIRE A TOUT centre Orsay le 23 juin
 
