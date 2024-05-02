@@ -7,6 +7,20 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
+# mercredi 1er mai 2024
+![IMG_20240501_114859](https://github.com/arnaudrco/visio/assets/145000808/0f64d0b9-3ae7-4aaf-988e-a838ce276064)
+
+![IMG_20240501_112408](https://github.com/arnaudrco/visio/assets/145000808/a2b63b89-6fc1-4842-bf51-33019174dcfb)
+
+Pour atteindre l'objectif prioritaire de se faire connaître de la population autochtone,
+le RCG tenait un stand à la Brocante du 1er mai de Gometz, sur le trottoir juste devant le local.
+C'est Christine qui a porté l'organisation à bout de bras et a préparé un catering de grande classe pour les participants.
+Respect à Laurent qui s'est levé à l'aube pour assister la patronne, et a aussi pensé au catering.
+sont venus les encourager un peu plus tard: Pierre S, Jacques, Arnaud, Gilles E.
+
+* Beaucoup de visiteuses et visiteurs, venus de Gometz, Bures, Gif, Orsay, St Rémy.
+* On attend les retombées de l'évènement samedi 18 prochain.
+
 # samedi 27 avril 2024
 
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/76e04467-a0f3-4e4f-ab1c-d2aaf6f441c9)
