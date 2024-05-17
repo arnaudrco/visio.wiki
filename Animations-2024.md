@@ -3,6 +3,13 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+## Journée Agir pour demain le 24 mai 
+
+https://www.mjctati.fr/agir-pour-demain-orsay-en-transition/
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/7ae15e8f-2ab4-472d-acac-c9525444fa3f)
+
+
 ## Journée VELO le 4 mai 
 
 9h/17h Parc BOUCHER 
