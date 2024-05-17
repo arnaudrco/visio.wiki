@@ -9,6 +9,7 @@ https://www.mjctati.fr/agir-pour-demain-orsay-en-transition/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7ae15e8f-2ab4-472d-acac-c9525444fa3f)
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/9b4996da-eb46-4d7c-a070-5546cf75c766)
 
 ## Journée VELO le 4 mai 
 
