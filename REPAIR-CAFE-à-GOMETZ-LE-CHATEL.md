@@ -16,11 +16,11 @@ les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jac
 les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël
 
 * Fixation de batterie sur porte-bagage vélo = OK
-* Fer à repasser = irréparable
+* Fer à repasser = dangereux et irréparable
 * Poste de radio: réglages internes = à recaler
 * Cafetière Delonghi : diagnostiquée, nettoyée = à tester
 * Meuleuse avec bouton de démarrage trop dur à manœuvrer = Ok
-* Machine à café Nespresso: double levier intérieur = à remplacer
+* Machine à café Nespresso: double levier intérieur = à remplacer (pièce commandée)
 * Plaque de cuisson à induction: fusible thermique HS = OK
 * Soufflante à feuille: moteur, bobinage de rotor HS = irréparable
 * Veilleuses basse tension pour enfants, manque les piles
