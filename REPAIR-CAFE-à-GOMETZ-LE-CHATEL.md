@@ -9,18 +9,20 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 
 # samedi 18 mai 2024
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
-[ Illustration hors-sujet, mais c'est joli. ]
+[ Cette photo est hors-sujet, juste pour faire joli! ]
 
 les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L
  
 les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël
 
-* Fixation de batterie sur porte-bagage vélo
-* Fer à repasser
-* Meuleuse avec charbons charbonnés
-* Machine à café Nespresso: levier intérieur à remplacer
-* Plaque de cuisson à induction: fusible thermique HS
-* Soufflante à feuille: moteur, bobinage de rotor HS
+* Fixation de batterie sur porte-bagage vélo = OK
+* Fer à repasser = irréparable
+* Poste de radio: réglages internes = à recaler
+* Cafetière Delonghi : diagnostiquée, nettoyée = à tester
+* Meuleuse avec bouton de démarrage trop dur à manœuvrer = Ok
+* Machine à café Nespresso: double levier intérieur = à remplacer
+* Plaque de cuisson à induction: fusible thermique HS = OK
+* Soufflante à feuille: moteur, bobinage de rotor HS = irréparable
 * Veilleuses basse tension pour enfants, manque les piles
 
 ### Prochaines sessions :
