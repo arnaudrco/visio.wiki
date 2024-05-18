@@ -7,6 +7,26 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
+# samedi 18 mai 2024
+![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
+[ Illustration hors-sujet, mais c'est joli. ]
+
+les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L
+ 
+les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël
+
+* Fixation de batterie sur porte-bagage vélo
+* Fer à repasser
+* Meuleuse avec charbons charbonnés
+* Machine à café Nespresso: levier intérieur à remplacer
+* Plaque de cuisson à induction: fusible thermique HS
+* Soufflante à feuille: moteur, bobinage de rotor HS
+* Veilleuses basse tension pour enfants, manque les piles
+
+### Prochaines sessions :
+* 15 juin
+* 6  juillet
+
 # mercredi 1er mai 2024
 
 ![RCG_1mai2024](https://github.com/arnaudrco/visio/assets/145000808/39fdaa9e-7eb1-4004-8e50-4433c22f94e2)
@@ -39,11 +59,6 @@ les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
 * [pas revu la friteuse sans huile (vue en janvier) ]
 
 Objectif prioritaire : se faire connaître.
-
-### Prochaines sessions :
-* 18 mai
-* 15 juin
-* 6  juillet
 
 # samedi 16 mars 2024
 ![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
