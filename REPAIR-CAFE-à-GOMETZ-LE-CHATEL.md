@@ -9,7 +9,7 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 
 # samedi 18 mai 2024
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
-[ Cette photo est hors-sujet, juste pour faire joli! ]
+[ photo du 10 mai en vol au-dessus de Grenoble: hors-sujet, juste pour faire joli ! ]
 
 les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L
  
