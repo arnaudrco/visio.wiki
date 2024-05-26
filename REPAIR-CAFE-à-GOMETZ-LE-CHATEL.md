@@ -135,6 +135,10 @@ malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'
 On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
 avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
 
+# Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le samedi 21 octobre 2023 à 10h
+
+![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
+
 # Deuxième samedi du Repair Café ce 7 octobre 2023
 nous avons reçu: 
 * Françoise et sa disqueuse sans charbons, en cours de réparation
@@ -144,10 +148,6 @@ nous avons reçu:
 
 Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
 et le café devient l'axe d'amélioration prioritaire!
-
-# Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le samedi 21 octobre 2023 à 10h
-
-![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
 
 # Démarrage du Repair Café ce samedi 16 septembre 2023
 ### Localisation de l'endroit
