@@ -22,6 +22,7 @@ https://www.mjctati.fr/agir-pour-demain-orsay-en-transition/
 
 ![image](https://github.com/arnaudrco/visio/blob/main/velo.jpg)
 
+Lire l'article https://www.repaircafe-orsay.org/journee-velo-a-orsay/
 
 ## Journée JOUET  23 mars 2024
 
