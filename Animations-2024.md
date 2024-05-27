@@ -3,7 +3,7 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
-## Journée Agir pour demain le 24 mai MJC Orsay
+## Journée Agir pour demain le 25 mai MJC Orsay
 
 https://www.mjctati.fr/agir-pour-demain-orsay-en-transition/
 
