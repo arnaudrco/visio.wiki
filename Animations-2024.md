@@ -3,6 +3,11 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+
+## FOIRE A TOUT le 23 juin
+
+centre Orsay 
+
 ## Journée Agir pour demain le 25 mai MJC Orsay
 
 https://www.mjctati.fr/agir-pour-demain-orsay-en-transition/
@@ -31,8 +36,9 @@ une com sera faite dans le magazine + via les groupes scolaires/périscolaires o
 
 FOIRE A TOUT Mondetour le 7 Avril,  
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/f9a26fb1-c55a-4896-b7c6-c500ef0edd38)
 
-FOIRE A TOUT centre Orsay le 23 juin
+A lire https://www.repaircafe-orsay.org/foire-a-tout-de-mondetour/
 
 
 
