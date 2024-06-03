@@ -11,7 +11,9 @@ Le trombinoscope s'est agrandit
 
 Nos bénévoles
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/fd1101d7-6fb7-4de4-89c2-f843d9f3d874)
+![image](https://github.com/arnaudrco/visio/assets/90700891/84e6c160-ec71-4fe2-8890-103b5d3cd795)
+
+
 
 # Axes 
 
