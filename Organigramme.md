@@ -1,7 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+![image](https://github.com/arnaudrco/visio/assets/90700891/165c6214-7d63-4823-a78a-80fd280c3a89)
 
-Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trombinoscopeRCO2023.pdf)
+Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trombinoscopeRCO2023.pdf) Attestation de déclaration 2020 au JO [ici](https://github.com/arnaudrco/visio/blob/main/Attestation%20d%C3%A9claration%20JO.pdf)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0da297f5-1c2a-4f9b-8c1f-0bb1270f70bd)
 
