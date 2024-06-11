@@ -30,7 +30,7 @@ Voir les développements [Repair Café d'Orsay](https://github.com/arnaudrco/vis
 
 # Organigramme et structure 
 
-Invitation AG [AG2024](https://github.com/arnaudrco/visio/blob/main/convocation%20AG%202024.docx)
+CR de [AG2024](https://github.com/arnaudrco/visio/blob/main/AG%202024%20CR.docx) Invitation AG [AG2024](https://github.com/arnaudrco/visio/blob/main/convocation%20AG%202024.docx)
 
 En archive PV ASSOCIATION RCO [AG2023](https://github.com/arnaudrco/visio/blob/main/PV%20AG%20RCO%202023%20VF.pdf) et [Invitation AG 2022](https://github.com/arnaudrco/visio/blob/main/Invitation%20AG%202022%20ASSOCIATION%20RCO.pdf)
 
