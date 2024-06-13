@@ -71,6 +71,7 @@ P
 [python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
 R
 [Raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
+[Ressourcerie](https://github.com/arnaudrco/visio/wiki/charte-pour-une-ressourcerie)
 [Répéteur WiFi](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 [Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 [Robot tournesol](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
