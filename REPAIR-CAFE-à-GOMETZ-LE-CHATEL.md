@@ -6,6 +6,24 @@ Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, en dessous
 Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
+# samedi 15 juin 2024
+![samedi25nov2023_01](https://github.com/arnaudrco/visio/assets/145000808/85fb0926-3f0a-40b9-a102-42b10b114d77)
+[ photo d'un atelier précédent, pas de photo ce samedi ]
+
+les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent, Pierre L
+
+les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle 
+
+* Télécommande = OK
+* Station météo = OK (pas vu de panne)
+* Chauffe-biberon = à suivre et tester
+* Perceuse= OK
+* Aspirateur bidon = Ok
+* Taille-haie = charbons moteur à commander et remplacer
+
+### Prochaines sessions :
+* 6  juillet
+* dates suivantes à venir bientôt
 
 # samedi 18 mai 2024
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
@@ -24,10 +42,6 @@ les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe
 * Plaque de cuisson à induction: fusible thermique HS = OK
 * Soufflante à feuille: moteur, bobinage de rotor HS = irréparable
 * Veilleuses basse tension pour enfants, manque les piles
-
-### Prochaines sessions :
-* 15 juin
-* 6  juillet
 
 # mercredi 1er mai 2024
 
