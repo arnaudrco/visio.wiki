@@ -12,7 +12,7 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 
 les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent, Pierre L
 
-les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle 
+les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 
 * Télécommande = OK
 * Station météo = OK (pas vu de panne)
