@@ -19,7 +19,8 @@ les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 * Chauffe-biberon = à suivre et tester
 * Perceuse= OK
 * Aspirateur bidon = Ok
-* Taille-haie = charbons moteur à commander et remplacer
+* Taille-haie = charbons moteur à remplacer
+* Grille-pain = manque de temps, à suivre
 
 ### Prochaines sessions :
 * 6  juillet
