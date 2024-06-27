@@ -6,6 +6,12 @@ Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, en dessous
 Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
+
+### Prochains ateliers 2024 :
+* 6  juillet
+* 28 septembre
+* 19 et 26 octobre
+
 # samedi 15 juin 2024
 ![samedi25nov2023_01](https://github.com/arnaudrco/visio/assets/145000808/85fb0926-3f0a-40b9-a102-42b10b114d77)
 [ photo d'un atelier précédent, pas de photo ce samedi ]
@@ -21,10 +27,6 @@ les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 * Aspirateur bidon = Ok
 * Taille-haie = charbons moteur à remplacer
 * Grille-pain = manque de temps, à suivre
-
-### Prochaines sessions :
-* 6  juillet
-* dates suivantes à venir bientôt
 
 # samedi 18 mai 2024
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
