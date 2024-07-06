@@ -8,9 +8,22 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 ### Prochains ateliers 2024 :
-* 6  juillet
 * 28 septembre
 * 19 et 26 octobre
+
+# samedi 6 juillet 2024
+ Les réparateurs du jour: Christine, Gilles D, Gilles E, Jacques, José H, Laurent, Pierre L
+ Visiteuses et visiteurs du jour: Béatrice, Emmanuel, Lourdes M, Patrick B, Yves S
+ * Tondeuse à gazon électrique = Test en cours
+ * Aspirateur bidon = OK
+ * Aspirateur = prise secteur à remplacer
+ * Fer à repasser à vapeur 1 = OK
+ * Fer à repasser à vapeur 2 = pas réparé
+ * Fer à repasser à vapeur 3 = pompe à remplacer
+ * Machine à café = diagnostic (pièce plastique fissurée à remplacer)
+ * Chauffe biberon = à revoir et tester
+ * Taille – haie = Charbons moteur à commander / remplacer
+ * Grille-Pain = pas réparable
 
 # samedi 15 juin 2024
 ![samedi25nov2023_01](https://github.com/arnaudrco/visio/assets/145000808/85fb0926-3f0a-40b9-a102-42b10b114d77)
