@@ -3,6 +3,11 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+# Raccommodage ornemental.
+
+Prochain atelier mercredi 18 septembre 2024 à 10h au Proto
+
+https://github.com/arnaudrco/exemples/wiki/Atelier-Textile
 
 ## FOIRE A TOUT le 23 juin
 
