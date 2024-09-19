@@ -5,15 +5,15 @@ Projets pour 2024
 
 # Vélos à Orsay
 
-![image](https://github.com/user-attachments/assets/4f14d587-cb27-4c88-a56c-2a7e23d4e728)
-
 ## 29 septembre 2024
+
+![image](https://github.com/user-attachments/assets/4f14d587-cb27-4c88-a56c-2a7e23d4e728)
 
 Bourse aux vélos
 
 ## réparation de vélos 12 octobre 2024
 
-Parc Charles Bouchet à Orsay
+Avec la participation du repair café au Parc Charles Bouchet à Orsay de 14h à 17h
 
 # Raccommodage ornemental.
 
