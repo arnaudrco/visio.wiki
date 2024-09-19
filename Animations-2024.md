@@ -3,6 +3,16 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+# Bourse aux vélos
+
+![image](https://github.com/user-attachments/assets/4f14d587-cb27-4c88-a56c-2a7e23d4e728)
+
+## 29 septembre 2024
+
+## réparation de vélos 12 octobre 2024
+
+Parc Charles Bouchet à Orsay
+
 # Raccommodage ornemental.
 
 Prochain atelier à 10h au Proto
