@@ -5,7 +5,13 @@ Projets pour 2024
 
 # Raccommodage ornemental.
 
-Prochain atelier mercredi 18 septembre 2024 à 10h au Proto
+Prochain atelier à 10h au Proto
+
+* 23 octobre 2024
+
+* 20 novembre 2024
+
+* 11 décembre 2024
 
 https://github.com/arnaudrco/exemples/wiki/Atelier-Textile
 
