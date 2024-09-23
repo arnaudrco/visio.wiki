@@ -34,6 +34,9 @@ Avec la participation du repair café au Parc Charles Bouchet à Orsay de 14h à
 
 # Raccommodage ornemental.
 
+![image](https://github.com/user-attachments/assets/6fcc26d4-eac9-4cc0-b7c6-53d00c494172)
+
+
 Prochain atelier à 10h au Proto
 
 * 23 octobre 2024
