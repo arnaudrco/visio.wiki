@@ -3,6 +3,23 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+#  Welcome Day jeudi 26 septembre 2024 
+
+![image](https://github.com/user-attachments/assets/e73b564a-909c-4a3a-be9d-92bd868af7b1)
+
+ jeudi 26 septembre, sur le parking du bât. 332/333.
+
+
+    1 pagode de 3x3m
+    2 tables
+    4 chaises
+
+
+ 
+- 10h00 : Accueil des exposants. Le parking sera fermé, les voitures pourront stationner sur les parkings environnants (voir plan d'accès ci-joint). L'emplacement exact de votre stand vous sera communiqué à votre arrivée. Une signalétique est également prévue pour identifier chacun des stands. 
+ 
+- 11h30-18h00 : Welcome Day
+
 # Vélos à Orsay
 
 ## 29 septembre 2024
