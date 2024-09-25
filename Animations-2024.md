@@ -5,9 +5,14 @@ Projets pour 2024
 
 # Changeons de cap 9 novembre 2024
 
+![image](https://github.com/user-attachments/assets/968903e3-126b-4faa-9eed-c81bc6ed4154)
+
+
 Sous les couleurs du Label national"Eglise verte" le 9 novembre une troisième édition de sa journée "Changeons de cap..."
 
 témoignages de personnes mettant en place dans leur vie de bonnes  pratiques pour lutter contre le réchauffement climatique ou défendre la biodiversité dans la salle attenante à l’Église d'Orsay
+
+https://secteurpastoraldelyvette.fr/index.php/fr/equipes-et-services/ecologie-et-eglise-verte
 
 #  Welcome Day jeudi 26 septembre 2024 
 
