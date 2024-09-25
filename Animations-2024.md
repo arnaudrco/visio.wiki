@@ -3,6 +3,12 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+# Changeons de cap 9 novembre 2024
+
+Sous les couleurs du Label national"Eglise verte" le 9 novembre une troisième édition de sa journée "Changeons de cap..."
+
+témoignages de personnes mettant en place dans leur vie de bonnes  pratiques pour lutter contre le réchauffement climatique ou défendre la biodiversité dans la salle attenante à l’Église d'Orsay
+
 #  Welcome Day jeudi 26 septembre 2024 
 
 ![image](https://github.com/user-attachments/assets/e73b564a-909c-4a3a-be9d-92bd868af7b1)
