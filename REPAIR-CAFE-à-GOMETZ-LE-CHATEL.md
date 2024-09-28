@@ -10,14 +10,14 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 ### Prochains ateliers 2024 :
 * 19 et 26 octobre
 * 23 et 30 novembre
+* 7  et 14 décembre
 
 # samedi 28 septembre 2024
 ![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
+Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
 
-Les réparatrices et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
-
- Visiteuses et visiteurs du jour: Hélène, Bruno, Laurence + 1, Basile, Stéphane 
- * Débroussailleuse thermique = pas assez d'outillage: pas réparé
+ Visiteuses et visiteurs du jour: Hélène, Bruno, Laurence + 1, Léo, Basile, Stéphane, Sylvie 
+ * Débroussailleuse thermique = pas d'outillage ad hoc: pas réparé
  * Aspirateur Dyson = démontage, nettoyage: réparé
  * Machine à café "Senséo" = déblocage flotteur : réparé
  * Lunette astronomique = démontage, repositionnement et recollage du "flip mirror" : réparé
