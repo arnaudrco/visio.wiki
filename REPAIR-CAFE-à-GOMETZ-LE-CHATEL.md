@@ -8,9 +8,22 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 ### Prochains ateliers 2024 :
-* 28 septembre
 * 19 et 26 octobre
 * 23 et 30 novembre
+
+# samedi 28 septembre 2024
+![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
+
+Les réparatrices et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
+
+ Visiteuses et visiteurs du jour: Hélène, Bruno, Laurence + 1, Basile, Stéphane 
+ * Débroussailleuse thermique = pas assez d'outillage: pas réparé
+ * Aspirateur Dyson = démontage, nettoyage: réparé
+ * Machine à café "Senséo" = déblocage flotteur : réparé
+ * Lunette astronomique = démontage, repositionnement et recollage du "flip mirror" : réparé
+ * Amplificateur - Chaîne Hi Fi  = réparé
+ * TV petit écran plat = pas réparé
+ * Chaîne audio Tuner/CD = pas de CD, diagnostic impossible
 
 # samedi 6 juillet 2024
 ![6juillet2024_03](https://github.com/arnaudrco/visio/assets/145000808/01630ea0-ade8-4783-8061-3965a8a1cbf9)
