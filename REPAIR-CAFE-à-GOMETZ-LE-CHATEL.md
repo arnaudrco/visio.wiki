@@ -18,6 +18,7 @@ Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laur
 
  Visiteuses et visiteurs du jour: Hélène, Bruno, Laurence + 1, Léo, Basile, Stéphane, Sylvie 
  * Débroussailleuse thermique = pas d'outillage ad hoc: pas réparé
+ * Lampe de bureau à LEDs = diagnostic en cours, à revoir
  * Aspirateur Dyson = démontage, nettoyage: réparé
  * Machine à café "Senséo" = déblocage flotteur : réparé
  * Lunette astronomique = démontage, repositionnement et recollage du "flip mirror" : réparé
