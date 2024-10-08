@@ -11,6 +11,13 @@ Le Repair Café participer au site de la nouvelle déchèterie- ressourcerie de 
 
 ![image](https://github.com/user-attachments/assets/92e501aa-dd04-4d19-b782-d77f856d20b6)
 
+l'affiche du SIOM
+
+![image](https://github.com/user-attachments/assets/90d31b46-0d3b-45ec-ab30-361e5255fe34)
+
+Le badge à imprimer
+
+![image](https://github.com/user-attachments/assets/d3b82841-d908-46eb-a5bb-f3b281e5dd56)
 
 # Changeons de cap 9 novembre 2024
 
