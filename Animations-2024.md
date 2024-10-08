@@ -19,6 +19,8 @@ Le badge à imprimer
 
 ![image](https://github.com/user-attachments/assets/47163855-c19d-4b9c-893e-67dba903f3f8)
 
+programme de la journée [ICI](https://github.com/arnaudrco/visio/blob/main/programmeSIOM.png)
+
 
 # Changeons de cap 9 novembre 2024
 
