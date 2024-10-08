@@ -17,7 +17,8 @@ l'affiche du SIOM
 
 Le badge à imprimer
 
-![image](https://github.com/user-attachments/assets/d3b82841-d908-46eb-a5bb-f3b281e5dd56)
+![image](https://github.com/user-attachments/assets/47163855-c19d-4b9c-893e-67dba903f3f8)
+
 
 # Changeons de cap 9 novembre 2024
 
