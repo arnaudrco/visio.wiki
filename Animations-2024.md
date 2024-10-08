@@ -3,6 +3,15 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+# Participation au SIOM  dimanche 13 octobre 2024
+
+« 14ème édition de la Fête de la Récup’ » qui se déroulera dimanche 13 octobre 2024 de 9h00 à 17h00.
+
+Nous vous attendons sur le site de la nouvelle déchèterie- ressourcerie de SACLAY située impasse de la poudrette
+
+![image](https://github.com/user-attachments/assets/92e501aa-dd04-4d19-b782-d77f856d20b6)
+
+
 # Changeons de cap 9 novembre 2024
 
 ![image](https://github.com/user-attachments/assets/968903e3-126b-4faa-9eed-c81bc6ed4154)
