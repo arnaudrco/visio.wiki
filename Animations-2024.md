@@ -7,7 +7,7 @@ Projets pour 2024
 
 « 14ème édition de la Fête de la Récup’ » qui se déroulera dimanche 13 octobre 2024 de 9h00 à 17h00.
 
-Nous vous attendons sur le site de la nouvelle déchèterie- ressourcerie de SACLAY située impasse de la poudrette
+Le Repair Café participer au site de la nouvelle déchèterie- ressourcerie de SACLAY située impasse de la poudrette
 
 ![image](https://github.com/user-attachments/assets/92e501aa-dd04-4d19-b782-d77f856d20b6)
 
