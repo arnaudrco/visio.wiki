@@ -11,6 +11,9 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 * 19 et 26 octobre
 * 23 et 30 novembre
 * 7  et 14 décembre
+### En préparation: l'Académie du Repair Café de Gometz
+
+[Acad_RC_01.odp](https://github.com/user-attachments/files/17310549/Acad_RC_01.odp)
 
 # samedi 28 septembre 2024
 ![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
