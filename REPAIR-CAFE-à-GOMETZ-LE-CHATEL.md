@@ -15,7 +15,7 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 ![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
 Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
 
- Visiteuses et visiteurs du jour: Basile, Bruno, Françoise, Hélène, Laurence + 1, Léo, Phung, Stéphane, Sylvie 
+ Visiteuses et visiteurs du jour: Basile, Bruno, Françoise, Hélène, Laurence + 1, Léo, Phuoc, Stéphane, Sylvie 
  * Débroussailleuse thermique = pas d'outillage ad hoc: pas réparé
  * Lampe de bureau à LEDs = diagnostic en cours, à revoir
  * Aspirateur Dyson = démontage, nettoyage: réparé
