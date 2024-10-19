@@ -16,6 +16,7 @@ Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
 
  Visiteuses et visiteurs du jour: Gilbert, Françoise, Phuoc
  * Blocs alims et chargeurs = testés et triés: ok
+ * Fer à repasser à vapeur = résiste encore au dépannage
  * Lampe de bureau à LEDs = réparée
  * Taille haie électrique = remonté et réparé
 
