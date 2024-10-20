@@ -1,7 +1,7 @@
  [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle | |
 -- | -- | -- | -- | -- | --
 
-Pour apprendre à réparer, nous allons utiliser un multimètre
+Pour apprendre à réparer des appareils électriques, nous allons utiliser un multimètre
 
 Le cours est disponible [ICI](https://github.com/arnaudrco/visio/blob/main/Acad_RC_01.pdf)
 
