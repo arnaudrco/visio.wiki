@@ -1,6 +1,6 @@
 Pour apprendre à réparer, nous allons utiliser un multimètre
 
-il me faut des notions d'électricité
+il me faut des notions d'électricité. J'utilise des analogies avec l'eau
 
 ![image](https://github.com/user-attachments/assets/203c2663-1a07-4a4c-8c28-2b906959fa03)
 
@@ -11,8 +11,11 @@ L'image d'une cascade est très parlante pour visualiser une tension
 
 # apprendre en jouant
 
+Montage d'une lampe, d'un moteur, d'une diode, de resistances,un clignoteur avec un circuit intégré très courant ne555 ....
+
 ![image](https://github.com/user-attachments/assets/069d1301-be92-4b53-91f8-a7343f1fd420)
 
+Pour ceux qui ont des enfants ou des petits enfants : ils adorent les aimants !
 
 https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que
 
