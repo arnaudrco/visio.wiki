@@ -1,8 +1,13 @@
 Pour apprendre à réparer, nous allons utiliser un multimètre
 
-cours d'électricité
+il me faut des notions d'électricité
 
 ![image](https://github.com/user-attachments/assets/203c2663-1a07-4a4c-8c28-2b906959fa03)
+
+L'image du barrage 
+
+![image](https://github.com/user-attachments/assets/49499973-948b-48f6-9930-fc4520d894a8)
+
 
 # apprendre en jouant
 
