@@ -1,5 +1,7 @@
 Pour apprendre à réparer, nous allons utiliser un multimètre
 
+Le cours est disponible [ICI](https://github.com/arnaudrco/visio/blob/main/Acad_RC_01.pdf)
+
 il me faut des notions d'électricité. J'utilise des analogies avec un circuit d'eau
 
 ![image](https://github.com/user-attachments/assets/203c2663-1a07-4a4c-8c28-2b906959fa03)
