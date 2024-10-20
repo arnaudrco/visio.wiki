@@ -4,6 +4,13 @@ cours d'électricité
 
 ![image](https://github.com/user-attachments/assets/203c2663-1a07-4a4c-8c28-2b906959fa03)
 
+# apprendre en jouant
+
+![image](https://github.com/user-attachments/assets/069d1301-be92-4b53-91f8-a7343f1fd420)
+
+
+https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que
+
 # références
 
 https://www.99outils.com/blogs/tout-savoir-sur-l-electricite-maison/les-bases-de-lelectricite-pour-debutant
