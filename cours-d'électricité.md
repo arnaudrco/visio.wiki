@@ -1,9 +1,19 @@
  [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café | [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques | [visio](https://github.com/arnaudrco/visio/wiki) et communication  | [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle | |
 -- | -- | -- | -- | -- | --
 
+# Utiliser un multimètre
+
 Pour apprendre à réparer des appareils électriques, nous allons utiliser un multimètre
 
 Le cours est disponible [ICI](https://github.com/arnaudrco/visio/blob/main/Acad_RC_01.pdf)
+
+# Apprendre à souder
+
+Bastien veut apprendre à souder avec sa maman. Nous allons changer le transformateur d'un PC portable. Il a réussi une belle soudure pour le cordon d'alimentation
+
+![image](https://github.com/user-attachments/assets/c6eb2473-6c0a-4e0c-89b8-e87b6b838056)
+
+# Quelques notions d'électricité
 
 il me faut des notions d'électricité. J'utilise des analogies avec un circuit d'eau
 
