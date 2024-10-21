@@ -3,6 +3,8 @@
 
 # Utiliser un multimètre
 
+![image](https://github.com/user-attachments/assets/943c84b9-9410-4dcb-86b1-424523b37c8b)
+
 Pour apprendre à réparer des appareils électriques, nous allons utiliser un multimètre
 
 Le cours est disponible [ICI](https://github.com/arnaudrco/visio/blob/main/Acad_RC_01.pdf)
@@ -44,7 +46,7 @@ Les bases de l'électricité pour débutant
 ![image](https://github.com/user-attachments/assets/db06d10b-43df-40b9-b323-427f69a77e7d)
 
 Pages connexes :
-
+1. [Installation électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
