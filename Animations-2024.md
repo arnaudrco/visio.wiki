@@ -3,7 +3,7 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
-# Repair Académie le samedi 30 novembre 2024 salle Devos, Gometz le Chatel
+# Repair Académie samedi 30 novembre 2024 salle Devos, Gometz le Chatel
 
 Suivre le courant, pister une tension, vérifier les composants : c'est une véritable enquête que nous réalisons avec un multimètre. Rendez-vous à Gometz le Chatel pour un Repair Académie le samedi 30 novembre 2024 à 10H salle Devos
 
