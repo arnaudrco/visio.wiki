@@ -3,6 +3,12 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
 Projets pour 2024 
 
+# Repair Académie le samedi 30 novembre 2024 salle Devos à Gometz le Chate
+
+Suivre le courant, pister une tension, vérifier les composants : c'est une véritable enquête que nous réalisons avec un multimètre. Rendez-vous à Gometz le Chatel pour un Repair Académie le samedi 30 novembre 2024 à 10H salle Devos
+
+https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9
+
 # Participation au SIOM  dimanche 13 octobre 2024
 
 « 14ème édition de la Fête de la Récup’ » qui se déroulera dimanche 13 octobre 2024 de 9h00 à 17h00.
