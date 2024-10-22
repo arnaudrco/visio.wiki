@@ -5,7 +5,7 @@
 
 ![image](https://github.com/user-attachments/assets/943c84b9-9410-4dcb-86b1-424523b37c8b)
 
-Pour apprendre à réparer des appareils électriques, nous allons utiliser un multimètre
+Pour apprendre à réparer des appareils électriques, nous allons utiliser un multimètre. Suivre le courant, pister une tension, vérifier les composants : c'est une véritable enquête que nous réalisons avec un multimètre !
 
 Le cours est disponible [ICI](https://github.com/arnaudrco/visio/blob/main/Acad_RC_01.pdf)
 
