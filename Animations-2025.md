@@ -1,5 +1,5 @@
 
-
+Animations 2025 en cours de construction
 
 
 
@@ -54,7 +54,6 @@ animateur : Gilles DEBOUARD, Arnaud REICHART
 
 animateur : Alain Cano Lycée ORSAY
 
-alain@cano.pm
 
 
 
