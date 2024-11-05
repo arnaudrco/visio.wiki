@@ -52,6 +52,10 @@ animatrice : Isabelle MOUTARDE
 
 https://github.com/arnaudrco/visio/wiki/CLIMAT
 
+Isabelle est formatrice pour animer le jeu disponible sur
+
+https://fresqueduclimat.org/wp-content/uploads/2021/10/La-Fresque-du-Climat-FR-FR-Adults-V8.1_A-IMPRIMER.pdf
+
 ## LUDOMATH 
 
 apprendre à s'orienter avec des robots en maternelle
