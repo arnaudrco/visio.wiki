@@ -70,6 +70,10 @@ animateur : Gilles DEBOUARD, Arnaud REICHART, Mairie ORSAY
 #  Culture 
 ## art japonais de la réparation ornementale
 
+![image](https://github.com/user-attachments/assets/464730ce-ab68-4c04-a9b8-9c47adf8deae)
+
+https://github.com/arnaudrco/exemples/wiki/Atelier-Textile
+
 animateur : Corinne Présidente association FILATATI
 
 # Sciences 
