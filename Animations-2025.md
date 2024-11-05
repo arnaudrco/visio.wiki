@@ -117,6 +117,11 @@ animateur : Ajit KUMAR PARIS SACLAY
 
 animateur : Francis JOFFRE
 
+![image](https://github.com/user-attachments/assets/3a6089ee-c0a3-4e61-ac6a-a2fc4e76e0fe)
+
+
+https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie
+
 ## Société : "construire une stratégie de développement de projet pour et avec les étudiants". Réalisé avec des chercheurs de l'association Asterya, la MJC d'Orsay, la Mairie d'Orsay.
 
  projet de recherche qui démarre pour voir comment mieux impliquer les étudiants à être acteurs. Projet sur le territoire Orsay, fac, plateau de Saclay. 
