@@ -48,6 +48,9 @@ Sous réserve suivant disponibilité Proto 204
 
 animatrice : Isabelle MOUTARDE 
 
+![image](https://github.com/user-attachments/assets/11713ec5-5d17-4a5e-823d-07a44ae6472d)
+
+https://github.com/arnaudrco/visio/wiki/CLIMAT
 
 ## LUDOMATH 
 
