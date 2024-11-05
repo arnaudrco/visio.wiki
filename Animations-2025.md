@@ -56,6 +56,10 @@ https://github.com/arnaudrco/visio/wiki/CLIMAT
 
 apprendre à s'orienter avec des robots en maternelle
 
+![image](https://github.com/user-attachments/assets/f6e5b0ac-21d0-4b23-9fc9-e0e6c4be1f2d)
+
+https://github.com/arnaudrco/visio/wiki/LUDOMAT
+
 animateur : Gilles DEBOUARD, Arnaud REICHART, Mairie ORSAY
 
 
