@@ -1,9 +1,36 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
-Rencontres du Repair Café 2025 
+# Rencontre Interrégionale de nos Repair Café les 17 et 18 mai 2025
 
-lieu à définir suivant disponibilité des salles 
+Samedi 17 mai- 8h00 : 
+ACCUEIL DES BÉNÉVOLES DES REPAIR CAFÉS ET DES INTERVENANTS ...
+Samedi 17 mai- 8h45 : 
+A-PLÉNIÈRE ET ORGANISATION DE TABLES RONDES SUR LES SUJETS SUIVANTS
+
+	1.Sécurisation du fonctionnement de la structure, liens avec des structures externes au Repair :
+
+	2.Fonctionnement interne d'un Repair :
+
+	3.Partenariat avec les collectivités (autres que financiers) : 
+
+	4.Les Repair font partie d’un grand mouvement : 
+
+	5. Et maintenant et demain? Que faisons-nous? (entre Repair Cafés de nos départements et régions) 
+Samedi 17 mai- 13h00:  REPAS PRIS EN CHARGE PAR MÂCON
+Samedi 17 mai- 15h00: 
+B1- ORGANISATION D' UN REPAIR CAFÉ GÉANT EN DIRECTION DU PUBLIC VAL DE SAÔNE 
+B2- TABLES RONDES
+Samedi 17 mai- 20h00:
+C - SOIRÉE COOL POUR FAIRE CONNAISSANCE, PAPOTER, CHACUN APPORTE UNE SPÉCIALITÉ DE SA RÉGION POUR LE BUFFET DU SOIR
+Dimanche 18 mai-10h00: 
+D - DECOUVERTE GRAND SITE DE SOLUTRÉ,  VISITES DE CAVES, PAPOTES..
+Dimanche 18 mai-13h00: REPAS ET RETOUR A LA MAISON…..
+
+
+# Rencontres du Repair Café 2025 au Proto 204
+
+Sous réserve suivant disponibilité Proto 204 
 
 
 
