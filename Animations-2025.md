@@ -62,11 +62,6 @@ https://github.com/arnaudrco/visio/wiki/LUDOMAT
 
 animateur : Gilles DEBOUARD, Arnaud REICHART, Mairie ORSAY
 
-
-
-
-
-
 #  Culture 
 ## art japonais de la réparation ornementale
 
@@ -99,7 +94,6 @@ https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3
 ## Sciences : atelier PYTHON
 
 animateur : Gilles DEBOUARD, Arnaud REICHART
-
 
 
 ## Sciences : Olympiades de Physique
