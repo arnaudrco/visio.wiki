@@ -1,7 +1,7 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
-# Rencontre Interrégionale de nos Repair Café les 17 et 18 mai 2025
+# Rencontre Interrégionale de nos Repair Café les 17 et 18 mai 2025 à Macon
 
 Samedi 17 mai- 8h00 : 
 ACCUEIL DES BÉNÉVOLES DES REPAIR CAFÉS ET DES INTERVENANTS ...
