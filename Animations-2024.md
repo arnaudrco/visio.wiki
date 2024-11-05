@@ -12,6 +12,15 @@ Des résultats concrets
 
 Projets pour 2024 
 
+# 27 novembre 2024 de 14h00 à 17h00 Participation au SERD
+
+ateliers à l'occasion de SERD, à la maison des Projets et du Développement Durable de la ville d'Orly
+
+![image](https://github.com/user-attachments/assets/ad94cb8d-b77b-4872-9686-e32eefe70a18)
+
+atelier repair café sur la commune d'Orly
+
+
 # Repair Académie samedi 30 novembre 2024 salle Devos, Gometz le Chatel
 
 Suivre le courant, pister une tension, vérifier les composants : c'est une véritable enquête que nous réalisons avec un multimètre. Rendez-vous à Gometz le Chatel pour un Repair Académie le samedi 30 novembre 2024 à 10H salle Devos
