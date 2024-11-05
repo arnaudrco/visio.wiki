@@ -1,6 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/8075128c-4afc-41cb-9e03-9cc61efee443)
+
+Des résultats concrets
+
+* +de 1000 objets traités depuis la création, 80 % réparés
+* 10 à 20 visiteurs au Proto par séance
+* 3 engagements citoyens Paris Saclay , des étudiants intéressés par la réparation
+* Des visiteurs venus dans un rayon de 20 km
+* Matériels donnés après réparation HIFI, PC ( une trentaine de portables ) , jouets
+
 Projets pour 2024 
 
 # Repair Académie samedi 30 novembre 2024 salle Devos, Gometz le Chatel
