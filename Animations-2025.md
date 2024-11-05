@@ -122,7 +122,9 @@ animateur : Francis JOFFRE
 
 https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie
 
-## Société : "construire une stratégie de développement de projet pour et avec les étudiants". Réalisé avec des chercheurs de l'association Asterya, la MJC d'Orsay, la Mairie d'Orsay.
+## Société : "construire une stratégie de développement de projet pour et avec les étudiants". 
+
+Réalisé en collaboration avec des chercheurs de l'association Asterya, la MJC d'Orsay, la Mairie d'Orsay.
 
  projet de recherche qui démarre pour voir comment mieux impliquer les étudiants à être acteurs. Projet sur le territoire Orsay, fac, plateau de Saclay. 
 
