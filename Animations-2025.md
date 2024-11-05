@@ -86,9 +86,11 @@ animateur : Laurent BUCHARD ?
 
 ## apprendre IA avec des robots
 
-animateur : Gilles DEBOUARD Arnaud REICHART Évelyne ? Anumby
+![image](https://github.com/user-attachments/assets/c3584d83-ce62-4714-a2e6-edc8fcf83d14)
 
+animateur : Chris Évelyne Gilles Arnaud  avec la collaboration de Anumby
 
+https://github.com/arnaudrco/exemples/wiki/Robot-traitement-d'images-%C3%A0-r%C3%A9seau-de-neurones
 
 ## Sciences : atelier PYTHON
 
