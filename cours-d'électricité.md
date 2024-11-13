@@ -36,6 +36,11 @@ Pour ceux qui ont des enfants ou des petits enfants : ils adorent les aimants !
 
 https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que
 
+voici l'exemple d'un montage réalisé avec des aimants
+
+![image](https://github.com/user-attachments/assets/aac944f2-1266-4fcf-a0ad-7f5ad27480c4)
+
+
 # références
 
 https://www.99outils.com/blogs/tout-savoir-sur-l-electricite-maison/les-bases-de-lelectricite-pour-debutant
