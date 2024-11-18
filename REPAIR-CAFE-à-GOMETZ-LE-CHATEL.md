@@ -7,9 +7,19 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 ### Prochains ateliers 2024 :
-* 26 octobre
 * 23 novembre [30 novembre = Académie du RCG]
 * 7  et 14 décembre
+# samedi 26 octobre 2024
+Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, Laurent
+
+Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matthieu, Phuoc, Yves
+
+Plaque de cuisson = diagnostic en cours
+2 x Bouilloires = ok
+TV = manque télécommande, à revoir
+Grille-pain = pas réparable
+Hachoir à viande = ok
+
 # samedi 19 octobre 2024
 ![IMG_20241019_111625](https://github.com/user-attachments/assets/487984ea-f3f7-4e3f-b539-bdd5dfb3bc30)
 Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
