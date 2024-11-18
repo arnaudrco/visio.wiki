@@ -14,11 +14,11 @@ Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, La
 
 Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matthieu, Phuoc, Yves
 
-Plaque de cuisson = diagnostic en cours
-2 x Bouilloires = ok
-TV = manque télécommande, à revoir
-Grille-pain = pas réparable
-Hachoir à viande = ok
+* Plaque de cuisson = diagnostic en cours
+* 2 x Bouilloires = ok
+* TV = manque télécommande, à revoir
+* Grille-pain = pas réparable
+* Hachoir à viande = ok
 
 # samedi 19 octobre 2024
 ![IMG_20241019_111625](https://github.com/user-attachments/assets/487984ea-f3f7-4e3f-b539-bdd5dfb3bc30)
