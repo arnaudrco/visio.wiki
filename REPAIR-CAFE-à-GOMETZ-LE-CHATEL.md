@@ -21,6 +21,7 @@ Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Lauren
 * 2 x Machines à café = réparées
 * Machine à café = en cours, à confirmer
 * Grille pain = réparé
+* Four électrique = pépin pas observé
 * Synthétiseur Yamaha = diagnostic en cours
 
 
