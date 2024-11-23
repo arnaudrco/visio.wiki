@@ -6,9 +6,24 @@ Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, en dessous
 Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
+
 ### Prochains ateliers 2024 :
-* 23 novembre [30 novembre = Académie du RCG]
+* [30 novembre = Académie du RCG]
 * 7  et 14 décembre
+
+# samedi 23 novembre 2024
+![rcg23nov2024_02](https://github.com/user-attachments/assets/c6836e40-20a2-4671-b791-da6a3ce861ee)
+Réparateurs et réparatrices du jour: Benoit, Gilles E, Jacques, José, Laurent
+
+Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Laurence, Marie Laure, Phuoc, Jean-Yves, Victor
+
+* Plaque de cuisson = diagnostic en progrès, plus qu'à finaliser
+* 2 x Machines à café = réparées
+* Machine à café = en cours, à confirmer
+* Grille pain = réparé
+* Synthétiseur Yamaha = diagnostic en cours
+
+
 # samedi 26 octobre 2024
 Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, Laurent
 
