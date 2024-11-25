@@ -44,6 +44,22 @@ Sous réserve suivant disponibilité Proto 204
 
 # Société 
 
+## Économie d'énergie
+
+animatrice : Marianne 
+
+Les compétences multiples du repair café, réunies dans un lieu unique 
+
+isolation, test avec caméra infrarouge pour détecter les fuites
+
+https://github.com/arnaudrco/exemples/wiki/Camera-thermique
+
+energies renouvelables
+
+Réaliser-une-installation-photo-voltaïque
+
+[Réaliser-une-installation-photo-voltaïque](https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque)
+
 ## Fresque du climat
 
 animatrice : Isabelle MOUTARDE 
