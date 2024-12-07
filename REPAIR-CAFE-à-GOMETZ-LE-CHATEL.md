@@ -7,11 +7,33 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
-### Prochains ateliers 2024 :
-* [30 novembre = Académie du RCG]
-* 7  et 14 décembre
+### Prochains ateliers:
+*  14 décembre 2024
+*  18 et 25 janvier 2025
+*  8 et 15  février 2025
+*  22 et 29 mars    2025
 
-# samedi 23 novembre 2024
+# samedi 7 décembre 2024
+![IMG_20241207_094726](https://github.com/user-attachments/assets/b414f8ce-fb00-46b0-832b-2054300f0c04)
+Réparateurs et réparatrices du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre
+
+Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jean-Jacques, Julianne, Marie Laure, Phuoc
+
+* Plaque vitrocéramique = en test final
+* Machine à café = reste à finaliser
+* Chausse pied = réparé
+* Aspirateur 1 = réparé
+* Aspirateur 2 = clapet interne suspecté, démontage pas facile
+* clé de voiture = réparée
+* Tondeuse à cheveux = réparée
+* Radio FM = réparée
+* Télécommande hifi = réparée
+* Machine DJ = réparée
+* Trottinette = réparée
+
+# samedi 30 novembre : Académie du RCG [prototype v0.0]
+
+# samedi 23 novembre 
 ![rcg23nov2024_02](https://github.com/user-attachments/assets/c6836e40-20a2-4671-b791-da6a3ce861ee)
 Réparateurs et réparatrices du jour: Benoit, Gilles E, Jacques, José, Laurent
 
@@ -25,8 +47,7 @@ Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Lauren
 * Four électrique = pépin pas observé
 * Synthétiseur Yamaha = diagnostic en cours
 
-
-# samedi 26 octobre 2024
+# samedi 26 octobre 
 Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, Laurent
 
 Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matthieu, Phuoc, Yves
