@@ -14,7 +14,8 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 *  22 et 29 mars    2025
 
 # samedi 7 décembre 2024
-![IMG_20241207_094726](https://github.com/user-attachments/assets/b414f8ce-fb00-46b0-832b-2054300f0c04)
+![rcg_07dec2024](https://github.com/user-attachments/assets/8b3fdabc-cc32-4dc5-bb0e-264704ef85ab)
+
 Réparateurs et réparatrices du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre
 
 Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jean-Jacques, Julianne, Marie Laure, Phuoc
