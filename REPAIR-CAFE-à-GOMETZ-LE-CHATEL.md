@@ -13,10 +13,25 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 *  8 et 15  février 2025
 *  22 et 29 mars    2025
 
-# samedi 7 décembre 2024
+# samedi 14 décembre 2024
+![14dec2024](https://github.com/user-attachments/assets/9c96faa3-4b2d-446c-89de-86a928c1b2c3)
+Réparateurs du jour : Laurent, Benoît, José, Basile, Gilles E
+
+Visiteuses et visiteurs: Chantal, Dominique, Karine, Jacqueline, Jacques, Joaquim , Jean Jacques, Florentin, Maxime, Pierre 
+* Machine à raclette = ok
+* aspirateur = ok
+* débroussailleuse électrique = à tester in-situ
+* patinette électrique = on a progressé...
+* presse agrumes = ok
+* bouilloire = ok
+* machine DJ = ok (reste à lire le mode d'emploi)
+* station météo = software bug ou paramétrage ? 
+Note d'ingénierie : étrange panne sur trottinette électrique, peut-être liée à la verticalité de la machine (à creuser).
+
+# samedi 7 décembre 
 ![rcg_07dec2024](https://github.com/user-attachments/assets/8b3fdabc-cc32-4dc5-bb0e-264704ef85ab)
 
-Réparateurs et réparatrices du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre
+Réparateurs du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre
 
 Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jean-Jacques, Julianne, Marie Laure, Phuoc
 
@@ -34,9 +49,10 @@ Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jea
 
 # samedi 30 novembre : Académie du RCG [prototype v0.0]
 
+
 # samedi 23 novembre 
 ![rcg23nov2024_02](https://github.com/user-attachments/assets/c6836e40-20a2-4671-b791-da6a3ce861ee)
-Réparateurs et réparatrices du jour: Benoit, Gilles E, Jacques, José, Laurent
+Réparateurs du jour: Benoit, Gilles E, Jacques, José, Laurent
 
 Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Laurence, Marie Laure, Phuoc, Jean-Yves, Victor
 
