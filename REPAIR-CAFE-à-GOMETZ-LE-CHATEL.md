@@ -8,7 +8,6 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 ### Prochains ateliers:
-*  14 décembre 2024
 *  18 et 25 janvier 2025
 *  8 et 15  février 2025
 *  22 et 29 mars    2025
