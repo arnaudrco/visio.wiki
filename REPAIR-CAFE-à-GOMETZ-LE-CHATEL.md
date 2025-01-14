@@ -9,8 +9,11 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 
 ### Prochains ateliers:
 *  18 et 25 janvier 2025
-*  8 et 15  février 2025
-*  22 et 29 mars    2025
+*  8 et 15  février 
+*  22 et 29 mars    
+*  12 et 26 avril
+*  24 et 31 mai
+*  21 et  28 juin
 
 # samedi 14 décembre 2024
 ![14dec2024](https://github.com/user-attachments/assets/9c96faa3-4b2d-446c-89de-86a928c1b2c3)
