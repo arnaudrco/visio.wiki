@@ -1,7 +1,7 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/98c13422-90b6-4fcc-8041-5823c836bd5a)
 
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
-Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, en dessous de la mairie.
+Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie.
 
 Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
  votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
