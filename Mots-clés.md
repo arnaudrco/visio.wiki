@@ -82,6 +82,7 @@ R
 [Ruches](https://github.com/arnaudrco/visio/wiki/Ruches)
 [Rust](https://github.com/anumby-source/jouets/wiki/Rust)
 S
+[SIOM](https://github.com/arnaudrco/exemples/wiki/SIOM)
 [Service Jeunesse](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
 [Simulateur](https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol)
 [Smartphone](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
