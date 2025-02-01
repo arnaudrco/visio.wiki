@@ -16,6 +16,7 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 *  21 et  28 juin
 # samedi 25 janvier 2025
 Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.
+
 Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
 * magnétoscope: diagnostic fini, courroie en commande.
 * mixer: gaufrier, OK à tester in-situ
@@ -26,6 +27,7 @@ Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques,
 ![IMG_20250118_095827](https://github.com/user-attachments/assets/3d7d49d4-3991-4f7f-ac77-199ea2e575fc)
 
 Réparateurs du jour: Basile, Benoît, Gilles E, Jacques, Laurent, Pierre L
+
 Visiteuses et visiteurs du jour: Anissa, Dominique, Gilbert, Ivan, Olivier, Pierre S, Yvon
 * tensiomètre: diagnostic, caoutchouc à remplacer
 * mixer: réparé
