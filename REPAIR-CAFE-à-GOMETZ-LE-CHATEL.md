@@ -8,13 +8,35 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 ### Prochains ateliers:
-*  18 et 25 janvier 2025
-*  8 et 15  février 
+*  8   février : atelier le matin et install party PC/Mac avec crêpes l'après midi
+*  15  février 
 *  22 et 29 mars    
 *  12 et 26 avril
 *  24 et 31 mai
 *  21 et  28 juin
+# samedi 25 janvier 2025
+Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.
+Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
+* magnétoscope: diagnostic fini, courroie en commande.
+* mixer: gaufrier, OK à tester in-situ
+* Aspirateur: démontage jusqu'à l'os, moteur HS : pas réparable
 
+# samedi 18 janvier
+
+![IMG_20250118_095827](https://github.com/user-attachments/assets/3d7d49d4-3991-4f7f-ac77-199ea2e575fc)
+
+Réparateurs du jour: Basile, Benoît, Gilles E, Jacques, Laurent, Pierre L
+Visiteuses et visiteurs du jour: Anissa, Dominique, Gilbert, Ivan, Olivier, Pierre S, Yvon
+* tensiomètre: diagnostic, caoutchouc à remplacer
+* mixer: réparé
+* auto-radio: à tester pour confirmer
+* lave-linge: réparation de la cuve plastique OK
+* Machine à café Mélitta: démontage et examen en cours
+* Sèche-linge : nettoyé, sécurisé et fonctionnel
+* Rasoir à bouloches de laine : réparé
+* Aspirateur sur batteries: fonctionnel
+* Radiateur électrique (1) : carte de régulation HS, pas réparé
+* Radiateur électrique (2) : fonctionnel
 # samedi 14 décembre 2024
 ![14dec2024](https://github.com/user-attachments/assets/9c96faa3-4b2d-446c-89de-86a928c1b2c3)
 Réparateurs du jour : Laurent, Benoît, José, Basile, Gilles E
