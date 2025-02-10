@@ -8,13 +8,36 @@ Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterda
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 ### Prochains ateliers:
-*  8   février : atelier le matin et install party PC/Mac avec crêpes l'après midi
 *  15  février 
 *  22 et 29 mars    
 *  12 et 26 avril
 *  24 et 31 mai
 *  21 et  28 juin
-# samedi 25 janvier 2025
+
+# samedi 8 février 2025
+![8fev25_rcg_1](https://github.com/user-attachments/assets/07d6d5d3-cfd7-4c9f-93bd-799ac5336496)
+
+Réparateurs : Basile, Benoit, Christine, Gilles D et E, Jacques G, José L, Laurent
+Visiteuses et visiteurs: Anissa, Alex, Daniel, Florentin, Gilbert, Jean Yves, Mela
+* Scie à chantourner: diag ok, inter en commande à remplacer
+* 2 x Radiateurs: Klixon (x 2) à commander et remplacer
+* Aspirateur: démontage à revoir samedi prochain
+* Blip de voiture: ok
+* Lampadaire: ok
+* Imprimante: ok
+* Mixer: ok
+
+Install Party PC et crêpes (14:00 - 18:30)
+visiteurs: Benoit, Philippe, Pascal, Myriam
+* 2 installations Linux double boot
+* réparation d'un scanner local
+* Réparation iMac2008 en double boot
+Environ 3 litres de pâte à crêpes cuite par 3 équipes successives (& successfully)
+Remerciements à Jérôme pour sa proposition informatique.
+Remerciements à Christine pour communication et cuisine top niveau.
+Remerciements à l'équipe du service jeunesse (en salle Rabelais) qui nous a prêté son coin cuisine.
+
+# samedi 25 janvier
 Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.
 
 Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
