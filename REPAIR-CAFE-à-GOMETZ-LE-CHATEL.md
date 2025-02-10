@@ -98,7 +98,8 @@ Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jea
 * Trottinette = réparée
 
 # samedi 30 novembre : Académie du RCG [prototype v0.0]
-
+Une formation par l'exemple d'aide à la réparation.
+[Acad_RCG_01.pdf](https://github.com/user-attachments/files/18738949/Acad_RCG_01.pdf)
 
 # samedi 23 novembre 
 ![rcg23nov2024_02](https://github.com/user-attachments/assets/c6836e40-20a2-4671-b791-da6a3ce861ee)
