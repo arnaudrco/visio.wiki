@@ -18,7 +18,8 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 ![8fev25_rcg_1](https://github.com/user-attachments/assets/07d6d5d3-cfd7-4c9f-93bd-799ac5336496)
 
 Réparateurs : Basile, Benoit, Christine, Gilles D et E, Jacques G, José L, Laurent
-Visiteuses et visiteurs: Anissa, Alex, Daniel, Florentin, Gilbert, Jean Yves, Mela
+
+Visiteuses et visiteurs: Anissa, Alex, Daniel, Florentin, Gilbert, Ivan, Jean Yves, Mela
 * Scie à chantourner: diag ok, inter en commande à remplacer
 * 2 x Radiateurs: Klixon (x 2) à commander et remplacer
 * Aspirateur: démontage à revoir samedi prochain
