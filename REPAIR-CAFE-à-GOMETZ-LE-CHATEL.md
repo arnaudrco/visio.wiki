@@ -9,7 +9,6 @@ Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st 
 Ateliers de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org indiquant l'objet en panne.
 
 ### Prochains ateliers:
-*  15  février 
 *  22 et 29 mars    
 *  12 et 26 avril
 *  24 et 31 mai
