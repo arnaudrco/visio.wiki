@@ -5,8 +5,7 @@ votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
-Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie.
-Ateliers de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org indiquant l'objet en panne.
+Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
 ### Prochains ateliers:
 *  22 et 29 mars    
