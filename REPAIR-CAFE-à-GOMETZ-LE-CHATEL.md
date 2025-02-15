@@ -1,11 +1,12 @@
 ![image](https://github.com/arnaudrco/visio/assets/90700891/98c13422-90b6-4fcc-8041-5823c836bd5a)
 
+Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
+votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
+un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
+
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
 Pour toutes ces raisons le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie.
-
-Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, et du réseau des REPAIR CAFE d'Ile de France
- votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d'objets courants,
-un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
+Ateliers de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org indiquant l'objet en panne.
 
 ### Prochains ateliers:
 *  15  février 
@@ -13,8 +14,20 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 *  12 et 26 avril
 *  24 et 31 mai
 *  21 et  28 juin
+# samedi 15 février 2025
 
-# samedi 8 février 2025
+Réparateurs : Basile, Benoit, Gilles E, Laurent
+
+Visiteuses et visiteurs : Audrey, Brahim, Chantal,  Françoise, Karine, Mela, Mounir
+* Four qui fait disjoncter: diag ok, résistance principale en commande à remplacer
+* Patinette électrique: résiste au diagnostic pour l'instant, fonctionne 50m et stop
+* Aspirateur: démontage complet, batterie et moteur OK, la carte de contrôle semble HS
+* Lampe pour vélo: HS, pas réparable
+* Imprimante: OK
+* Gaufrière: OK
+* Plancha: OK
+
+# samedi 8 février
 ![8fev25_rcg_1](https://github.com/user-attachments/assets/07d6d5d3-cfd7-4c9f-93bd-799ac5336496)
 
 Réparateurs : Basile, Benoit, Christine, Gilles D et E, Jacques G, José L, Laurent
@@ -43,7 +56,8 @@ Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine 
 
 Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
 * magnétoscope: diagnostic fini, courroie en commande.
-* mixer: gaufrier, OK à tester in-situ
+* mixer: OK
+* gaufrier, OK à tester in-situ
 * Aspirateur: démontage jusqu'à l'os, moteur HS : pas réparable
 
 # samedi 18 janvier
