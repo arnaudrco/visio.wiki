@@ -1,6 +1,14 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+
+# 5 mars 2025 : Atelier de réparation ornementale
+
+L’atelier de réparation ornementale sera le mercredi après midi 5 mars 2025 aux Muses de 14h à 16h et samedi 29 mars de 9h30 a 13h30 salle Devos à Gometz le Chatel
+
+![image](https://github.com/user-attachments/assets/4f901580-cce3-4193-b938-ca5ece2bc80b)
+
+
 # 17 et 18 mai 2025 : participation à Macon
 
 Rencontre Interrégionale de nos Repair Café  
