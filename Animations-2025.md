@@ -43,10 +43,12 @@ Dimanche 18 mai-13h00: REPAS ET RETOUR A LA MAISON…..
 
 # Rencontres du Repair Café 2025 au Proto 204
 
+FERMETURE PROTO 
+
 ![image](https://github.com/user-attachments/assets/0c32a973-950f-4624-a5b5-665d8b34993a)
 
 
-Sous réserve suivant disponibilité Proto 204 
+
 
 
 
