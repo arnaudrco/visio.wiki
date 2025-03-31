@@ -7,11 +7,23 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
-### Prochains ateliers:
-*  29 mars    
+### Prochains ateliers: 
 *  12 et 26 avril
 *  24 et 31 mai
 *  21 et  28 juin
+# samedi 29 mars 2025
+
+Réparateurs : Basile , Gilles D, Gilles E, Laurent
+
+Avec la participation du club Filatati (Corinne, Edna) pour les réparations vestimentaires
+
+Visiteuses : Françoise, Claudine
+
+Carte Grille pain vérifiée : à terminer
+Machine à coudre démontée et diagnostiquée : berceau moteur cassé, à revoir
+
+(info) Patinette du 22 mars : fonctionnelle après remplacement de l'accélérateur 
+
 # samedi 22 mars 2025
 ![IMG_20250322_102201](https://github.com/user-attachments/assets/628b9b8c-6042-45fc-ba11-ee5b0b0a78c1)
 
