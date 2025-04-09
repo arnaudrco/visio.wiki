@@ -1,6 +1,21 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
+
+samedi 12 avril après-midi à Palaiseau (tiers-lieu Ebullition) :
+
+samedi 19 avril après-midi au SIOM de Saclay,
+
+samedi 26 avril SIOM matin au SIOM de Saclay,
+
+samedi 3 mai après-midi à la maison de quartier Audiberti
+
+dimanche 18 mai après-midi spécial Vélo dans le parc Charles Boucher (juste à côté de la maison des Muses)
+
+samedi 7 juin après-midi à la maison de quartier Audiberti.
+
+
 
 # 5 mars 2025 : Atelier de réparation ornementale
 
@@ -43,7 +58,7 @@ Dimanche 18 mai-13h00: REPAS ET RETOUR A LA MAISON…..
 
 # Rencontres du Repair Café 2025 au Proto 204
 
-FERMETURE PROTO 
+FERMETURE PROTO : suite à la décision de la Diagonale du 24 octobre 2024, le Proto est fermé pour le Repair Café
 
 ![image](https://github.com/user-attachments/assets/0c32a973-950f-4624-a5b5-665d8b34993a)
 
