@@ -3,6 +3,17 @@
 
 Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
 
+# Vendredi 25 avril 2025 : Compétition de robotique 
+
+Avec l'association Anumby à l'Espace Jeunesse de Bures sur Yvette
+
+fabrique un robot
+pilote le avec ton pouce
+participe au grand Prix Anumby 2025 !
+
+![image](https://github.com/user-attachments/assets/f262474e-2661-44ed-baef-b26953ffb6f8)
+
+
 samedi 12 avril après-midi à Palaiseau (tiers-lieu Ebullition) :
 
 samedi 19 avril après-midi au SIOM de Saclay,
