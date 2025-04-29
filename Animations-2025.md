@@ -13,6 +13,7 @@ participe au grand Prix Anumby 2025 !
 
 ![image](https://github.com/user-attachments/assets/f262474e-2661-44ed-baef-b26953ffb6f8)
 
+https://github.com/anumby-source/RobotServiceJeunesse2025/wiki
 
 samedi 12 avril après-midi à Palaiseau (tiers-lieu Ebullition) :
 
