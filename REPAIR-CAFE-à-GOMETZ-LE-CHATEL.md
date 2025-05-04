@@ -8,10 +8,24 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-*  26 avril
 *  24 et 31 mai
 *  21 et  28 juin
-# samedi 12 avril 2025
+# samedi 26 avril 2025
+![IMG_20250426_102129](https://github.com/user-attachments/assets/0e9a4f4f-c4b9-44e7-b03d-ba3701aed165)
+
+Réparatrices et Réparateurs : Christine, Hoang Mai, Basile, Gilles D, Gilles E, Pierre.             
+Visiteuses et visiteur : Caroline, Chantal, Hélène, Françoise (en visite), Stéphanie, Christian
+* Patinette, pas d'alim au contrôleur: diagnostic fait (réparation à Audiberti le samedi suivant).   
+* Garde boue vélo, petite poubelle : ok,   
+* Gros magneto ancien inter M/A à remplacer.   
+* Four: diagnostics ok, résistance du bas à changer. 
+* Moulin à poivre : ok  
+* Radiateur : ok
+* Aspirateur bruyant : ok.        
+* Pédale machine à coudre : ok.          
+* Aspirateur : ok, (suite: flexible ok)
+   
+# samedi 12 avril 
 ![rcg_12avr2025](https://github.com/user-attachments/assets/46d9b1b7-1120-4006-b783-1aa6de0db37e)
 
 Réparateurs: Benoit , Gilles D, Gilles E, Jacques, Laurent, Pierre L
@@ -22,7 +36,7 @@ Visiteuses:  Françoise, Hoang Mai
 * Pompe de refoulement: pas réparable
 * Capteur de pression: recyclage en cours
 
-# samedi 29 mars 2025
+# samedi 29 mars 
 ![IMG_20250329_104225](https://github.com/user-attachments/assets/02f3cc59-4e02-4dd7-8a1e-25259984accd)
 
 Réparateurs : Basile , Gilles D, Gilles E, Laurent
@@ -35,7 +49,7 @@ Visiteuses : Françoise, Claudine
 * Machine à coudre démontée et diagnostiquée : berceau moteur cassé, à revoir
 * (info) Patinette du 22 mars : fonctionnelle après remplacement de l'accélérateur 
 
-# samedi 22 mars 2025
+# samedi 22 mars 
 ![IMG_20250322_102201](https://github.com/user-attachments/assets/628b9b8c-6042-45fc-ba11-ee5b0b0a78c1)
 
 Réparateurs : Basile , Benoît, Christine, Gilles E, Jacques, Laurent 
@@ -46,7 +60,7 @@ Visiteuses et visiteurs: Chantal, Françoise, Jean, Raphaël
 * Blender réparé
 * Patinette problème pack batterie réparé, reste à voir contrôle moteur
 
-# samedi 15 février 2025
+# samedi 15 février 
 
 Réparateurs : Basile, Benoit, Gilles E, Laurent
 
