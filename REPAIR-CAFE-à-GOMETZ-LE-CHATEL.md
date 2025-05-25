@@ -8,9 +8,20 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-*  24 et 31 mai
+*  31 mai
 *  21 et  28 juin
-# samedi 26 avril 2025
+# samedi 24 mai 2025
+![IMG_20250524_113823](https://github.com/user-attachments/assets/279e4f07-e26f-4ef1-a2a8-aef849ace573)
+
+Réparateurs : Basile, Gilles D, Gilles E, Jacques G, Laurent.             
+Visiteuse et visiteurs : Stéphanie, Bernard, Emmanuel, Georges
+* Four: résistance du bas remplacée. 
+* Chaîne Hi Fi mini: afficheur HS
+* Connecteur USB-C sur console de jeu à changer: à suivre
+* Synthé Yam DX9: afficheur 2 lignes à remplacer
+* Ensuite AG du RCG
+
+# samedi 26 avril 
 ![IMG_20250426_102129](https://github.com/user-attachments/assets/0e9a4f4f-c4b9-44e7-b03d-ba3701aed165)
 
 Réparatrices et Réparateurs : Christine, Hoang Mai, Basile, Gilles D, Gilles E, Pierre.             
