@@ -7,9 +7,24 @@ un lieu d'échange pour éviter de jeter, favoriser réparation et récupératio
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
-### Prochains ateliers: 
-*  31 mai
-*  21 et  28 juin
+### Prochaine date
+*  samedi 21 juin: Académie du Repair Café Gometz
+### Prochain atelier: 
+*  samedi 28 juin
+# samedi 31 mai 2025
+![RCG_31mai2025_151714](https://github.com/user-attachments/assets/2ccac9ef-76d5-411a-8b53-92b4f5e75260)
+
+Réparateuse. eurs : Benoît, Christine, Gilles E.    
+Visiteuse. eurs : Claudine, Maud, Sophie, Brahim, Léo.
+* Machine à coudre: berceau moteur reconstruit, condensateur remplacé ; testée fonctionnelle!
+* Nintendo: vérifiée et nettoyée: à tester au retour maison
+* Bouilloire: nettoyée, démontée, désoxydée: réparée
+* Mixer de cuisine: nettoyage, lubrification, vérif électrique : OK
+* Pied de lave-linge: solution trouvée
+* Brûle encens électrique: diagnostic OK,(remplacer la résistance)
+* Tondeuse électrique: désoxydation de l'interrupteur: OK
+* Réveil à antenne cassée: démontage difficile, à revoir
+
 # samedi 24 mai 2025
 ![IMG_20250524_113823](https://github.com/user-attachments/assets/279e4f07-e26f-4ef1-a2a8-aef849ace573)
 
