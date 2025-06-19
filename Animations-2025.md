@@ -9,6 +9,8 @@ Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En
 # Ateliers Repair Café à la ressourcerie de Saclay 
 ![image](https://github.com/user-attachments/assets/9b10b1b3-55a4-4f0e-870a-8e20f7e5dc5e)
 
+https://www.repaircafe-orsay.org/repair-cafe-a-lespace-ressourcerie-de-saclay/
+
 # Vendredi 25 avril 2025 : Compétition de robotique 
 
 Avec l'association Anumby à l'Espace Jeunesse de Bures sur Yvette
