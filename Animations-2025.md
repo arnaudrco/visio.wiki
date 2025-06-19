@@ -11,7 +11,9 @@ https://framadate.org/CMeVroBPXNqXoHmK
 
 # Le Repair Café à la ressourcerie de Saclay 
 
-inscrivez-vous ici https://framadate.org/Beq7CiLhekrOsS5v‌
+inscrivez-vous ici 
+
+https://framadate.org/Beq7CiLhekrOsS5v
 
 ![image](https://github.com/user-attachments/assets/f7365a40-fb1f-425f-9b2f-d75787f200ba)
 # Ateliers Repair Café à la ressourcerie de Saclay 
