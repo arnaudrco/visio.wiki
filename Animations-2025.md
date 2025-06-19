@@ -11,6 +11,14 @@ Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En
 
 https://www.repaircafe-orsay.org/repair-cafe-a-lespace-ressourcerie-de-saclay/
 
+
+    • samedi 12 avril après-midi à Palaiseau (tiers-lieu Ebullition) : 
+    • samedi 19 avril après-midi au SIOM de Saclay, 
+    • samedi 26 avril SIOM matin au SIOM de Saclay, 
+    • samedi 3 mai après-midi à la maison de quartier Audiberti 
+    • dimanche 18 mai après-midi spécial Vélo dans le parc Charles Boucher 
+    • samedi 7 juin après-midi à la maison de quartier Audiberti. 
+
 # Vendredi 25 avril 2025 : Compétition de robotique 
 
 Avec l'association Anumby à l'Espace Jeunesse de Bures sur Yvette
