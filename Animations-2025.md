@@ -3,7 +3,7 @@
 
 Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
 
-# Le Repair Café à la ressourcerie de Saclay pendant les vacances
+# Le Repair Café à la ressourcerie de Saclay 
 
 ![image](https://github.com/user-attachments/assets/f7365a40-fb1f-425f-9b2f-d75787f200ba)
 
