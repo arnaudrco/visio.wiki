@@ -6,7 +6,8 @@ Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En
 # Le Repair Café à la ressourcerie de Saclay 
 
 ![image](https://github.com/user-attachments/assets/f7365a40-fb1f-425f-9b2f-d75787f200ba)
-
+# Ateliers Repair Café à la ressourcerie de Saclay 
+![image](https://github.com/user-attachments/assets/9b10b1b3-55a4-4f0e-870a-8e20f7e5dc5e)
 
 # Vendredi 25 avril 2025 : Compétition de robotique 
 
