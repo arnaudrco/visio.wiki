@@ -5,7 +5,7 @@ Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En
 
 # FOIRE A TOUT ORSAY le dimanche 22 juin 2025
 
-pour vous inscrire 
+inscrivez-vous ici 
 
 https://framadate.org/CMeVroBPXNqXoHmK
 
