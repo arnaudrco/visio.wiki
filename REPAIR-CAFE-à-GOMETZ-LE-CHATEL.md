@@ -23,7 +23,7 @@ Trois générations de visiteuses et visiteurs
 * Risques et pannes électriques: les condensateurs
 * Trouver de l'aide en ligne à la réparation 
 
-# samedi 31 mai 2025
+# samedi 31 mai 
 ![RCG_31mai2025_151714](https://github.com/user-attachments/assets/2ccac9ef-76d5-411a-8b53-92b4f5e75260)
 
 Réparateuse. eurs : Benoît, Christine, Gilles E.    
@@ -37,7 +37,7 @@ Visiteuse. eurs : Claudine, Maud, Sophie, Brahim, Léo.
 * Tondeuse électrique: désoxydation de l'interrupteur: OK
 * Réveil à antenne cassée: démontage difficile, à revoir
 
-# samedi 24 mai 2025
+# samedi 24 mai 
 ![IMG_20250524_113823](https://github.com/user-attachments/assets/279e4f07-e26f-4ef1-a2a8-aef849ace573)
 
 Réparateurs : Basile, Gilles D, Gilles E, Jacques G, Laurent.             
@@ -135,7 +135,7 @@ Remerciements à Jérôme pour sa proposition informatique.
 Remerciements à Christine pour communication et cuisine top niveau.
 Remerciements à l'équipe du service jeunesse (en salle Rabelais) qui nous a prêté son coin cuisine.
 
-# samedi 25 janvier
+# samedi 25 janvier 2025
 Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.
 
 Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
