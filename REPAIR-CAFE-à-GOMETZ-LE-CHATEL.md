@@ -12,8 +12,9 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 *  samedi 18 et 25 octobre 
 # samedi 28 juin 2025 
 ![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
-Avec l'aide de Corinne et Erna du club Filatati (Orsay)
-La team : Basile, Laurent, Christine, Gilles E
+Avec l'aide du club Filatati (Orsay), Corinne et Erna 
+The team: Basile, Christine, Gilles E, Laurent
+
 Visiteuses et visiteurs : Jean Paul, Hélène, Elisabeth, Françoise, Léo, Anne Marie
 * Machine à coudre: ne coud pas bien, à revoir
 * Ampli Hifi: potentiomètre remplacé, condensateur à remplacer
@@ -234,7 +235,7 @@ Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matt
 * Grille-pain = pas réparable
 * Hachoir à viande = ok
 
-# samedi 19 octobre 2024
+# samedi 19 octobre 
 ![IMG_20241019_111625](https://github.com/user-attachments/assets/487984ea-f3f7-4e3f-b539-bdd5dfb3bc30)
 Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
 
@@ -244,7 +245,7 @@ Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
  * Lampe de bureau à LEDs = réparée
  * Taille haie électrique = remonté et réparé
 
-# samedi 28 septembre 2024
+# samedi 28 septembre 
 ![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
 Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
 
@@ -272,7 +273,7 @@ Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laur
  * Machine à café = diagnostic (pièce plastique fissurée à remplacer)
  * Grille-Pain = pas réparable
 
-# samedi 15 juin 2024
+# samedi 15 juin 
 ![samedi25nov2023_01](https://github.com/arnaudrco/visio/assets/145000808/85fb0926-3f0a-40b9-a102-42b10b114d77)
 [ photo d'un atelier précédent, pas de photo ce samedi ]
 
@@ -288,7 +289,7 @@ les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 * Taille-haie = charbons moteur à remplacer
 * Grille-pain = manque de temps, à suivre
 
-# samedi 18 mai 2024
+# samedi 18 mai 
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
 [ photo du 10 mai en vol au-dessus de Grenoble: hors-sujet, juste pour faire joli ! ]
 
@@ -322,7 +323,7 @@ les autres animateurs du stand: Pierre S, Jacques, Arnaud, Gilles E.
 
 **On attend les retombées de l'évènement samedi 18 prochain.**
 
-# samedi 27 avril 2024
+# samedi 27 avril 
 
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/76e04467-a0f3-4e4f-ab1c-d2aaf6f441c9)
 
@@ -339,7 +340,7 @@ les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
 
 Objectif prioritaire : se faire connaître.
 
-# samedi 16 mars 2024
+# samedi 16 mars 
 ![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
 
 ( pour illustrer une autre activité de Laurent: avis aux amateurs de puzzles en 3D )
@@ -358,7 +359,7 @@ Et l'annonce de l'arrivée prochaine d'un autre nouveau...
 
 Objectif maintenu: faire savoir qu'on existe.
 
-# samedi 10 février 2024
+# samedi 10 février 
 
 ![RCG_10fev2024_01](https://github.com/arnaudrco/visio/assets/145000808/68bf7467-039e-497f-bda5-7e18bd228018)
 
@@ -441,7 +442,7 @@ et le café devient l'axe d'amélioration prioritaire!
 Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
 et on a reçu: 
 * Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause
-* Esteban avec un sèche-cheveux dépanné dune panne mineure
+* Esteban avec un sèche-cheveux dépanné d'une panne mineure
 * Françoise qui a maintenant un mixer fonctionnel
 * Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
 
