@@ -8,10 +8,20 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-*  samedi 28 juin
 *  samedi 13 et 27 septembre 
 *  samedi 18 et 25 octobre 
-# samedi 21 juin 2025 Académie du RCG
+# samedi 28 juin 2025 
+![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
+Avec l'aide de Corinne et Erna du club Filatati (Orsay)
+La team : Basile, Laurent, Christine, Gilles E
+Visiteuses et visiteurs : Jean Paul, Hélène, Elisabeth, Françoise, Léo, Anne Marie
+* Machine à coudre: ne coud pas bien, à revoir
+* Ampli Hifi: potentiomètre remplacé, condensateur à remplacer
+* Lecteur CD: le disque ne tourne pas, à revoir
+* TV Thomson: pas  de son, pas d'image, réagit à la télécommande, détecté sur HDMI par le PC: à revoir
+* Réveil à antenne cassée: manque de temps, à revoir
+
+# samedi 21 juin [Académie du RCG]
 ![acad_21juin2025_x1](https://github.com/user-attachments/assets/f1b2fd01-1893-40a6-9541-b6777d270351)
 
 Animateurs : Benoît, Gilles D et E, Jacques, Laurent
