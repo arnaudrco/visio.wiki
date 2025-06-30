@@ -3,7 +3,7 @@
 
 Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
 
-# Journée des associations dimanche 7 septembre 2025
+# Journée des associations Orsay dimanche 7 septembre 2025
 
 inscrivez-vous ici ( à venir )
 
