@@ -3,6 +3,16 @@
 
 Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
 
+Siom 2025 de 10h à 12H30
+
+    Mercredi 9 juillet  
+    Samedi 19 juillet
+    Mercredi 27 aout
+    Samedi 30 aout
+    Mercredi 3 septembre
+    Samedi 6 septembre
+
+
 # Journée des associations Orsay dimanche 7 septembre 2025
 
 inscrivez-vous ici ( à venir )
