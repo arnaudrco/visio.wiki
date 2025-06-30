@@ -19,9 +19,9 @@ inscrivez-vous ici ( à venir )
 
 # FOIRE A TOUT ORSAY le dimanche 22 juin 2025
 
-inscrivez-vous ici 
+![image](https://github.com/user-attachments/assets/e4953579-9a73-40b4-bc9b-a0ca3a4c6651)
 
-https://framadate.org/CMeVroBPXNqXoHmK
+Merci à Emmanuel et Benoît pour la mise en place du stand et de la permanence du matin. Merci à Maxime pour la livraison de gobelets pour le café avant l'ouverture de la brocante. François est venu nous rejoindre pour la permanence du matin et une partie de l'après-midi .
 
 # Le Repair Café à la ressourcerie de Saclay 
 
