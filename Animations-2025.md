@@ -15,7 +15,9 @@ Siom 2025 de 10h à 12H30
 
 # Journée des associations Orsay dimanche 7 septembre 2025
 
-inscrivez-vous ici ( à venir )
+inscrivez-vous ici 
+
+https://framadate.org/jJZhWluxLAVSqf8A
 
 # FOIRE A TOUT ORSAY le dimanche 22 juin 2025
 
