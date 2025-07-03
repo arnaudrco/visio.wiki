@@ -13,6 +13,7 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 # samedi 28 juin 2025 
 ![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
 Avec l'aide du club Filatati (Orsay), Corinne et Erna 
+ 
 The team: Basile, Christine, Gilles E, Laurent
 
 Visiteuses et visiteurs : Jean Paul, Hélène, Elisabeth, Françoise, Léo, Anne Marie
