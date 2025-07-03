@@ -388,10 +388,7 @@ Ouverture en salle DEVOS, en dessous de la mairie, le samedi 16 septembre 2023, 
 * Vous souhaitez REPARER un objet abîmé ou cassé?
 * Vous voulez SOUTENIR une association locale?
 Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.  
-* Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, 
-* Avec l'aide du REPAIR CAFE d'ORSAY
-* Membre du réseau des REPAIR CAFE d'Ile de France
-* Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, 
+* Et vous propose un cadre convivial et collaboratif à la réparation d'objets courants, 
 * un lieu d'échange d'idées pour éviter de jeter et favoriser la réparation et la récupération, 
 * tout en apprenant par soi-même des méthodes de réparation.
 
