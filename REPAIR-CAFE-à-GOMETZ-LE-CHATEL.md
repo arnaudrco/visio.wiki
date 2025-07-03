@@ -22,6 +22,7 @@ Visiteuses et visiteurs : Jean Paul, Hélène, Elisabeth, Françoise, Léo, Anne
 * Lecteur CD: le disque ne tourne pas, à revoir
 * TV Thomson: pas  de son, pas d'image, réagit à la télécommande, détecté sur HDMI par le PC: à revoir
 * Réveil à antenne cassée: manque de temps, à revoir
+
 # samedi 21 juin [Académie du RCG]
 ![acad_21juin2025_x1](https://github.com/user-attachments/assets/f1b2fd01-1893-40a6-9541-b6777d270351)
 Animateurs : Benoît, Gilles D et E, Jacques, Laurent      
@@ -58,8 +59,7 @@ Visiteuse et visiteurs : Stéphanie, Bernard, Emmanuel, Georges
 
 # samedi 26 avril 
 ![IMG_20250426_102129](https://github.com/user-attachments/assets/0e9a4f4f-c4b9-44e7-b03d-ba3701aed165)
-
-Réparatrices et Réparateurs : Christine, Hoang Mai, Basile, Gilles D, Gilles E, Pierre.             
+Réparatrices et réparateurs : Christine, Hoang Mai, Basile, Gilles D, Gilles E, Pierre.             
 Visiteuses et visiteur : Caroline, Chantal, Hélène, Françoise (en visite), Stéphanie, Christian
 * Patinette, pas d'alim au contrôleur: diagnostic fait (réparation à Audiberti le samedi suivant).   
 * Garde boue vélo, petite poubelle : ok,   
@@ -73,44 +73,32 @@ Visiteuses et visiteur : Caroline, Chantal, Hélène, Françoise (en visite), St
    
 # samedi 12 avril 
 ![rcg_12avr2025](https://github.com/user-attachments/assets/46d9b1b7-1120-4006-b783-1aa6de0db37e)
-
-Réparateurs: Benoit , Gilles D, Gilles E, Jacques, Laurent, Pierre L
-
-Visiteuses:  Françoise, Hoang Mai
-
+Réparateurs: Benoit , Gilles D, Gilles E, Jacques, Laurent, Pierre L   
+Visiteuses:  Françoise, Hoang Mai   
 * Pack batterie vélo: démonté, cellules isolées et testées 
 * Pompe de refoulement: pas réparable
 * Capteur de pression: recyclage en cours
 
 # samedi 29 mars 
 ![IMG_20250329_104225](https://github.com/user-attachments/assets/02f3cc59-4e02-4dd7-8a1e-25259984accd)
-
-Réparateurs : Basile , Gilles D, Gilles E, Laurent
-
-Avec la participation du club Filatati (Corinne, Edna) pour les réparations vestimentaires
-
-Visiteuses : Françoise, Claudine
-
+Réparateurs : Basile , Gilles D, Gilles E, Laurent    
+Avec la participation du club Filatati (Corinne, Edna) pour ses célèbres réparations vestimentaires        
+Visiteuses : Françoise, Claudine          
 * Carte Grille pain vérifiée : à ré-installer
 * Machine à coudre démontée et diagnostiquée : berceau moteur cassé, à revoir
 * (info) Patinette du 22 mars : fonctionnelle après remplacement de l'accélérateur 
 
 # samedi 22 mars 
 ![IMG_20250322_102201](https://github.com/user-attachments/assets/628b9b8c-6042-45fc-ba11-ee5b0b0a78c1)
-
-Réparateurs : Basile , Benoît, Christine, Gilles E, Jacques, Laurent 
-
-Visiteuses et visiteurs: Chantal, Françoise, Jean, Raphaël
-
+Réparateurs : Basile , Benoît, Christine, Gilles E, Jacques, Laurent  
+Visiteuses et visiteurs: Chantal, Françoise, Jean, Raphaël        
 * Grille pain réparé
 * Blender réparé
 * Patinette problème pack batterie réparé, reste à voir contrôle moteur
 
 # samedi 15 février 
-
-Réparateurs : Basile, Benoit, Gilles E, Laurent
-
-Visiteuses et visiteurs : Audrey, Brahim, Chantal,  Françoise, Karine, Mela, Mounir
+Réparateurs : Basile, Benoit, Gilles E, Laurent   
+Visiteuses et visiteurs : Audrey, Brahim, Chantal,  Françoise, Karine, Mela, Mounir   
 * Four qui fait disjoncter: diag ok, résistance principale en commande à remplacer
 * Patinette électrique: résiste au diagnostic pour l'instant, fonctionne 50m et stop
 * Aspirateur: démontage complet, batterie et moteur OK, la carte de contrôle semble HS
@@ -121,10 +109,8 @@ Visiteuses et visiteurs : Audrey, Brahim, Chantal,  Françoise, Karine, Mela, Mo
 
 # samedi 8 février
 ![8fev25_rcg_1](https://github.com/user-attachments/assets/07d6d5d3-cfd7-4c9f-93bd-799ac5336496)
-
-Réparateurs : Basile, Benoit, Christine, Gilles D et E, Jacques G, José L, Laurent
-
-Visiteuses et visiteurs: Anissa, Alex, Daniel, Florentin, Gilbert, Ivan, Jean Yves, Mela
+Réparateurs : Basile, Benoit, Christine, Gilles D et E, Jacques G, José L, Laurent        
+Visiteuses et visiteurs: Anissa, Alex, Daniel, Florentin, Gilbert, Ivan, Jean Yves, Mela   
 * Scie à chantourner: diag ok, inter en commande à remplacer
 * 2 x Radiateurs: Klixon (x 2) à commander et remplacer
 * Aspirateur: démontage à revoir samedi prochain
@@ -144,21 +130,17 @@ Remerciements à Christine pour communication et cuisine top niveau.
 Remerciements à l'équipe du service jeunesse (en salle Rabelais) qui nous a prêté son coin cuisine.
 
 # samedi 25 janvier 2025
-Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.
-
-Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza
+Réparateurs du jour: Basile, Benoît, Gilles D, Gilles E, José L et Christine en coup de vent.  
+Visiteuses et visiteurs du jour: Agnès, Benjamin, Frédéric, Gilbert, Jacques, Kenza         
 * magnétoscope: diagnostic fini, courroie en commande.
 * mixer: OK
 * gaufrier, OK à tester in-situ
 * Aspirateur: démontage jusqu'à l'os, moteur HS : pas réparable
 
 # samedi 18 janvier
-
 ![IMG_20250118_095827](https://github.com/user-attachments/assets/3d7d49d4-3991-4f7f-ac77-199ea2e575fc)
-
-Réparateurs du jour: Basile, Benoît, Gilles E, Jacques, Laurent, Pierre L
-
-Visiteuses et visiteurs du jour: Anissa, Dominique, Gilbert, Ivan, Olivier, Pierre S, Yvon
+Réparateurs du jour: Basile, Benoît, Gilles E, Jacques, Laurent, Pierre L         
+Visiteuses et visiteurs du jour: Anissa, Dominique, Gilbert, Ivan, Olivier, Pierre S, Yvon  
 * tensiomètre: diagnostic, caoutchouc à remplacer
 * mixer: réparé
 * auto-radio: à tester pour confirmer
@@ -169,11 +151,11 @@ Visiteuses et visiteurs du jour: Anissa, Dominique, Gilbert, Ivan, Olivier, Pier
 * Aspirateur sur batteries: fonctionnel
 * Radiateur électrique (1) : carte de régulation HS, pas réparé
 * Radiateur électrique (2) : fonctionnel
+
 # samedi 14 décembre 2024
 ![14dec2024](https://github.com/user-attachments/assets/9c96faa3-4b2d-446c-89de-86a928c1b2c3)
-Réparateurs du jour : Laurent, Benoît, José, Basile, Gilles E
-
-Visiteuses et visiteurs: Chantal, Dominique, Karine, Jacqueline, Jacques, Joaquim , Jean Jacques, Florentin, Maxime, Pierre 
+Réparateurs du jour : Laurent, Benoît, José, Basile, Gilles E            
+Visiteuses et visiteurs: Chantal, Dominique, Karine, Jacqueline, Jacques, Joaquim , Jean Jacques, Florentin, Maxime, Pierre  
 * Machine à raclette = ok
 * aspirateur = ok
 * débroussailleuse électrique = à tester in-situ
@@ -186,11 +168,8 @@ Note d'ingénierie : étrange panne sur trottinette électrique, peut-être lié
 
 # samedi 7 décembre 
 ![rcg_07dec2024](https://github.com/user-attachments/assets/8b3fdabc-cc32-4dc5-bb0e-264704ef85ab)
-
-Réparateurs du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre
-
-Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jean-Jacques, Julianne, Marie Laure, Phuoc
-
+Réparateurs du jour: Basile, Benoit, Gilles E, Jacques, José H (RCO), José L, Pierre         
+Visiteuses et visiteurs du jour: Françoise, Frédéric, Jacques, Jean-Yves, Jean-Jacques, Julianne, Marie Laure, Phuoc       
 * Plaque vitrocéramique = en test final
 * Machine à café = reste à finaliser
 * Chausse pied = réparé
@@ -209,11 +188,9 @@ Une formation par l'exemple d'aide à la réparation.
 
 # samedi 23 novembre 
 ![rcg23nov2024_02](https://github.com/user-attachments/assets/c6836e40-20a2-4671-b791-da6a3ce861ee)
-Réparateurs du jour: Benoit, Gilles E, Jacques, José, Laurent
-
-Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Laurence, Marie Laure, Phuoc, Jean-Yves, Victor
-
-* Plaque de cuisson = diagnostic en progrès, plus qu'à finaliser
+Réparateurs du jour: Benoit, Gilles E, Jacques, José, Laurent   
+Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Laurence, Marie Laure, Phuoc, Jean-Yves, Victor   
+* Plaque de cuisson = diagnostic en progrès, plus qu'à finaliser 
 * 2 x Machines à café = réparées
 * Machine à café = en cours, à confirmer
 * Grille pain = réparé
@@ -222,10 +199,8 @@ Visiteuses et visiteurs du jour: Anissa, Basile, Bernard, Chantal, Kossi, Lauren
 * Synthétiseur Yamaha = diagnostic en cours
 
 # samedi 26 octobre 
-Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, Laurent
-
-Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matthieu, Phuoc, Yves
-
+Réparateurs et réparatrices du jour: Benoit, Christine, Gilles D, Gilles E, Laurent   
+Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matthieu, Phuoc, Yves   
 * Plaque de cuisson = diagnostic en cours
 * 2 x Bouilloires = ok
 * TV = manque télécommande, à revoir
@@ -234,9 +209,8 @@ Visiteuses et visiteurs du jour: Annie, Basile, Chantal, Emie, Eve, Karine, Matt
 
 # samedi 19 octobre 
 ![IMG_20241019_111625](https://github.com/user-attachments/assets/487984ea-f3f7-4e3f-b539-bdd5dfb3bc30)
-Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
-
- Visiteuses et visiteurs du jour: Gilbert, Françoise, Phuoc
+Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre   
+Visiteuses et visiteurs du jour: Gilbert, Françoise, Phuoc
  * Blocs alims et chargeurs = testés et triés: ok
  * Fer à repasser à vapeur = résiste encore au dépannage
  * Lampe de bureau à LEDs = réparée
@@ -244,8 +218,7 @@ Réparateurs du jour: Benoit, Gilles E, Jacques, Pierre
 
 # samedi 28 septembre 
 ![28sept24_mix](https://github.com/user-attachments/assets/fe8741c3-8f21-40d8-acac-5119ece99513)
-Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent
-
+Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laurent, Christine en coup de vent   
  Visiteuses et visiteurs du jour: Basile, Bruno, Françoise, Hélène, Laurence + 1, Léo, Phuoc, Stéphane, Sylvie 
  * Débroussailleuse thermique = pas d'outillage ad hoc: pas réparé
  * Lampe de bureau à LEDs = diagnostic en cours, à revoir
@@ -258,9 +231,8 @@ Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laur
 
 # samedi 6 juillet 2024
 ![6juillet2024_03](https://github.com/arnaudrco/visio/assets/145000808/01630ea0-ade8-4783-8061-3965a8a1cbf9)
- Les réparatrices et réparateurs du jour: Christine, Gilles D, Gilles E, Jacques, José H, Laurent, Pierre L
- 
- Visiteuses et visiteurs du jour: Béatrice, Emmanuel, Lourdes M, Patrick B, Yves S
+Les réparatrices et réparateurs du jour: Christine, Gilles D, Gilles E, Jacques, José H, Laurent, Pierre L          
+Visiteuses et visiteurs du jour: Béatrice, Emmanuel, Lourdes M, Patrick B, Yves S       
  * Tondeuse à gazon électrique = Tests de vérification en cours
  * Aspirateur bidon = OK
  * Aspirateur = prise secteur à remplacer
@@ -273,11 +245,8 @@ Réparatrice et réparateurs du jour: Gilles D, Gilles E, Jacques, José L, Laur
 # samedi 15 juin 
 ![samedi25nov2023_01](https://github.com/arnaudrco/visio/assets/145000808/85fb0926-3f0a-40b9-a102-42b10b114d77)
 [ photo d'un atelier précédent, pas de photo ce samedi ]
-
-les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent, Pierre L
-
-les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
-
+les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent, Pierre L       
+les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1  
 * Télécommande = OK
 * Station météo = OK (pas vu de panne)
 * Chauffe-biberon = à suivre et tester
@@ -289,11 +258,8 @@ les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 # samedi 18 mai 
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
 [ photo du 10 mai en vol au-dessus de Grenoble: hors-sujet, juste pour faire joli ! ]
-
-les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L
- 
-les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël
-
+les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L   
+les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël    
 * Fixation de batterie sur porte-bagage vélo = OK
 * Fer à repasser = dangereux et irréparable
 * Poste de radio: réglages internes = à recaler
@@ -305,100 +271,74 @@ les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe
 * Veilleuses basse tension pour enfants, manque les piles
 
 # mercredi 1er mai 2024
-
 ![RCG_1mai2024](https://github.com/arnaudrco/visio/assets/145000808/39fdaa9e-7eb1-4004-8e50-4433c22f94e2)
-
-Pour atteindre l'objectif prioritaire de se faire connaître de la population autochtone,
-le RCG tenait un stand à la Brocante du 1er mai de Gometz, sur le trottoir juste devant le local.
-* *C'est Christine qui a porté l'organisation et a préparé un catering de grande classe pour les participants.* *
-
-Respect à Laurent qui s'est levé à l'aube pour assister la patronne, et a aussi pensé au catering (côté liquide).
-
-les autres animateurs du stand: Pierre S, Jacques, Arnaud, Gilles E.
-
+Pour atteindre l'objectif prioritaire de se faire connaître de la population autochtone, 
+le RCG tenait un stand à la Brocante du 1er mai de Gometz, sur le trottoir juste devant le local. 
+* *C'est Christine qui a porté l'organisation et a préparé un catering de grande classe pour les participants.* *   
+Respect à Laurent qui s'est levé à l'aube pour assister la patronne, et a aussi pensé au catering (côté liquide).  
+les autres animateurs du stand: Pierre S, Jacques, Arnaud, Gilles E.  
 * Beaucoup de visiteuses et visiteurs, venus de Gometz, Bures, Gif, Orsay, St Rémy,...
-
-**On attend les retombées de l'évènement samedi 18 prochain.**
+**On attend les retombées de l'évènement samedi 18 prochain.**   
 
 # samedi 27 avril 
-
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/76e04467-a0f3-4e4f-ab1c-d2aaf6f441c9)
-
-les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent
- 
-les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
-
+les réparateurs du jour: Benoît, Gilles D, Gilles E, José, Laurent   
+les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves   
 * Barre de son Bose: diagnostic toujours en cours, en attente de précisions sur l'apparition de la panne
 * Fer à repasser à vapeur: démontage et examen démarrés, pas encore finalisé
 * Aspirateur à fil réparé
 * Aspirateur autonome réparé
 * scanner - photocopieur: défaut mécanique diagnostiqué (manque ressort type stylo) et nettoyage à prévoir
-* [pas revu la friteuse sans huile (vue en janvier) ]
-
+* [pas revu la friteuse sans huile (vue en janvier) ]   
 Objectif prioritaire : se faire connaître.
 
 # samedi 16 mars 
 ![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
-
-( pour illustrer une autre activité de Laurent: avis aux amateurs de puzzles en 3D )
-
-les réparateurs du jour: Benoît, Gilles E, Hoang Mai, Laurent
-
-Avec l'arrivée d'un nouveau réparateur : Jacques.
-Et l'annonce de l'arrivée prochaine d'un autre nouveau...
-
+( pour illustrer une autre activité de Laurent: avis aux amateurs de puzzles en 3D )    
+les réparateurs du jour: Benoît, Gilles E, Hoang Mai, Laurent   
+Avec l'arrivée d'un nouveau réparateur : Jacques.   
+Et l'annonce de l'arrivée prochaine d'un autre nouveau...  
 * Yves et sa perceuse: diagnostic fait, axe moteur à remplacer
 * Stéphane et sa table à induction: fonctionnelle, tests à poursuivre in-situ
 * ordinateur portable Acer: circuit de recharge batterie basculé en mode veille - réactivé
 * Centrale vapeur: premiers tests OK - à revoir 
 * patinette électrique: work in progress
 * [pas revu la friteuse sans huile (vue en janvier) ]
-
-Objectif maintenu: faire savoir qu'on existe.
+Objectif maintenu: faire savoir qu'on existe.  
 
 # samedi 10 février 
-
 ![RCG_10fev2024_01](https://github.com/arnaudrco/visio/assets/145000808/68bf7467-039e-497f-bda5-7e18bd228018)
-
-les réparateurs du jour: Benoît, Christine, Gilles E, Pierre.
-
-Deux nouveaux venus: Hoang Mai et Laurent.
-
+réparateurs du jour: Benoît, Christine, Gilles E, Pierre.  
+Deux nouveaux venus: Hoang Mai et Laurent.  
 * Hoang Mai et l'aspirateur au câble en tire-bouchon sectionné - réparé
 * Eliane et ses coupe-bordures - fonctionnels
 * en attente de la friteuse sans huile et table à induction (vus en janvier)
-
-Et on maintient l'objectif d'avoir plus d'objets à réparer.
+On maintient l'objectif d'avoir plus d'objets à réparer.
 Prévu une distribution de note d'information format 1/2 A4 courant février dans des lieux de passage locaux.
 Et un affichage format A4 plastifié sur les panneaux municipaux.
 
 # premier samedi pour 2024, 27 janvier
 ![27jan2024_03](https://github.com/arnaudrco/visio/assets/145000808/22641fdb-1138-4edd-b061-88cace1f693a)
-
 * Julien et sa console NINTENDO DS, réparée
 * Marie Laure et son MOULINEX Cookeo, réparé
-* Stéphane et Virginie, avec leur table de cuisson à induction, prête pour le prochain atelier
-
-Du côté des réparations, du café et des gâteaux on a bien assuré
-mais ça reste un objectif d'avoir plus d'objets à réparer.
+* Stéphane et Virginie, avec leur table de cuisson à induction, prête pour le prochain atelier  
+Du côté des réparations, du café et des gâteaux on a bien assuré   
+mais ça reste un objectif d'avoir plus d'objets à réparer.   
 
 # dernier samedi pour 2023, 16 décembre
 ![RCG_16dec2023_05](https://github.com/arnaudrco/visio/assets/145000808/f9c5ec93-1b5a-46db-bae1-527abce1878c)
-
-on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu : 
+on apprécie le chauffage et la salle confortable, avec maintenant un accès aux toilettes et lavabo, on a reçu :   
 * Marc et l'aspirateur sous-marin, charbons débloqués, moteur libre mais bobinage coupé: pas de réparation possible (échange moteur trop cher)
 * Frédéric et son ampli de guitare: réparation à confirmer par l'usage
 * Brice et sa hotte de cuisine, réparée
 * Gaëlle et son vélo, four micro-ondes, réparés
-* Alice et son four électrique, réparé - même la minuterie! (merci Benoît)
-
-On a coché pas mal de cases: du café, des palets bretons, et des réparations
-avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.
+* Alice et son four électrique, réparé - même la minuterie! (merci Benoît)  
+On a coché pas mal de cases: du café, des palets bretons, et des réparations  
+avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs en 2024.  
 
 # troisième samedi du Repair Café, 25 novembre 2023
 ![image](https://github.com/arnaudrco/visio/assets/145000808/14c9e09a-b9d1-416d-a226-19cdf98df107)
-
-malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'aide de Didier et José (du RCO) on a reçu : 
+malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'aide de Didier et José (du RCO) on a reçu :  
 * Françoise qui annonce la réparation vérifiée et testée de sa disqueuse  
 * Elen et l'aspirateur sous-marin, les charbons sont déjà débloqués, en progrès vers le fonctionnement
 * Marie Laure et le Moulinex Cookéo, qui semble en bon état mais ne fonctionne pas bien et résiste -pour l'instant- au diagnostic
@@ -406,12 +346,10 @@ malgré de vraies températures d'hiver, avec Benoît (notre nouveau venu) et l'
 * Sophie avec une guirlande lumineuse USB, réparée
 * Frédéric avec une perceuse électrique, réparée
 * Jacques qui est venu en voisin 
-
-On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations
-avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre.
+On est maintenant sur un rythme de croisière: du café, des palets bretons, des chouquettes et des réparations  
+avec comme nouvel objectif d'avoir plus de visiteuses et visiteurs pour la prochaine session du 16 décembre. 
 
 # Présentation de l'activité et de l'équipe pour les Journées Nationales de Réparation le samedi 21 octobre 2023 à 10h
-
 ![image](https://github.com/arnaudrco/visio/assets/145000808/a577fe10-d6b8-4f55-84e7-9aa7a1001fea)
 
 # Deuxième samedi du Repair Café ce 7 octobre 2023
@@ -420,61 +358,44 @@ nous avons reçu:
 * Eve et son lecteur de CD, qui a résisté à la réparation, on suspecte une pièce en plastique cassée
 * Georges avec une perceuse en panne, bloc électronique à remplacer
 * Muriel et sa TV qui fonctionne après reprogrammation de télécommande
-
-Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation, 
-et le café devient l'axe d'amélioration prioritaire!
+Pour la deuxième édition on s'est amélioré sur la synchronisation et l'installation,     
+et le café devient l'axe d'amélioration prioritaire!  
 
 # Démarrage du Repair Café ce samedi 16 septembre 2023
-### Localisation de l'endroit
-
+### Localisation de l'endroit  
 ![image](https://github.com/arnaudrco/visio/assets/145000808/00c5f7ab-050e-459a-93f4-7f98a44df276)
-
-### Une partie de l'équipe: José L, Harry (visiteur), Gilles E, Gilles D
-
+### Une partie de l'équipe: José L, Harry (visiteur), Gilles E, Gilles D   
 ![image](https://github.com/arnaudrco/visio/assets/145000808/de21774f-4e75-460e-a360-1f8ce52c61da)
-
-### Et le reste de l'équipe: Arnaud R et Pierre L
+### Et le reste de l'équipe: Arnaud R et Pierre L  
 ![image](https://github.com/arnaudrco/visio/assets/145000808/6ca5443e-a4ba-49c1-9fc4-d5fc2ce0987a)
-
-Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin, 
-et on a reçu: 
+Nous avons ouvert les portes du Repair Café de Gometz le Châtel ce samedi matin,   
+et on a reçu:  
 * Eve avec sa chaîne audio Sharp, qui est brusquement tombée en marche, on a pu en diagnostiquer la cause
 * Esteban avec un sèche-cheveux dépanné d'une panne mineure
 * Françoise qui a maintenant un mixer fonctionnel
 * Yann pour qui la centrale vapeur a été diagnostiquée et sera réparée dès réception de la pièce commandée.
-
- ### De gauche à droite: Yann et Gilles D investiguent, José L en pleine réparation
+ ### De gauche à droite: Yann et Gilles D investiguent, José L en pleine réparation  
 ![image](https://github.com/arnaudrco/visio/assets/145000808/4329bead-6305-4792-9bbd-9bb687ca0317)
-
-C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,
-ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre.
-
+C'était notre première édition et - on s'y attendait- il y a eu quelques ratés, de synchronisation, de café, d'installation,  
+ce qui nous fait des objectifs d'amélioration pour la prochaine session du 7 octobre. 
 
 # Forum des associations du 3 septembre 2023
-
-### Gilles D et Gilles E devant le stand du Repair Café dans la salle Barbara
-
+### Gilles D et Gilles E devant le stand du Repair Café dans la salle Barbara   
 ![image](https://github.com/arnaudrco/visio/assets/90700891/209e32c0-1935-4094-a2ef-46be63b3be78)
-
-Ouverture en salle DEVOS, en dessous de la mairie, le samedi 16 septembre 2023, de 9h30 à 12h
-
+Ouverture en salle DEVOS, en dessous de la mairie, le samedi 16 septembre 2023, de 9h30 à 12h   
 * Marre de JETER des objets réparables?
 * Envie de RECYCLER des matériels réutilisables?
 * Vous souhaitez REPARER un objet abîmé ou cassé?
 * Vous voulez SOUTENIR une association locale?
-
-Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.
-
-* Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam,
+Pour toutes ces raisons le REPAIR CAFE de GOMETZ LE CHATEL vous accueille.  
+* Membre de l'organisation internationale des REPAIR CAFE née en 2009 à Amsterdam, 
 * Avec l'aide du REPAIR CAFE d'ORSAY
 * Membre du réseau des REPAIR CAFE d'Ile de France
 * Votre REPAIR CAFE local vous propose un cadre convivial et collaboratif à la réparation d'objets courants, 
 * un lieu d'échange d'idées pour éviter de jeter et favoriser la réparation et la récupération, 
 * tout en apprenant par soi-même des méthodes de réparation.
 
-
-Pages connexes :
-
+Pages connexes :  
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
