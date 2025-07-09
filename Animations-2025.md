@@ -118,6 +118,11 @@ FERMETURE PROTO : suite à la décision de la Diagonale du 24 octobre 2024, le P
 
 
 
+# Compétition de drones
+
+https://github.com/arnaudrco/exemples/wiki/Drone
+
+![image](https://github.com/user-attachments/assets/8413fd0e-191f-4816-aed6-4faa77ce6bc2)
 
 
 
