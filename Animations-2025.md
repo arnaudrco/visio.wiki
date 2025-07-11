@@ -120,6 +120,12 @@ FERMETURE PROTO : suite à la décision de la Diagonale du 24 octobre 2024, le P
 
 # Compétition de drones
 
+Avec l'Anumby, nous cherchons à fabriquer un drone personnalisé 
+* Fabriquer l’Armature (3D ? métal ? Bois ?), Choisir moteur, hélices, batteries, ESC (contrôleur de vitesse) appropriés, 
+* Développer les programme informatiques, 
+* Élaborer le PCB si nécessaire, 
+* Effectuer les essais.
+
 https://github.com/arnaudrco/exemples/wiki/Drone
 
 ![image](https://github.com/user-attachments/assets/8413fd0e-191f-4816-aed6-4faa77ce6bc2)
