@@ -4,6 +4,10 @@
 
 Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trombinoscopeRCO2023.pdf) Attestation de déclaration 2020 au JO [ici](https://github.com/arnaudrco/visio/blob/main/Attestation%20d%C3%A9claration%20JO.pdf)
 
+AG 2025 https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20OdJ.pdf
+
+https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20CR.pdf
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0da297f5-1c2a-4f9b-8c1f-0bb1270f70bd)
 
 Le trombinoscope s'est agrandit 
