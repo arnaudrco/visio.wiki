@@ -1,6 +1,12 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+# Académie du recyclage
+
+ Si vous êtes en vacances, le Repair Café de Gif-sur-Yvette est ouvert les mercredis et samedis matins, de 10 h à 12h, toute l'année seule la permanence du lundi est fermée (réouverture en septembre 2025).
+
+ https://academie-du-recyclage.fr/ 
+
 Nous avons d'ici la fin de l'année scolaire, plein d'occasions de réparer ! En plus des mercredis après-midi et samedis matin, hors vacances scolaires, salle des Muses, nous avons :
 
 Siom 2025 de 10h à 12H30
