@@ -1,6 +1,8 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+Accueil à la Ressourcerie pendant l'été 
+
 <img width="506" height="746" alt="image" src="https://github.com/user-attachments/assets/563d05ef-3edd-4291-9fe1-636ecf170656" />
 
 A lire sur https://www.repaircafe-orsay.org/atelier-repair-cafe-a-la-ressourcerie/
