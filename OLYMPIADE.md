@@ -4,9 +4,49 @@
 
 l'association repair café à Orsay est lauréate de l'appel à manifestation d’intérêt  "Mobilisation Transition écologique" de l'agglo Paris Saclay
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/917380de-7d8f-41ce-8bd3-626c98841bc5)
+Nous avons le plaisir de vous inviter à la réunion de lancement de l’accompagnement « Mobilisation Transition écologique » qui se tiendra en visio le 12 septembre de 12h30 à 13h45
+Cette première rencontre marquera le démarrage officiel du programme et sera l’occasion pour chacun :
+
+* d’avoir des prémices des enjeux écologiques de notre territoire et de son Plan Climat
+* de prendre connaissance du programme de formation, et de rencontrer Valérie Brunel, notre formatrice psychosociologue, experte de l’accompagnement au changement écologique, qui va nous accompagner tout au long de ce projet.
+* et de faire la connaissance des autres participants au programme, également engagés dans la transition écologique sur notre territoire
+
+Dans cette perspective, nous vous remercions de prévoir une présentation de 1 min répondant aux questions suivantes :
+>> Qui je suis, quelle est mon organisation, ma mission en lien avec la transition écologique ?
+Et… /* si j’avais une baguette magique, quels obstacles ou défis aimerais-je lever dans cette mission ?
+
+Grâce à une belle dynamique de candidatures, une vingtaine reçue, nous sommes heureux de compter 15 lauréats. Pour faciliter les échanges et davantage individualiser l’accompagnement deux groupes ont été constitués pour la formation socle prévue sur 2 journées. Pour vous permettre un temps de travail et de réflexion entre les deux journées de formations, celles-ci ont été espacées de quelques semaines.
+
+LIEU : salle nuage – 21 rue Jean Rostand 91400 Orsay
+GROUPE A : le 10 octobre et le 7 novembre de 9h à 17h30 :
+
+* GIF EN TRANSITION
+* LES SHIFTERS
+* ECOLIEU DE GRIVERY (1 personne)
+* LE TIERS LIEU L’ÉBULLITION
+* OZE ZD
+* INFINI R
+* DANONE
+* QUANDELA
+* CENTRALESUPELEC
+
+GROUPE B : le 17 octobre et le 28 novembre de 9h à 17h30
+
+* LES ATELIERS DE HAUTVILLIERS
+* QUARTIER DE LA GARE
+* REPAIR CAFE ORSAY
+* ECOLIEU DE GRIVERY (1 personne)
+* OZE ZD
+* HORIBA
+* THERMOFISHER
+* ECOLIEU DE MARCOUSSIS
+
+
+Cette formation s’annonce riche en apprentissages et en échanges entre entreprises, association et acteurs académiques, tous engagés dans des actions de transformation écologique. Nous sommes sincèrement ravis de vous compter parmi les lauréats.
 
 # Participation aux Olympiades 
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/917380de-7d8f-41ce-8bd3-626c98841bc5)
 
 Le détecteur emet un son aigu en présence de métal
 
