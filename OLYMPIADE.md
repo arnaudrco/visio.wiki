@@ -12,8 +12,6 @@ Dans cette perspective, nous vous remercions de prévoir une présentation de 1 
 >> Qui je suis, quelle est mon organisation, ma mission en lien avec la transition écologique ?
 Et… /* si j’avais une baguette magique, quels obstacles ou défis aimerais-je lever dans cette mission ?
 
-Grâce à une belle dynamique de candidatures, une vingtaine reçue, nous sommes heureux de compter 15 lauréats. Pour faciliter les échanges et davantage individualiser l’accompagnement deux groupes ont été constitués pour la formation socle prévue sur 2 journées. Pour vous permettre un temps de travail et de réflexion entre les deux journées de formations, celles-ci ont été espacées de quelques semaines.
-
 LIEU : salle nuage – 21 rue Jean Rostand 91400 Orsay
 GROUPE A : le 10 octobre et le 7 novembre de 9h à 17h30 :
 
@@ -40,6 +38,30 @@ GROUPE B : le 17 octobre et le 28 novembre de 9h à 17h30
 
 
 Cette formation s’annonce riche en apprentissages et en échanges entre entreprises, association et acteurs académiques, tous engagés dans des actions de transformation écologique. Nous sommes sincèrement ravis de vous compter parmi les lauréats.
+
+## réponse proposée
+
+
+Qui je suis, quelle est mon organisation : voici nos objectifs
+
+    promouvoir une consommation responsable
+    proposer un espace convivial d'échange
+    réparer bénévolement
+    transmettre aux utilisateurs un savoir-faire
+
+ma mission en lien avec la transition écologique ?
+
+Repair  : reparer, montée en compétence > impact sur l'environnement
+
+café : convivialité , introduire de nouveaux usages > effet indirect encore plus fort
+
+Et si j’avais une baguette magique, quels obstacles ou défis aimerais-je lever dans cette mission ?
+propose des solutions sur les usages , sortir du cercle vicieux : je n'y crois pas, c'est les autres, je ne peux rien faire ...
+
+<img width="469" height="298" alt="image" src="https://github.com/user-attachments/assets/fc86e3ff-1e4f-4214-90ba-9ef2d8d69d8b" />
+
+Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements ..
+
 
 # Participation aux Olympiades 
 
