@@ -62,6 +62,7 @@ propose des solutions sur les usages , sortir du cercle vicieux : je n'y crois p
 
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements ..
 
+Voir plus https://github.com/arnaudrco/visio/wiki/Changer-les-usages
 
 # Participation aux Olympiades 
 
