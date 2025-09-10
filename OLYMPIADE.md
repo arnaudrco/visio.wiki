@@ -2,6 +2,8 @@
 
 #  Mobilisation Transition écologique de Paris Saclay
 
+## lancement de l'action Paris Saclay
+
 l'association repair café à Orsay est lauréate de l'appel à manifestation d’intérêt  "Mobilisation Transition écologique" de l'agglo Paris Saclay. La réunion de lancement de l’accompagnement « Mobilisation Transition écologique » marquera le démarrage officiel du programme et sera l’occasion pour chacun :
 
 * d’avoir des prémices des enjeux écologiques de notre territoire et de son Plan Climat
