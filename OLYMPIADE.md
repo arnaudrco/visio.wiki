@@ -1,11 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-#  Mobilisation Transition écologique
+#  Mobilisation Transition écologique de Paris Saclay
 
-l'association repair café à Orsay est lauréate de l'appel à manifestation d’intérêt  "Mobilisation Transition écologique" de l'agglo Paris Saclay
-
-Nous avons le plaisir de vous inviter à la réunion de lancement de l’accompagnement « Mobilisation Transition écologique » qui se tiendra en visio le 12 septembre de 12h30 à 13h45
-Cette première rencontre marquera le démarrage officiel du programme et sera l’occasion pour chacun :
+l'association repair café à Orsay est lauréate de l'appel à manifestation d’intérêt  "Mobilisation Transition écologique" de l'agglo Paris Saclay. La réunion de lancement de l’accompagnement « Mobilisation Transition écologique » marquera le démarrage officiel du programme et sera l’occasion pour chacun :
 
 * d’avoir des prémices des enjeux écologiques de notre territoire et de son Plan Climat
 * de prendre connaissance du programme de formation, et de rencontrer Valérie Brunel, notre formatrice psychosociologue, experte de l’accompagnement au changement écologique, qui va nous accompagner tout au long de ce projet.
