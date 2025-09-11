@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Les usages peuvent changer
+
+<img width="219" height="230" alt="image" src="https://github.com/user-attachments/assets/4f1bbb21-79b8-413a-8897-f296068d9606" />
+
+En neuf ans, la France est devenue l'un des pays européens où les jeunes de 16 ans en consomment le moins. Le niveau d'expérimentation est passé de 31 % en 2015 à 8,4 % en 2024 (9,4 % des garçons et 7,5 % des filles)
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Au repair café d'Orsay, Marianne évite les contenants en plastique et utilise des couvercles en tissu paraffiné. Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements .. 
