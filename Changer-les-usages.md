@@ -1,11 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
 # Les usages peuvent changer
-Les bonnes nouvelles sont rares. Les usages peuvent changer à 16 ans !
+Les bonnes nouvelles sont rares. Les usages d'alcool de tabac et de cannabis peuvent changer à 16 ans !
 
 <img width="219" height="230" alt="image" src="https://github.com/user-attachments/assets/4f1bbb21-79b8-413a-8897-f296068d9606" />
 
-En neuf ans, la France est devenue l'un des pays européens où les jeunes de 16 ans en consomment le moins. Le niveau d'expérimentation est passé de 31 % en 2015 à 8,4 % en 2024 (9,4 % des garçons et 7,5 % des filles)
+Source ofdt https://www.ofdt.fr/publication/2025/les-usages-de-drogues-en-europe-16-ans-resultats-espad-2024-2608
+
+Le niveau d'expérimentation est passé de 31 % en 2015 à 8,4 % en 2024 (9,4 % des garçons et 7,5 % des filles). La consommation de tabac et de cannabis enregistre une baisse ...
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
