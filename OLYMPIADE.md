@@ -53,9 +53,9 @@ Qui je suis, quelle est mon organisation : voici nos objectifs
 
 ma mission en lien avec la transition écologique ?
 
-Repair  : reparer, montée en compétence > impact sur l'environnement
+* Repair  : reparer, montée en compétence > impact sur l'environnement
 
-café : convivialité , introduire de nouveaux usages > effet indirect encore plus fort
+* Café : convivialité , introduire de nouveaux usages > effet indirect encore plus fort
 
 Et si j’avais une baguette magique, quels obstacles ou défis aimerais-je lever dans cette mission ?
 propose des solutions sur les usages , sortir du cercle vicieux : je n'y crois pas, c'est les autres, je ne peux rien faire ...
@@ -63,6 +63,24 @@ propose des solutions sur les usages , sortir du cercle vicieux : je n'y crois p
 <img width="469" height="298" alt="image" src="https://github.com/user-attachments/assets/fc86e3ff-1e4f-4214-90ba-9ef2d8d69d8b" />
 
 Est-il possible de changer les usages ? Les jeunes ont un sentiment de fatalité devant le changement de climat. En fait, il n'en ai rien ! Les objets réparés représentent une masse de carbone considérable économisée pour le [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT). Et les effets indirects sont tout aussi importants pour la prise en compte de la fragilité des objets, la mobilité, nos comportements ..
+
+
+Le Repair Café d’Orsay fait partie d’un réseau de 2000 associations dans le monde dont l’idée est d’introduire le réflexe de réparer des objets dans la vie quotidienne, réduisant ainsi les déchets et promouvant une consommation plus responsable. Les Repair Cafés sont aussi des espaces de rencontres conviviaux où autour d’un café, les bénévoles partagent passion et savoir-faire avec les visiteurs en essayant ensemble de donner une seconde vie à tout type d’objets du quotidien et de transmettre des techniques.
+
+* sensibilisation pour une consommation plus responsable
+* réparation
+* formation à la réparation
+* durabilité des objets et réparation
+
+
+Quel est votre public cible ? Comment envisagez-vous le recrutement ?
+
+nous avons 32 bénévoles permanents ; notre public cible sera celui des visiteurs ( plus d'une centaine par an) venant aux séances organisées à Orsay ou dans les manifestations de l'association
+
+
+Nos besoins et attentes au regard de l’accompagnement proposé : une formation pour devenir animateur
+
+mise en réseau territorial des acteurs de la mobilisation : Le RC Orsay est associé à d'autres associations locales ( Bures, Gometz, Gif, ... )
 
 Voir plus https://github.com/arnaudrco/visio/wiki/Changer-les-usages
 
