@@ -191,7 +191,7 @@ montages 2021
 
 La maire de Villebon décide de donner la [priorité aux voitures](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo#donner-la-priorit%C3%A9-aux-mobilit%C3%A9s-douces). Vous avez le droit de voter ? Vous avez la chance de pouvoir vous exprimer ? alors faites le ! Je pensais qu'il fallait donner la priorité à la voie cyclable le long de l'Yvette ; le passage piéton a été coupé à Villebon et déplacé dans une zone dangereuse au profit des voitures "pour notre sécurité" annonce les pancartes ; j'ai protesté ; l'association mdb a protesté [source](https://actu.fr/ile-de-france/villebon-sur-yvette_91661/essonne-les-cyclistes-mobilises-pour-l-accessibilite-de-la-promenade-de-l-yvette_49393096.html) 
 
-Des habitants d'Amsterdam ont utilisé des pots de fleurs pour bloquer les voiture et lutter contre les accidents de circulation dans le centre ville qui paraissaient une fatalité. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle
+Des habitants d'Amsterdam ont utilisé des pots de fleurs pour bloquer les voitures et lutter contre les accidents de circulation dans le centre ville qui paraissaient une fatalité. Depuis la Mairie utilise des pots de fleurs pour empêcher les vélos devenus trop nombreux de se garer sur les ponts et la ville est redevenue plus belle
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/7f351701-43dd-40e7-96dc-d8439a3cbb60)
 
