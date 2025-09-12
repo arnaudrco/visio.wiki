@@ -1,5 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Répondre aux demandes de solidarité
+
+La preuve par l'exemple a un effet d'entrainement
+
+appel à la solidarité : venir réparer à la maison https://www.repaircafe-orsay.org/rentree-2025/
+
+inondation : aider et tirer les enseignements pour anticiper les inévitables inondations https://github.com/arnaudrco/exemples/wiki/Inondation
+
+COVID : faire un "repair-confit" pour monter en compétence, réaliser des protections et des respirateurs en impression 3D https://github.com/arnaudrco/exemples/wiki/Impression-3D
+
+
+
+
+
+
+
 # Les usages peuvent changer
 Les bonnes nouvelles sont rares. Les usages d'alcool de tabac et de cannabis peuvent changer à 16 ans !
 
