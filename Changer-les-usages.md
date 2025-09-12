@@ -2,9 +2,11 @@
 
 # Répondre aux demandes de solidarité
 
-La preuve par l'exemple a un effet d'entrainement
+La preuve par l'exemple a un effet d’entraînement : nous pouvons agir, réagir rapidement à des évènemets actuels ou plus ancien, anticiper aussi pour les crises futures
 
-appel à la solidarité : venir réparer à la maison https://www.repaircafe-orsay.org/rentree-2025/
+appel à la solidarité : venir réparer à la maison 
+
+A lire https://www.repaircafe-orsay.org/rentree-2025/
 
 inondation : aider et tirer les enseignements pour anticiper les inévitables inondations https://github.com/arnaudrco/exemples/wiki/Inondation
 
