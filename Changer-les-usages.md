@@ -2,20 +2,21 @@
 
 # Répondre aux demandes de solidarité
 
-La preuve par l'exemple a un effet d’entraînement : nous pouvons agir, réagir rapidement à des évènemets actuels ou plus ancien, anticiper aussi pour les crises futures
+La preuve par l'exemple a un effet d’entraînement : nous pouvons agir, réagir rapidement à des évènements actuels ou plus ancien, anticiper aussi pour les crises futures
 
 appel à la solidarité : venir réparer à la maison 
 
 A lire https://www.repaircafe-orsay.org/rentree-2025/
 
-inondation : aider et tirer les enseignements pour anticiper les inévitables inondations https://github.com/arnaudrco/exemples/wiki/Inondation
+inondation : aider et tirer les enseignements pour anticiper les inévitables inondations de demain
 
-COVID : faire un "repair-confit" pour monter en compétence, réaliser des protections et des respirateurs en impression 3D https://github.com/arnaudrco/exemples/wiki/Impression-3D
+https://github.com/arnaudrco/exemples/wiki/Inondation
 
+ou encore plus ancien COVID : faire un "repair-confit" pour monter en compétence , réaliser des protections et des respirateurs en impression 3D 
 
+https://github.com/arnaudrco/visio/wiki/Automates
 
-
-
+https://github.com/arnaudrco/exemples/wiki/Impression-3D
 
 
 # Les usages peuvent changer
