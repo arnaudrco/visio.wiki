@@ -12,9 +12,11 @@ inondation : aider et tirer les enseignements pour anticiper les inévitables in
 
 https://github.com/arnaudrco/exemples/wiki/Inondation
 
-ou encore plus ancien COVID : faire un "repair-confit" pour monter en compétence , réaliser des protections et des respirateurs en impression 3D 
+ou encore plus ancien COVID : faire un "repair-confit" pour monter en compétence 
 
 https://github.com/arnaudrco/visio/wiki/Automates
+
+réaliser des protections et des respirateurs en impression 3D 
 
 https://github.com/arnaudrco/exemples/wiki/Impression-3D
 
