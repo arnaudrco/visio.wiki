@@ -1,10 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# Changement d'habitudes
+# Changer d'habitude
 
-Les effets indirects de la réparation sont très peu quantifiés. Le Repair café mesure l'économie de CO2 pour les objets réparés. Par contre tous les effets indirects sur le changement d'habitude pour moins consommer inutilement avec cette fois des effets directs sur l'économie circulaire sont énormes 
+Les effets indirects de la réparation sont très peu quantifiés. Le Repair café mesure directement l'économie de CO2 pour les objets réparés. Par contre tous les effets indirects sur le changement d'habitude pour moins consommer inutilement avec cette fois des effets directs sur l'économie circulaire sont énormes 
 
-Comment quantifier précisément ? procéder par des sondages, établir des statistiques, refaire des mesures globales sur les transports, la fabrication évitée, les ressources épargnées ... 
+Comment quantifier précisément ? procéder par des sondages, établir des statistiques, refaire des mesures globales sur les transports, la fabrication évitée, les ressources épargnées ... Nous avons une base de données précises sur tous les objets qui arrivent qui ne demande qu'à être exploitée.
 
 Les populistes présentent l'écologie comme "punitive". Le repair café est une autre façon de procéder : naturellement, nous proposons de réparer ce qui est cassé, la réflexion sur le comment faire mieux intervient après.
 
