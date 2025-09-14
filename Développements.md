@@ -13,6 +13,19 @@ Nous souhaitons développer les relations entre l'Agglo et le repair café Orsay
 
 [Agglo paris saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
 
+## Relation entre associations
+
+Nous souhaitons développer les relations entre les associations et le RCO
+
+* formalisation des relations entre bureaux et/ou CA, définitions de protocoles entre associations, aide pour l'administration avec échange de bonnes pratiques , gestion des assurances pour les activités sur site
+* communication externe, rayonnement, présentations, animations, relations académiques
+* communication interne, montée en compétences des bénévoles
+
+[Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+
+https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements
+
 ## accord de partenariat avec Bures
 
 * accord de partenariat entre Anumby et RCO pour les animations
