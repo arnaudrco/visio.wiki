@@ -1,5 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+
+
+
 # Rayonnement
 
 Nous souhaitons développer les relations entre les associations et le repair café Orsay
@@ -9,6 +12,16 @@ Nous souhaitons développer les relations entre les associations et le repair ca
 Nous souhaitons développer les relations entre l'Agglo et le repair café Orsay
 
 [Agglo paris saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
+
+## accord de partenariat avec Bures
+
+* accord de partenariat entre Anumby et RCO pour les animations
+* mutualisation des participations à des animations organisées par chacune des parties.
+* animations SIOM, mais aussi à d'autres évènements sur l'agglo Paris Saclay
+* extension future à d'autres associations comme l’académie du recyclage de Gif ou au Repair Café de Gometz 
+
+[relation-entre-associations](https://github.com/arnaudrco/exemples/wiki/Impression-3D#relation-entre-associations)
+
 
 # Montée en compétences
 
