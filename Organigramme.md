@@ -3,6 +3,7 @@
 # Charte des bénévoles
 
 LES ROLES DES BENEVOLES
+
 Les missions ainsi que le niveau d'engagement varient d'un bénévole à l'autre en fonction de ses envies, de ses compétences et de ses disponibilités. On peut distinguer plusieurs rôles différents :
 * chargé d’accueil
 * responsable de séance
