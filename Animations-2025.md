@@ -8,6 +8,9 @@
 * animations SIOM, mais aussi à d'autres évènements sur l'agglo Paris Saclay
 * extension future à d'autres associations comme l’académie du recyclage de Gif ou au Repair Café de Gometz 
 
+[relation-entre-associations](https://github.com/arnaudrco/exemples/wiki/Impression-3D#relation-entre-associations)
+
+
 # Accueil à la Ressourcerie pendant l'été 
 
 <img width="506" height="746" alt="image" src="https://github.com/user-attachments/assets/563d05ef-3edd-4291-9fe1-636ecf170656" />
