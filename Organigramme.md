@@ -1,14 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# Charte
+# Charte des bénévoles
 
 LES ROLES DES BENEVOLES
 Les missions ainsi que le niveau d'engagement varient d'un bénévole à l'autre en fonction de ses envies, de ses compétences et de ses disponibilités. On peut distinguer plusieurs rôles différents :
-    • chargé d’accueil
-    • responsable de séance
-    • réparateur
+* chargé d’accueil
+* responsable de séance
+* réparateur
 
-Chargé d’accueil :
+## Chargé d’accueil :
     • renseigne dans l’application les caractéristiques de la réparation et les coordonnées du propriétaire de l’objet à réparer ;
     • donne aux propriétaires les différents documents nécessaires pour accéder au Repair Café. Il fait notamment lire le règlement intérieur et renseigne dans l’application l’acceptation du règlement intérieur par le propriétaire ;
     • vérifie la validité des conditions d’hygiène lorsqu’elles sont nécessaires (masques, passe vaccinal…) ;
@@ -17,12 +17,12 @@ Chargé d’accueil :
     • à la sortie des propriétaires, récupère les informations données par le réparateur pour les notifier dans l’application ;
     • tient à jour la liste de présence des réparateurs.
 
-Responsable de séance :
+## Responsable de séance :
     • est un membre impliqué et expérimenté du Repair Café Orsay ;
     • est responsable de l’ouverture ou de la fermeture de la salle, et doit renseigner son nom sur le cahier de séance sur la ligne appropriée ;
     • s’assure du bon déroulement de la séance, est responsable de l’appel aux services de la mairie en cas d’anomalie (courant coupé, autre dysfonctionnement…). 
 
-Réparateur :
+## Réparateur :
     • respecte les consignes de sécurité (voir le paragraphe règles de sécurité).
     • se fait expliquer le problème rencontré par le propriétaire (appareil, effet client, conditions d’apparition du problème…). Essaye de reproduire le problème et de le constater lui-même ;
     • réalise un premier diagnostic de réparabilité en listant les causes probables, et en évaluant la capacité de l’objet à être réparé et non endommagé. Évalue les risques associés à la réparation et veille à bien en informer le propriétaire ;
