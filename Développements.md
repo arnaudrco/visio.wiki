@@ -10,14 +10,14 @@ Nous souhaitons développer les relations entre l'Agglo et le repair café Orsay
 
 [Agglo paris saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
 
-
+# Montée en compétences
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/65a9ce37-5a5e-4613-9e5e-ace6f677f35f)
 
 Au début, je voulais faire une cartographie des compétences des bénévoles. Mais comme le dit Maxime les gens n'ont qu'a venir au repair café et discuter avec nous ! Maxime m'a toujours étonné par sa capacité à tout faire, même des soudures impossibles et je n'aurais jamais fini de lister toutes ses compétences. Nous avons commencé avec José et Roland à capitaliser tous nos projets et à imaginer tous les développements futurs. Vaste projet !
 
 
-Axes de développement
+# Axes de développement
 
 * visio/communication : [ vidéos](https://github.com/arnaudrco/visio/wiki/Video) 
 * engagement volontaire étudiant : Uni-Cité, engagement civique 
