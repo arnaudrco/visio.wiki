@@ -1,14 +1,13 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
-# accord de partenariat
+# repair café à Thalès Limours mardi 23 septembre 2025
 
-* accord de partenariat entre Anumby et RCO pour les animations
-* mutualisation des participations à des animations organisées par chacune des parties.
-* animations SIOM, mais aussi à d'autres évènements sur l'agglo Paris Saclay
-* extension future à d'autres associations comme l’académie du recyclage de Gif ou au Repair Café de Gometz 
+stand repair café au sein du site de Thalès Limours.
 
-[relation-entre-associations](https://github.com/arnaudrco/exemples/wiki/Impression-3D#relation-entre-associations)
+Nous organisons une journée sur le développement durable et nous serions intéressés de faire découvrir le concept du repair café aux résidents car c’est une démarche qui s’inscrit complètement dans ce thème.
+
+La journée se tiendra sur site le mardi 23 septembre prochain pendant l'heure de la pause déjeuner, entre 11h et 14h00.
 
 
 # Accueil à la Ressourcerie pendant l'été 
