@@ -6,6 +6,10 @@ Calendrier à définir avec Orsay ; les vélos passent devant les machines à ca
 
 <img width="677" height="481" alt="image" src="https://github.com/user-attachments/assets/92b194be-4242-4e54-aa02-db100886783d" />
 
+[Réparation de vélos](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+
+
+
 # Impression 3D samedi après midi
 
 Nous disposons d'un portable doté d'un processeur rapide i7 avec un écran de grande taille et des imprimantes 3D. Les logiciels de modélisation sont installés. De nombreux bénévoles ont une bonne expérience. 
