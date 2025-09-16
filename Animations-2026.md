@@ -20,7 +20,7 @@ Nous disposons d'un portable doté d'un processeur rapide i7 avec un écran de g
 
 [actions Ecodélégués au Lycée Orsay et aux Muses](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
 
-# animation d'ateliers 
+# Animation d'ateliers 
 
 [Mobilisation Transition écologique de l'agglo Paris Saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
 
