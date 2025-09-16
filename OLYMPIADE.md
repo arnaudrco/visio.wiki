@@ -54,7 +54,7 @@ Qui je suis, quelle est mon organisation : voici nos objectifs
 
 ma mission en lien avec la transition écologique ?
 
-* Repair  : reparer, montée en compétence > impact sur l'environnement
+* Repair  : réparer, montée en compétence > impact direct sur l'environnement des objets non jetés
 
 * Café : convivialité , introduire de nouveaux usages > effet indirect encore plus fort
 
