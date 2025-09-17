@@ -13,7 +13,7 @@ La terre brûle ! Le capitaine n'arrive pas à changer de cap dans TITAN INC du 
 
 # Changer de logiciel
 
-"Non à la taxe Windows" : j'écoutais sur Fance Info le projet de pétition contre la fin des mises à jour gratuites de Windows 10 ; plustoôt que de payer pour une nouvelle machine venez au Repair café et installez des [Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+"Non à la taxe Windows" : j'écoutais sur France Info le projet de pétition contre la fin des mises à jour gratuites de Windows 10 ; plutôt que de payer pour une nouvelle machine venez au Repair café et installez des [Logiciels libres](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 
 
 # Changer d'habitude
@@ -69,7 +69,7 @@ le climato-scepticisme change de-nature il devient idéologique Source : https:/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/89b8f9a8-0f5d-4329-b50d-4ca5dc2836fb)
 
-Il y a tant de raisons pour ne pas agir : les climato-sceptiques ("on y croit pas"), les climato-fatalistes ("on ne peut rien faire") ou climato-populistes ("ça nous em...bête")? D'apès le sondagen ObsCOP 2022, Ipsos, EDF, la responsabilité de l’Homme dans le changement climatique est de moins en moins reconnue
+Il y a tant de raisons pour ne pas agir : les climato-sceptiques ("on y croit pas"), les climato-fatalistes ("on ne peut rien faire") ou climato-populistes ("ça nous em...bête")? D’après le sondage ObsCOP 2022, Ipsos, EDF, la responsabilité de l’Homme dans le changement climatique est de moins en moins reconnue
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/5ad45741-1e86-4476-8bc0-62d3589fa1ae)
 
