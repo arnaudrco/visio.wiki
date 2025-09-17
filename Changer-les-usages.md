@@ -28,7 +28,7 @@ Les populistes présentent l'écologie comme "punitive". Le repair café est une
 
 La preuve par l'exemple a un effet d’entraînement : nous pouvons agir, réagir rapidement à des évènements actuels ou plus anciens, anticiper aussi pour les crises futures
 
-appel à la solidarité : venir réparer à la maison 
+appel à la solidarité : réparer dans des situations d'urgence 
 
 A lire https://www.repaircafe-orsay.org/rentree-2025/
 
