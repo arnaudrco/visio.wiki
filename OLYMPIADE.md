@@ -4,6 +4,7 @@ Des nombreux défis sont à relever ; ne pas arriver à bouger d'un pouce le gou
 
 <img width="443" height="429" alt="image" src="https://github.com/user-attachments/assets/83f5408b-3085-469d-8aa5-98673d0d1169" />
 
+A lire dans [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 
 #  Mobilisation Transition écologique de Paris Saclay
 
