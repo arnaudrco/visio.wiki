@@ -2,14 +2,9 @@
 
 # Changer de cap
 
-Des défis à relever
-
 La terre brûle ! Le capitaine n'arrive pas à changer de cap dans TITAN INC du magazine SPIROU. Des [défis](https://github.com/arnaudrco/visio/wiki/OLYMPIADE) à relever
 
-
 <img width="235" height="224" alt="image" src="https://github.com/user-attachments/assets/60c9819d-9737-4bfa-959e-0dd0143cc52b" />
-
-
 
 # Changer de logiciel
 
