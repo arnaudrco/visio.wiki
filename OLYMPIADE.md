@@ -88,8 +88,6 @@ Nos besoins et attentes au regard de l’accompagnement proposé : une formation
 
 mise en réseau territorial des acteurs de la mobilisation : Le RC Orsay est associé à d'autres associations locales ( Bures, Gometz, Gif, ... )
 
-Voir plus https://github.com/arnaudrco/visio/wiki/Changer-les-usages
-
 # Participation aux Olympiades 
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/917380de-7d8f-41ce-8bd3-626c98841bc5)
@@ -120,6 +118,7 @@ Le Repair Café Orsay a propose un projet sans demande de financement
 
 Pages connexes :
 
+1. [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
