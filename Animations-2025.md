@@ -9,7 +9,8 @@ Nous organisons une journée sur le développement durable et nous serions inté
 
 La journée se tiendra sur site le mardi 23 septembre prochain pendant l'heure de la pause déjeuner, entre 11h et 14h00.
 
-# Festival LowTech à St Remy 20 et 21 septembre 2025
+
+# Festival [LowTech](https://lowtechvalleechevr.wixsite.com/asso/blank-4) à St Remy 20 et 21 septembre 2025
 
 le Repair Café de Gif est invité au Festival LowTech à St Remy samedi et dimanche prochains
 
