@@ -1,5 +1,22 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Agir pour les personnes en difficulté
+
+De nombreuses assocoations propose d'agir pour aider les personnes en difficulté
+
+<img width="489" height="378" alt="image" src="https://github.com/user-attachments/assets/a4bfd9e1-5d66-4e07-a223-a73231bbbe3d" />
+
+A SNL Essonne, il existe 5 principaux lieux de stockage de matériel (mobilier,
+électroménager, vêtements, jeux, équipements bébé…) à Massy, Palaiseau, Saint-
+Germain-Lès-Corbeil, Sainte-Geneviève-des-Bois et Breuillet. Ces lieux de stockage sont
+destinés à équiper les ménages qui en ont besoin.
+<img width="754" height="153" alt="image" src="https://github.com/user-attachments/assets/a0280d5e-b1c6-4b0e-b895-904677988ee2" />
+
+
+[PROCEDURE D’ACCÈS AU MATERIEL STOCKÉ SUR LE SITE
+« LA NOUVELLE BOUM » de SNL ESSONNE](https://www.solidarites-nouvelles-logement.org/fichiers/boum-prog/p/acces-stock-surla-BOUM.pdf)
+
+
 # Changer de cap
 
 La terre brûle ! Le capitaine n'arrive pas à changer de cap dans TITAN INC du magazine SPIROU. Des [défis](https://github.com/arnaudrco/visio/wiki/OLYMPIADE) à relever
