@@ -2,9 +2,11 @@
 
 # Agir pour les personnes en difficulté
 
-De nombreuses assocoations propose d'agir pour aider les personnes en difficulté
+De nombreuses associations propose d'agir pour aider les personnes en difficulté
 
 <img width="489" height="378" alt="image" src="https://github.com/user-attachments/assets/a4bfd9e1-5d66-4e07-a223-a73231bbbe3d" />
+
+## donner plutôt que jeter
 
 A SNL Essonne, il existe 5 principaux lieux de stockage de matériel (mobilier,
 électroménager, vêtements, jeux, équipements bébé…) à Massy, Palaiseau, Saint-
