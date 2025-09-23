@@ -297,4 +297,4 @@ Réalisé en collaboration avec des chercheurs de l'association Asterya, la MJC 
 *  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
 *  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
 
-Pour aller plus loin sur les ateliers https://github.com/arnaudrco/exemples/wiki/Proto-204
+Projets [Animations-2026](https://github.com/arnaudrco/visio/wiki/Animations-2026)
