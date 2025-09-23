@@ -7,7 +7,7 @@ date à déterminer samedi 15h 17h aux Muses
 
 [framadate](https://framadate.org/paGajQICk9F5tfXH) 
 
-L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protections et de respirateurs. L'objectif sera la réparation à l'aide de 3D, le partage de réalisation et d'expérience, apprendre et monter en compétence
+L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, voir même la réalisation de protections et de respirateurs ! L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
 
 
 
