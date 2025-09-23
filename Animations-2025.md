@@ -3,6 +3,9 @@
 
 # [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour la réparation 
 
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
+
+
 date à déterminer samedi 15h 17h aux Muses
 
 [framadate](https://framadate.org/paGajQICk9F5tfXH) 
