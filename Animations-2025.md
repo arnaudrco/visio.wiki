@@ -16,7 +16,7 @@ stand repair café au sein du site de Thalès Limours.
 
 Nous organisons une journée sur le développement durable et nous serions intéressés de faire découvrir le concept du repair café aux résidents car c’est une démarche qui s’inscrit complètement dans ce thème.
 
-La journée se tiendra sur site le mardi 23 septembre prochain pendant l'heure de la pause déjeuner, entre 11h et 14h00.
+La journée s'est tenue sur site le mardi 23 septembre pendant l'heure de la pause déjeuner, entre 11h et 14h00 avec Christine, Laurent, Samuel ...
 
 
 # Festival [LowTech](https://lowtechvalleechevr.wixsite.com/asso/blank-4) à St Remy 20 et 21 septembre 2025
