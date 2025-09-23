@@ -10,8 +10,7 @@ date à déterminer samedi 15h 17h aux Muses
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, voir même la réalisation de protections et de respirateurs ! L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
 
 
-
-# repair café à Thalès Limours mardi 23 septembre 2025
+# Repair café à Thalès Limours mardi 23 septembre 2025
 
 stand repair café au sein du site de Thalès Limours.
 
