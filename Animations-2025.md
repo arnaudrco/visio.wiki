@@ -1,6 +1,16 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+# [Impression](https://github.com/arnaudrco/exemples/wiki/Impression-3D) 3D pour la réparation 
+
+date à déterminer samedi 15h 17h aux Muses
+
+[framadate](https://framadate.org/paGajQICk9F5tfXH) 
+
+L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, ou même la réalisation de protections et de respirateurs. L'objectif sera la réparation à l'aide de 3D, le partage de réalisation et d'expérience, apprendre et monter en compétence
+
+
+
 # repair café à Thalès Limours mardi 23 septembre 2025
 
 stand repair café au sein du site de Thalès Limours.
