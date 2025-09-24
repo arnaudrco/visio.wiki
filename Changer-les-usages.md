@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Changer en réparant
+
+[Actions Ecodélégués Orsay](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) Qui souhaite apporter des idées ? Corinne fait déjà des animations couture. Gilles a présenté nos réparations. Yannick a installé des pièges pour frelons asiatiques
+
+<img width="237" height="160" alt="image" src="https://github.com/user-attachments/assets/4d27a2d9-fb4b-4515-b6b8-c96ad25b124b" />
+
+
 # Agir pour les personnes en difficulté
 
 De nombreuses associations propose d'agir pour aider les personnes en difficulté
