@@ -6,6 +6,9 @@
 
 <img width="237" height="160" alt="image" src="https://github.com/user-attachments/assets/4d27a2d9-fb4b-4515-b6b8-c96ad25b124b" />
 
+Nous présenterons [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour réparer
+
+
 
 # Agir pour les personnes en difficulté
 
