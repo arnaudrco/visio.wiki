@@ -15,7 +15,10 @@ L'impression 3D parait souvent inaccessible. Depuis la création du repair café
 
 # Repair café à Thalès Limours mardi 23 septembre 2025
 
-stand repair café au sein du site de Thalès Limours.
+<img width="478" height="622" alt="image" src="https://github.com/user-attachments/assets/623686d9-d3f8-4262-ad45-3df3a23949ae" />
+
+
+stand repair café au sein du site de Limours.
 
 Nous organisons une journée sur le développement durable et nous serions intéressés de faire découvrir le concept du repair café aux résidents car c’est une démarche qui s’inscrit complètement dans ce thème.
 
