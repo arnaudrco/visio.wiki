@@ -8,10 +8,20 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à rc_gometz@framagroupes.org en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-*  samedi 13 et 27 septembre 
+*  samedi 27 septembre 
 *  samedi 18 et 25 octobre 
 *  samedi 22 et 29 novembre
 *  samedi 20 et 27 décembre
+
+# samedi 13 septembre 2025 
+![IMG_20250913_104632](https://github.com/user-attachments/assets/5de1fbcb-4aa9-416b-862b-ef7f75d7f0da)
+Réparateurs : Basile, Benoît, Gilles D et E, Hoang Mai, Laurent, Pierre
+Visiteuses. eurs : Michèle, Cécile, Jean Marie, Pierre
+Tronçonneuse: réglagée et testée, OK
+Broyeur de végétaux: démonté et nettoyé, OK
+ordinateur portable: mise à jour d'applications, à suivre
+ordinateur portable (2) : démontage et nettoyage du circuit de refroidissement CPU
+
 # samedi 28 juin 2025 
 ![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
 Avec l'aide du club Filatati (Orsay), Corinne et Erna     
