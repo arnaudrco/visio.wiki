@@ -17,9 +17,9 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 ![IMG_20250913_104632](https://github.com/user-attachments/assets/5de1fbcb-4aa9-416b-862b-ef7f75d7f0da)
 Réparateurs : Basile, Benoît, Gilles D et E, Hoang Mai, Laurent, Pierre   
 Visiteuses. eurs : Michèle, Cécile, Jean Marie, Pierre     
-Tronçonneuse: réglée et testée, OK
-Broyeur de végétaux: démonté et nettoyé, OK
-ordinateur portable: mise à jour d'applications, à confirmer
+Tronçonneuse: réglée et testée, OK   
+Broyeur de végétaux: démonté et nettoyé, OK   
+ordinateur portable: mise à jour d'applications, à confirmer   
 ordinateur portable (2) : démontage et nettoyage du circuit de refroidissement CPU
 
 # samedi 28 juin 2025 
