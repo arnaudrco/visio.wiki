@@ -21,7 +21,7 @@ Tronçonneuse: réglée et testée, OK
 Broyeur de végétaux: démonté et nettoyé, OK   
 ordinateur portable: mise à jour d'applications, à confirmer   
 ordinateur portable (2) : démontage et nettoyage du circuit de refroidissement CPU
-
+[--- vacances d'été du RCG ---]   
 # samedi 28 juin 2025 
 ![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
 Avec l'aide du club Filatati (Orsay), Corinne et Erna     
