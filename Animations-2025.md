@@ -40,6 +40,8 @@ Nous organisons une journée sur le développement durable et nous serions inté
 
 La journée s'est tenue sur site le mardi 23 septembre pendant l'heure de la pause déjeuner, entre 11h et 14h00 avec Christine, Laurent, Samuel ...
 
+Retour : "Exposition à Thales avec Laurent, Samuel et Christine. Il était prévu d'exposer à l'extérieur du bâtiment de Thales mais le temps nous a rassemblé vers le hall. Nous avons reçu une trentaine de personnes venant de l'île de France. Seulement quatre personnes autour de Limours. Contacts avec des personnes fort sympathiques. Thales avait prévu des jeux autour de l'écologie pour le personnel. Bonne expérience, pour communiquer sur le réseau de repair café. Un peu moins bon sur le réseau local car peu de personnes habitant les alentours de Limours. Nous avons appris qu'un mini repair café existait au sein du CE. 2 heures par semaine, des salariés bricoleurs réparent des objets."
+
 
 # Festival [LowTech](https://lowtechvalleechevr.wixsite.com/asso/blank-4) à St Remy 20 et 21 septembre 2025
 
