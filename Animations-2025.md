@@ -6,11 +6,11 @@
 
 Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
 
-8 octobre 2025
-19 novembre
-10 décembre
-14 janvier 2026
-11 février
+* 8 octobre 2025
+* 19 novembre
+* 10 décembre
+* 14 janvier 2026
+* 11 février
 
 Des lycéens vont venir sur inscription sur ces dates
 
