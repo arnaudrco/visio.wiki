@@ -1,6 +1,19 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+
+# Actions [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) Orsay
+
+Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
+
+8 octobre 2025
+19 novembre
+10 décembre
+14 janvier 2026
+11 février
+
+Des lycéens vont venir sur inscription sur ces dates
+
 # [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour la réparation 
 
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
