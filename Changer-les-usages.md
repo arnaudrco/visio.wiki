@@ -14,6 +14,10 @@ Nous présenterons [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Im
 
 A lire https://www.repaircafe-orsay.org/nouveaux-etudiants-benevoles/
 
+vélos jetés à Bures sur le trottoir. Dommage
+
+<img width="381" height="405" alt="image" src="https://github.com/user-attachments/assets/4b09dac1-8fa7-4ad2-80bb-d665616b5904" />
+
 
 # Agir pour les personnes en difficulté
 
