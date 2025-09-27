@@ -12,7 +12,7 @@ Nous présenterons [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Im
 
 <img width="764" height="463" alt="image" src="https://github.com/user-attachments/assets/c75368ed-0ae2-486d-86b1-d95b420ec38b" />
 
-https://www.repaircafe-orsay.org/nouveaux-etudiants-benevoles/
+A lire https://www.repaircafe-orsay.org/nouveaux-etudiants-benevoles/
 
 
 # Agir pour les personnes en difficulté
