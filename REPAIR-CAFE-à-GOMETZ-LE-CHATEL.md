@@ -275,7 +275,7 @@ les visiteuses et visiteurs du jour: Adrien, Gilbert, Maëlle + 1
 
 # samedi 18 mai 
 ![HPIM2777](https://github.com/arnaudrco/visio/assets/145000808/6e9655e2-03bf-46fb-ad1a-d968901dcb86)
-[ photo du 10 mai en vol au-dessus de Grenoble: hors-sujet, juste pour faire joli ! ]
+[ photo du 10 mai en vol au-dessus de Grenoble: hors-sujet, juste pour faire joli ! ]   
 les réparateurs du jour: Benoît, Christine de passage, Gilles D, Gilles E, Jacques G, Laurent, Pierre L   
 les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe, Raphaël    
 * Fixation de batterie sur porte-bagage vélo = OK
