@@ -290,9 +290,9 @@ les visiteuses et visiteurs du jour: Brice, Chantal, Françoise, José, Philippe
 
 # mercredi 1er mai 2024
 ![RCG_1mai2024](https://github.com/arnaudrco/visio/assets/145000808/39fdaa9e-7eb1-4004-8e50-4433c22f94e2)
-Pour atteindre l'objectif prioritaire de se faire connaître de la population autochtone, 
-le RCG tenait un stand à la Brocante du 1er mai de Gometz, sur le trottoir juste devant le local. 
-* *C'est Christine qui a porté l'organisation et a préparé un catering de grande classe pour les participants.* *   
+Pour atteindre l'objectif prioritaire de se faire connaître de la population autochtone,  
+le RCG tenait un stand à la Brocante du 1er mai de Gometz, sur le trottoir juste devant le local.  
+* *C'est Christine qui a porté l'organisation et a préparé un catering de grande classe pour les participants.   * *   
 Respect à Laurent qui s'est levé à l'aube pour assister la patronne, et a aussi pensé au catering (côté liquide).  
 les autres animateurs du stand: Pierre S, Jacques, Arnaud, Gilles E.  
 * Beaucoup de visiteuses et visiteurs, venus de Gometz, Bures, Gif, Orsay, St Rémy,...
@@ -311,7 +311,7 @@ les visiteuses et visiteurs du jour: Audrey, Jean Yves, Yves
 Objectif prioritaire : se faire connaître.
 
 # samedi 16 mars 
-![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)
+![cube_30min](https://github.com/arnaudrco/visio/assets/145000808/973d17ae-4703-4526-9e25-cc08a6ba72f2)    
 ( pour illustrer une autre activité de Laurent: avis aux amateurs de puzzles en 3D )    
 les réparateurs du jour: Benoît, Gilles E, Hoang Mai, Laurent   
 Avec l'arrivée d'un nouveau réparateur : Jacques.   
