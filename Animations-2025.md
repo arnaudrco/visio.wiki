@@ -7,6 +7,22 @@ SACLAY- Dimanche 12 octobre 2025 - 9h -17h Stand REPAIR CAFE emplacement 12
 
 <img width="751" height="540" alt="image" src="https://github.com/user-attachments/assets/c3db16e2-5aad-419a-b9b0-6be0fa89cee9" />
 
+Plan d'accès
+
+<img width="680" height="416" alt="image" src="https://github.com/user-attachments/assets/9c038e31-77dd-4e60-afe7-bcedd54ad7d8" />
+
+Nous vous rappelons avec enthousiasme que la « 15ème édition de la Fête de la Récup’ » se déroulera dimanche 12 octobre 2025 de 9h00 à 17h00.
+Nous avons hâte de vous y accueillir !
+Pour faciliter votre accès nous avons besoin de connaître les noms et prénoms des personnes intervenants sur votre stand.
+
+Nous vous attendons sur le site de la déchèterie- ressourcerie de SACLAY située impasse de la poudrette 
+
+    Vous pourrez accéder au site en voiture à partir de 8h00 pour déposer le matériel utile à vos stands…
+    Tous les véhicules devront avoir quitté le site au plus tard à 8h45 (arrêtés de stationnement prévus le long de l’avenue de la Vauve et rue Rosalind Franklin (PALAISEAU) situées  à l’extérieur du site) …
+    L’accès sera rétabli pour démontage dès la sortie des visiteurs (aux environs de 17h15).
+    Une liste nominative des exposants / intervenants sera remise aux vigiles qui filtreront les entrées. 
+    Deux Food trucks seront présents pour vous permettre de vous restaurer ce jour là. (voir programme ci-joint), nous vous fournirons des tickets dans la limite de 2 repas par stand.
+
 
 # [Mobilisation Transition écologique de Paris Saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay) 
 
