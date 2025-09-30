@@ -3,7 +3,7 @@
 
 # FêteRécup'15 
 
-SACLAY- Dimanche 12 octobre 2025 - 9h -17h
+SACLAY- Dimanche 12 octobre 2025 - 9h -17h Stand REPAIR CAFE emplacement 12
 
 <img width="751" height="540" alt="image" src="https://github.com/user-attachments/assets/c3db16e2-5aad-419a-b9b0-6be0fa89cee9" />
 
