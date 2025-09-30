@@ -18,6 +18,22 @@ vélos jetés à Bures sur le trottoir. Dommage
 
 <img width="381" height="405" alt="image" src="https://github.com/user-attachments/assets/4b09dac1-8fa7-4ad2-80bb-d665616b5904" />
 
+## vélo plutôt que SUV
+
+Tout le monde était venu en voiture au château de Bauregard ; une voiture vendue sur 2  est un SUV ; nos 2 vélos étaient bien seuls dans l'immense parking de la Fête des Plantes
+
+<img width="561" height="300" alt="image" src="https://github.com/user-attachments/assets/7f55034f-7d4e-49e2-8293-d6398488fc86" />
+
+
+Une voiture neuve sur deux est désormais un SUV (véhicule utilitaire sport). Chez les concessionnaires, la stratégie est claire : orienter le client vers un SUV plutôt que vers les traditionnelles berlines ou Espaces à lire sur [telerama](https://www.telerama.fr/television/suv-le-jackpot-des-constructeurs-automobiles-une-enquete-bien-carrossee-de-cash-investigation_cri-7040789.php)
+
+## recycler plutôt que jeter
+
+Abri pour tortue de la Fête des Plantes ; avec du bois et du temps c'est un bon exemple à construire
+
+<img width="431" height="283" alt="image" src="https://github.com/user-attachments/assets/d0f5c602-8f1b-44c2-8a3f-1ba9eafdb729" />
+
+
 
 # Agir pour les personnes en difficulté
 
