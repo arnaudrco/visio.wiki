@@ -1,6 +1,16 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+
+# Salle des Muses samedi 25 octobre 2025 15h 17h Impression 3D
+
+[Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour réparer" 
+
+<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
+
+L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, voir même la réalisation de protections et de respirateurs ! L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
+
+
 # FêteRécup'15 
 
 SACLAY- Dimanche 12 octobre 2025 - 9h -17h Stand REPAIR CAFE emplacement 12
@@ -39,19 +49,6 @@ Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadr�
 * 11 février
 
 Des lycéens vont venir sur inscription sur ces dates
-
-# Salle des Muses samedi 25 octobre 2025 15h 17h Impression 3D
-
-[Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour réparer" 
-
-<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
-
-
-date à déterminer samedi 15h 17h aux Muses
-
-[framadate](https://framadate.org/paGajQICk9F5tfXH) 
-
-L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, voir même la réalisation de protections et de respirateurs ! L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
 
 
 # Repair café à Thalès Limours mardi 23 septembre 2025
