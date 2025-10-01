@@ -4,7 +4,7 @@
 
 # Salle des Muses samedi 25 octobre 2025 15h 17h Impression 3D
 
-[Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) pour réparer" 
+[Impression 3D pour réparer](https://github.com/arnaudrco/exemples/wiki/Impression-3D) 
 
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
 
