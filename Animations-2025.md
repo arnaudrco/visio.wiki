@@ -2,9 +2,9 @@
 -- | -- | -- | -- | -- | --
 
 
-# Table ronde samedi 25 octobre 2025 15h 17h Impression 3D
+# Table ronde samedi 25 octobre 2025 Impression 3D
 
-Salle des Muses
+Salle des Muses 15h 17h 
 
 [Impression 3D pour réparer](https://github.com/arnaudrco/exemples/wiki/Impression-3D) 
 
