@@ -6,13 +6,8 @@
 
 Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D) et[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
-[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
+[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
-Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer"
-
-Salle des Muses 15h 17h 
-
-[Impression 3D pour réparer](https://github.com/arnaudrco/exemples/wiki/Impression-3D) 
 
 <img width="366" height="296" alt="image" src="https://github.com/user-attachments/assets/e4794533-745e-496e-81ff-774d53bbcb99" />
 
