@@ -4,11 +4,17 @@
 
 # Table ronde samedi 25 octobre 2025 Impression 3D
 
+Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D) et[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
+[amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
+[programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) 
+
+Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer"
+
 Salle des Muses 15h 17h 
 
 [Impression 3D pour réparer](https://github.com/arnaudrco/exemples/wiki/Impression-3D) 
 
-<img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/af0fe938-f45a-4f16-837e-49cc86657d97" />
+<img width="366" height="296" alt="image" src="https://github.com/user-attachments/assets/e4794533-745e-496e-81ff-774d53bbcb99" />
 
 L'impression 3D parait souvent inaccessible. Depuis la création du repair café Orsay , l'impression 3D est utilisée pour les réparations, pour apprendre son utilisation et les possibilités offertes, voir même la réalisation de protections et de respirateurs ! L'objectif sera la réparation à l'aide de 3D, le partage de réalisations et d'expériences, apprendre et monter en compétence
 
