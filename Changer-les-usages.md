@@ -14,6 +14,16 @@ Nous présenterons [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Im
 
 A lire https://www.repaircafe-orsay.org/nouveaux-etudiants-benevoles/
 
+# Faire du vélo 
+
+Lire dans [maladie-de-parkinson-le-velo-outil-precieux-pour-reduire-les-symptome](https://www.lemonde.fr/sciences/article/2025/10/03/maladie-de-parkinson-le-velo-outil-precieux-pour-reduire-les-symptomes_6644163_1650684.html) « Dix mille pas et plus ». Des études ont montré les bienfaits du pédalage dans l’amélioration de la motricité ou de l’équilibre
+
+
+
+<img width="556" height="219" alt="image" src="https://github.com/user-attachments/assets/304ea44d-056d-4ddc-a696-3e6e1b569c6d" />
+
+https://www.lemonde.fr/sciences/article/2025/10/03/maladie-de-parkinson-le-velo-outil-precieux-pour-reduire-les-symptomes_6644163_1650684.html
+
 vélos jetés à Bures sur le trottoir. Dommage
 
 <img width="381" height="405" alt="image" src="https://github.com/user-attachments/assets/4b09dac1-8fa7-4ad2-80bb-d665616b5904" />
