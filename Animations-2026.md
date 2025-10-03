@@ -18,7 +18,7 @@ Nous disposons d'un portable doté d'un processeur rapide i7 avec un écran de g
 
 [Impression 3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
 
-En projet : collaboration avec Fab Lab Paris-Saclay
+En projet : collaboration avec [Fab Lab](https://github.com/arnaudrco/exemples/wiki/Impression-3D#actions-communes-avec-fablab) Paris-Saclay
 
 <img width="254" height="342" alt="image" src="https://github.com/user-attachments/assets/9b657712-4e55-4660-acc9-2efcfda06519" />
 
