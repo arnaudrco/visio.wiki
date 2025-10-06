@@ -321,6 +321,18 @@ Résiste ! France Gall
      Ce monde n'est pas le tien, viens
      Bats-toi, signe et persiste
      Résiste
+# Références
+
+## Pour un civisme environnemental
+
+On peut tout exiger du politique. À condition de ne pas l'obliger à consacrer l'essentiel des moyens publics à payer le coût collectif de nos errements individuels. 67 millions de Français, cent fois plus de Terriens : s'ils en ont les moyens, s'ils le veulent, s'ils mettent leurs actes en conformité avec leurs revendications, ils peuvent changer la face du monde
+
+[Urvoy](https://www.ouest-france.fr/environnement/point-de-vue-pour-un-civisme-environnemental-6523638) sur Ouest France
+
+<img width="142" height="140" alt="image" src="https://github.com/user-attachments/assets/b715ee12-9230-4d82-a306-ec3b6c184ab0" />
+
+
+
 
 Pages connexes :
 
