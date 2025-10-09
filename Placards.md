@@ -4,12 +4,16 @@ Inventaire et rangement des placards des Muses réalisés par Manuel, notre chef
 
 # Rangement
 
+Nous n'avons pas d'espace de stockage comme d'autres associations solidaires. Il faut être organisé.  Grâce à Manuel nous avons un inventaire, un rangement et un étiquetage complet des placards des Muses !
+
 <img width="476" height="285" alt="image" src="https://github.com/user-attachments/assets/17f79d2a-64a2-4fe2-9379-773039e1a8e8" />
 
 <img width="479" height="285" alt="image" src="https://github.com/user-attachments/assets/1a5ea22b-af81-47de-a97e-30414559919a" />
 
 
 # Inventaire  
+
+L'ensemble de l'inventaire se trouve [ici](https://github.com/arnaudrco/visio/tree/main/Placards)
 
 Etagère/Niveau 0 Rep. 1D0
 - 1 boite en plastique orange contenant :
