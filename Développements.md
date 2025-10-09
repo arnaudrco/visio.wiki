@@ -108,7 +108,7 @@ Merci à Roland pour son analyse
 
 <img width="754" height="368" alt="image" src="https://github.com/user-attachments/assets/2e21658a-f414-4b0d-a0bf-845959e4ddfa" />
 
-
+discussion [ici](https://github.com/arnaudrco/visio/blob/main/0%20prez%20RDV%20du%2015%20sept%202023.pdf)
 
 
 
