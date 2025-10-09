@@ -58,6 +58,15 @@ Planche ( José )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/702cff77-1f9f-4e54-8bee-c35100d1b186)
 
+# Analyse du marché
+
+Merci à Roland pour son analyse
+
+## le marché de la réparation
+
+<img width="812" height="445" alt="image" src="https://github.com/user-attachments/assets/2943c9e9-f11c-4d0c-84b5-05f684e554d9" />
+
+
 
 Pages connexes :
 
