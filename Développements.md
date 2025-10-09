@@ -66,6 +66,50 @@ Merci à Roland pour son analyse
 
 <img width="812" height="445" alt="image" src="https://github.com/user-attachments/assets/2943c9e9-f11c-4d0c-84b5-05f684e554d9" />
 
+<img width="841" height="442" alt="image" src="https://github.com/user-attachments/assets/80684978-1907-46f8-975a-9f3c42d25be4" />
+
+<img width="724" height="304" alt="image" src="https://github.com/user-attachments/assets/ca4ab440-dcca-4d44-a31a-79eecaaf8029" />
+
+<img width="790" height="381" alt="image" src="https://github.com/user-attachments/assets/b0c27ac0-e31f-46f1-a6d0-fb2abd7638b4" />
+
+## le reconditionnement
+
+<img width="812" height="403" alt="image" src="https://github.com/user-attachments/assets/5450e1a3-39b1-4ce9-a0ca-52d9e9362df8" />
+
+<img width="682" height="452" alt="image" src="https://github.com/user-attachments/assets/1414c8a2-c34c-4b6a-b7d3-e9e7c9b42356" />
+
+<img width="785" height="419" alt="image" src="https://github.com/user-attachments/assets/99c41b60-bc38-4d6d-a905-c9d71c3ff5a0" />
+
+<img width="822" height="299" alt="image" src="https://github.com/user-attachments/assets/8550611e-e24d-4d9b-8d00-b6604e651668" />
+
+<img width="356" height="487" alt="image" src="https://github.com/user-attachments/assets/2ced3435-402f-451e-88b2-257d0f7201eb" />
+
+## les acteurs professionnels
+
+<img width="786" height="312" alt="image" src="https://github.com/user-attachments/assets/3da03953-e0ed-4b89-ba9e-9f0b885d998c" />
+
+<img width="819" height="349" alt="image" src="https://github.com/user-attachments/assets/6b04b5ee-be30-4ad1-9200-fdb4d0690fa0" />
+
+<img width="840" height="263" alt="image" src="https://github.com/user-attachments/assets/0f070563-8426-4264-9353-77c21147e54e" />
+
+<img width="834" height="308" alt="image" src="https://github.com/user-attachments/assets/958fef33-2967-4440-9b5d-5b8e542b16d5" />
+
+## les bénévoles
+
+<img width="826" height="147" alt="image" src="https://github.com/user-attachments/assets/fbb81cf2-c452-4f67-9599-7474e8741122" />
+
+<img width="861" height="417" alt="image" src="https://github.com/user-attachments/assets/30615a62-c8d5-439c-82e1-9a646238b236" />
+
+<img width="820" height="353" alt="image" src="https://github.com/user-attachments/assets/ad0c6681-752a-4c43-bf4b-5627e37cd9ca" />
+
+<img width="821" height="279" alt="image" src="https://github.com/user-attachments/assets/d6397c45-1ad7-477f-b8da-118e950ee19a" />
+
+## questions pour le futur
+
+<img width="754" height="368" alt="image" src="https://github.com/user-attachments/assets/2e21658a-f414-4b0d-a0bf-845959e4ddfa" />
+
+
+
 
 
 Pages connexes :
