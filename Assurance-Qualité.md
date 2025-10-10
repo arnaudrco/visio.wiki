@@ -39,5 +39,3 @@ grille-pain ( faux contacts )
 1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
 1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
 *   [Video](https://github.com/arnaudrco/visio/wiki/Video)
-*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
-*  [Mode-d'emploi-pour-ajouter-des-articles](https://git
