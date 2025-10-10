@@ -7,7 +7,7 @@ Malheureusement certains tombent en panne très peu de temps après leur sortie.
 
 Il faudra :
 
-    envoyer un questionnaire (de satisfaction) ~1mois [AD] après la réparation pour s'assurer de la réparation toujours effective.
+    s'assurer que la réparation toujours effective environ  1 mois après la réparation pour les appareils à risque
     inciter les usagers à nous signaler tout défaut (même s'ils ne souhaitent pas revenir nous voir !).
     désigner des référents qui contrôleront les réparations "a risque" pour les "jeunes" réparateurs.
 
@@ -15,4 +15,25 @@ Il faudra :
 
 maintenir systématiquement base de connaissance pour trouver les infos y compris pour trouver comment on a réussi à trouver la panne pour le même type d'appareil 
 
-former tous les nouveaux bénévoles pour marquer dans la base les actions 
+former tous les nouveaux bénévoles pour marquer dans la base les actions
+
+## liste des appareils à risque 
+
+micro onde 
+
+
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://git
