@@ -7,13 +7,11 @@ Malheureusement certains tombent en panne très peu de temps après leur sortie.
 
 Il faudra :
 
-    s'assurer que la réparation toujours effective environ  1 mois après la réparation pour les appareils à risque
+    s'assurer que la réparation est toujours effective environ  1 mois après la réparation pour les appareils à risque
     inciter les usagers à nous signaler tout défaut (même s'ils ne souhaitent pas revenir nous voir !).
     désigner des référents qui contrôleront les réparations "a risque" pour les "jeunes" réparateurs.
 
-
-
-maintenir systématiquement base de connaissance pour trouver les infos y compris pour trouver comment on a réussi à trouver la panne pour le même type d'appareil 
+maintenir systématiquement la base de connaissance (KAWAPP) pour trouver les infos y compris pour trouver comment on a réussi à réparer pour le même type d'appareil 
 
 former tous les nouveaux bénévoles pour marquer dans la base les actions
 
