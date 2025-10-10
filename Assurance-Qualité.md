@@ -15,7 +15,7 @@ maintenir systématiquement la base de connaissance (KAWAPP) pour trouver les in
 
 former tous les nouveaux bénévoles pour marquer dans la base les actions
 
-Faire des fiches de réparation
+Faire des [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
 
 ## liste des appareils à risque 
 
