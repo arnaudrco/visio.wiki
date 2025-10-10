@@ -5,12 +5,12 @@
 Les objets sortants du RCO avec un statut "réparé" nous laisse penser que le travail est fini.
 Malheureusement certains tombent en panne très peu de temps après leur sortie.
 
-Il faudrait à minima :
+Il faudra :
 
     envoyer un questionnaire (de satisfaction) ~1mois [AD] après la réparation pour s'assurer de la réparation toujours effective.
     inciter les usagers à nous signaler tout défaut (même s'ils ne souhaitent pas revenir nous voir !).
     désigner des référents qui contrôleront les réparations "a risque" pour les "jeunes" réparateurs.
-    Autre ...
+
 
 
 maintenir systématiquement base de connaissance pour trouver les infos y compris pour trouver comment on a réussi à trouver la panne pour le même type d'appareil 
