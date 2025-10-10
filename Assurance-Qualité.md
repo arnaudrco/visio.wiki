@@ -19,7 +19,11 @@ former tous les nouveaux bénévoles pour marquer dans la base les actions
 
 ## liste des appareils à risque 
 
-micro onde 
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5cd0ef85-ec31-4056-87d0-d3b00efb4d79" />
+
+
+micro onde ( fuite d'onde )
+grille-pain ( faux contacts )
 
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
