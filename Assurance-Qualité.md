@@ -15,6 +15,8 @@ maintenir systématiquement la base de connaissance (KAWAPP) pour trouver les in
 
 former tous les nouveaux bénévoles pour marquer dans la base les actions
 
+Faire des fiches de réparation
+
 ## liste des appareils à risque 
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/5cd0ef85-ec31-4056-87d0-d3b00efb4d79" />
