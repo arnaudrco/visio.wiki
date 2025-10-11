@@ -45,6 +45,9 @@ Nous vous attendons sur le site de la déchèterie- ressourcerie de SACLAY situ�
 
 # Actions [Ecodélégués](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) Orsay
 
+<img width="554" height="340" alt="image" src="https://github.com/user-attachments/assets/9513f37d-27cc-4b9b-88e5-2da2d6038545" />
+
+
 Nous avons au repair café la visite d'éco délégués de Blaise Pascal encadrés par une enseignante.
 
 * 8 octobre 2025
