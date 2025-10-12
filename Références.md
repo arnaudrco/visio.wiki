@@ -301,6 +301,11 @@ Arnaud : référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017
 ![image](https://github.com/arnaudrco/visio/assets/90700891/f9731d15-de0d-45ad-8a9e-82c98af28698)
 
 Liste des [Sponsors](https://github.com/arnaudrco/visio/wiki/Organigramme#sponsors)
+
+# [academie-du-recyclage](https://academie-du-recyclage.fr/Ressources-Connaissances)
+
+<img width="801" height="197" alt="image" src="https://github.com/user-attachments/assets/402f41a3-7f7c-4bd5-932f-8c0719bff11e" />
+
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
