@@ -2,6 +2,12 @@
 
 Prévision d'activités 
 
+# Inscrivez vous !
+
+<img width="1078" height="201" alt="image" src="https://github.com/user-attachments/assets/1badc50c-9f0f-4326-b818-d241a60f6cec" />
+
+https://framadate.org/bbfnP51QdSzRf2Lu
+
 # Ateliers vélos
 
 Calendrier à définir avec Orsay ; les vélos passent devant les machines à café ; nous souhaitons reprendre les ateliers !
