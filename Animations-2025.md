@@ -1,6 +1,8 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+# Repair café Centrale Supelec 15 décembre 2025 
+
 
 # Table ronde samedi 25 octobre 2025 Impression 3D
 
