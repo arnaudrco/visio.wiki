@@ -2,6 +2,18 @@
 
 # Repair café Centrale Supelec
 
+Événements organisés CentraleSupélec
+
+- Il s'agit de Bouge La Science, et il existe depuis maintenant 29 ans ! 
+
+- Il est organisé par l'association étudiante de CentraleSupélec [Espérance en béton](https://espe.cs-campus.fr/). 
+
+- Nous invitons des classes de collégiens d'Essonne et des Yvelines, provenant de zones à éducation prioritaire, à une journée d'ouverture scientifique dans les locaux de notre école. Nous leur montrons et expliquons des expériences scientifiques dans le but de susciter leur curiosité et les encourager à s'engager dans les sciences. Cette année, nous aimerions donner un peu plus l'accent sur le développement durable à nos présentations : au lieu de simplement leur présenter des expériences, nous aimerions leur montrer en quoi s'intéresser un peu aux sciences et à faire des choses pratiques de leurs mains leur permet d'avoir un impact positif. Dans ce cadre, un atelier de votre Repair Café serait le bienvenu !
+
+- Concernant le format : des petits groupes d'élèves de niveaux 5ème/4ème (entre 5 et 10 élèves) circulent entre les stands qui leur font découvrir des domaines scientifiques de façon ludique. Vous pourriez y présenter un atelier d'une quinzaine de minutes, intéractif de préférence.
+
+<img width="501" height="338" alt="image" src="https://github.com/user-attachments/assets/ba41bbf4-1087-42bf-a70d-1404ce078820" />
+
 ## Vélo
 
 
