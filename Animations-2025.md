@@ -3,6 +3,8 @@
 
 # Repair café [Centrale Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) 15 décembre 2025 
 
+9H à 16H30 à Centrale-Supelec
+
 <img width="959" height="546" alt="image" src="https://github.com/user-attachments/assets/d6e6866e-fc44-4b67-9ba3-8c8a853517e9" />
 
 
