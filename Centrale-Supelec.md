@@ -25,6 +25,11 @@ Objet a "de-reparer" avec une panne simulée sans démontage pile a l'envers et 
 
 <img width="959" height="546" alt="image" src="https://github.com/user-attachments/assets/7bc99939-2f6c-42fd-9d22-6e5a8a13c2fd" />
 
+# Références
+
+[Repair café centralesupelec](https://mycs.centralesupelec.fr/fr/node/1769) 
+
+<img width="858" height="686" alt="image" src="https://github.com/user-attachments/assets/ec3c6abc-d31a-4e01-a0c6-fb5ddf30982d" />
 
 
 1. [robot-a-deux-roues-motorisé](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
