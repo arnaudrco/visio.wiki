@@ -29,7 +29,9 @@ Objet a "de-reparer" avec une panne simulée sans démontage pile a l'envers et 
 
 ## Stands 
 
-<img width="369" height="480" alt="image" src="https://github.com/user-attachments/assets/f982d1f2-f7b1-4ac2-983e-ddd55f7d1547" />
+Nous pouvons nous inspirer des 6 stands préparés pour les [Eco délégues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) du Lycée d'Orsay
+
+<img width="724" height="649" alt="image" src="https://github.com/user-attachments/assets/126ec408-79af-4881-a209-83b2dad64672" />
 
 A lire sur [Eco délégues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
 
