@@ -10,6 +10,8 @@
 
 # Table ronde samedi 25 octobre 2025 Impression 3D
 
+Salle des Muses : le 25 octobre de 15h à 17h, élèves de collège et lycée peuvent assister au fonctionnement d’une imprimante 3D. Ouvert aux experts comme aux curieux 
+
 <img width="488" height="272" alt="image" src="https://github.com/user-attachments/assets/e0afbddc-fd42-4f67-89bf-235fd4f71666" />
 
 Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D) et[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
