@@ -27,6 +27,10 @@ Objet a "de-reparer" avec une panne simulée sans démontage pile a l'envers et 
 
 # Références
 
+<img width="369" height="480" alt="image" src="https://github.com/user-attachments/assets/f982d1f2-f7b1-4ac2-983e-ddd55f7d1547" />
+
+A lire sur [Eco délégues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+
 [Repair café centralesupelec](https://mycs.centralesupelec.fr/fr/node/1769) 
 
 <img width="858" height="686" alt="image" src="https://github.com/user-attachments/assets/ec3c6abc-d31a-4e01-a0c6-fb5ddf30982d" />
