@@ -10,14 +10,13 @@
 
 # Table ronde samedi 25 octobre 2025 Impression 3D
 
-Salle des Muses : le 25 octobre de 15h à 17h, élèves de collège et lycée peuvent assister au fonctionnement d’une imprimante 3D. Ouvert aux experts comme aux curieux 
-
-<img width="488" height="272" alt="image" src="https://github.com/user-attachments/assets/e0afbddc-fd42-4f67-89bf-235fd4f71666" />
-
 Vous pouvez réparer à [Orsay](https://github.com/arnaudrco/exemples/wiki/Impression-3D) et[ Bures](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D),
 [amusez vous à concevoir un objet en ligne sans programmer](https://github.com/anumby-source/developpement-voiture/wiki/Impression-3D-Tinkercad)
 [programmer un objet avec un logiciel libre](https://github.com/arnaudrco/exemples/wiki/Impression-3D-Openscad) Table ronde Salle des Muses samedi 25 octobre 2025 15h 17h "impression 3D pour réparer" [inscription](https://framadate.org/paGajQICk9F5tfXH)
 
+Salle des Muses : le 25 octobre de 15h à 17h, élèves de collège et lycée peuvent assister au fonctionnement d’une imprimante 3D. Ouvert aux experts comme aux curieux 
+
+<img width="488" height="272" alt="image" src="https://github.com/user-attachments/assets/e0afbddc-fd42-4f67-89bf-235fd4f71666" />
 
 <img width="366" height="296" alt="image" src="https://github.com/user-attachments/assets/e4794533-745e-496e-81ff-774d53bbcb99" />
 
