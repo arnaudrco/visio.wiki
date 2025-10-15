@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# Repair café Centrale Supelec
+# Repair café et animation Centrale Supelec
+
+## animations 
 
 Événements organisés CentraleSupélec
 
@@ -25,11 +27,13 @@ Objet a "de-reparer" avec une panne simulée sans démontage pile a l'envers et 
 
 <img width="959" height="546" alt="image" src="https://github.com/user-attachments/assets/7bc99939-2f6c-42fd-9d22-6e5a8a13c2fd" />
 
-# Références
+## Stands 
 
 <img width="369" height="480" alt="image" src="https://github.com/user-attachments/assets/f982d1f2-f7b1-4ac2-983e-ddd55f7d1547" />
 
 A lire sur [Eco délégues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+
+# Références
 
 [Repair café centralesupelec](https://mycs.centralesupelec.fr/fr/node/1769) 
 
