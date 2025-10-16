@@ -6,6 +6,8 @@ wiki de la réparation à partir de Docu wiki
 
 # Arborescence
 
-<img width="730" height="226" alt="image" src="https://github.com/user-attachments/assets/5e60447e-7591-4ebf-9262-9845bf6c6de5" />
+<img width="228" height="429" alt="image" src="https://github.com/user-attachments/assets/6a2f8c44-556c-4b32-9d73-143ee40cd0fb" />
 
+
+comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.dokuwiki.org/fr:dokuwiki) comme le RCP5 ou le RC de Gif. ce wiki sera doté d'un moteur de recherche sur toutes les [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
 
