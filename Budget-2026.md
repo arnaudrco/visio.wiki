@@ -10,6 +10,14 @@ Le bureau prépare un budget 2026.
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
 
+une liste d’investissement possible, ou prévision avec des montants et les décider ou pas.
+
+## modalités
+
+1-sauf exception, les achat doit être justifié par une facture, qu’il faut transmettre par mail au trésorier.
+2-essayer de limiter le nombre de personne réalisant des achats. 
+3-pour les montants faibles, on peut imaginer ne pas avoir une autorisation du bureau… mais les limites sont difficiles à définir.
+
 # Orientations
 
 ## orientations 2024
