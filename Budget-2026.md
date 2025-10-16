@@ -14,9 +14,9 @@ une liste d’investissement possible, ou prévision avec des montants et les d�
 
 ## modalités
 
-1-sauf exception, les achat doit être justifié par une facture, qu’il faut transmettre par mail au trésorier.
-2-essayer de limiter le nombre de personne réalisant des achats. 
-3-pour les montants faibles, on peut imaginer ne pas avoir une autorisation du bureau… mais les limites sont difficiles à définir.
+1. sauf exception, les achat doit être justifié par une facture, qu’il faut transmettre par mail au trésorier.
+1. essayer de limiter le nombre de personne réalisant des achats. 
+1. pour les montants faibles, on peut imaginer ne pas avoir une autorisation du bureau… mais les limites sont difficiles à définir.
 
 # Orientations
 
