@@ -24,7 +24,10 @@ une liste d’investissement possible, ou prévision avec des montants et les d�
 
 ## orientations nouvelles
 
-thématiques nouvelles : comment mettre en œuvre un wiki de la réparation sous docu wiki comme le RCP5 ou le RC de Gif
+thématiques nouvelles : comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.dokuwiki.org/fr:dokuwiki) comme le RCP5 ou le RC de Gif
+
+<img width="702" height="164" alt="image" src="https://github.com/user-attachments/assets/f86871a6-5a1a-4b55-b185-9934e2fdd07a" />
+
 
 ## orientations 2024
 
