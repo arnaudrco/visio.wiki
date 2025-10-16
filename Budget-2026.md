@@ -41,10 +41,9 @@ A lire dans les CR des années précédentes [ici](https://github.com/arnaudrco/
 
 <img width="700" height="227" alt="image" src="https://github.com/user-attachments/assets/3c69e5e7-194c-48c9-a224-c4802452c893" />
 
-##  [développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements) futurs
+##  [développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements) 2025
 
 <img width="417" height="232" alt="image" src="https://github.com/user-attachments/assets/63eff34e-d85b-40f2-9fed-1431eaf3a692" />
-
 
 
 [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
