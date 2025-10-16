@@ -32,6 +32,8 @@ thématiques nouvelles : comment mettre en œuvre un wiki de la réparation sous
 
 ### [animations 2026](https://github.com/arnaudrco/visio/wiki/Animations-2026) 
 
+<img width="730" height="226" alt="image" src="https://github.com/user-attachments/assets/36f9c6ee-a364-4269-9e41-d6c10cae75d9" />
+
 SIOM , éco délégués , Centrale, vélo 
 ## orientations 2024
 
