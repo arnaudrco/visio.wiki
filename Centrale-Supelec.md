@@ -2,6 +2,9 @@
 
 # Repair café et animation Centrale Supelec
 
+<img width="1168" height="546" alt="image" src="https://github.com/user-attachments/assets/8bcd49cc-4cc1-4a50-b832-0e41e967c768" />
+
+
 ## animations 
 
 Événements organisés CentraleSupélec
