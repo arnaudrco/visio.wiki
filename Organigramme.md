@@ -83,9 +83,7 @@ Le Repair Café Orsay n'a pas à connaître ces modalités et décline toute res
 
 Trombinoscope disponible [ici](https://github.com/arnaudrco/visio/blob/main/trombinoscopeRCO2023.pdf) Attestation de déclaration 2020 au JO [ici](https://github.com/arnaudrco/visio/blob/main/Attestation%20d%C3%A9claration%20JO.pdf)
 
-AG 2025 https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20OdJ.pdf
 
-https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20CR.pdf
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/0da297f5-1c2a-4f9b-8c1f-0bb1270f70bd)
 
@@ -112,6 +110,10 @@ Communication
 Voir les développements [Repair Café d'Orsay](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 
 # Organigramme et structure 
+
+AG 2025 https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20OdJ.pdf
+
+https://github.com/arnaudrco/visio/blob/main/AGO%202025-06-17%20CR.pdf
 
 CR de [AG2024](https://github.com/arnaudrco/visio/blob/main/AG%202024%20CR.docx) Invitation AG [AG2024](https://github.com/arnaudrco/visio/blob/main/convocation%20AG%202024.docx)
 
