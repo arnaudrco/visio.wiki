@@ -22,6 +22,10 @@ une liste d’investissement possible, ou prévision avec des montants et les d�
 
 # Orientations
 
+## orientations nouvelles
+
+thématiques nouvelles : comment mettre en œuvre un wiki de la réparation sous docu wiki comme le RCP5 ou le RC de Gif
+
 ## orientations 2024
 
 A lire dans les CR des années précédentes [ici](https://github.com/arnaudrco/visio/wiki/Organigramme)
