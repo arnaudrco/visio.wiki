@@ -9,3 +9,34 @@ Le bureau prépare un budget 2026.
 * ce que l'on ne veut pas faire comme les t-shirts fast fashion. 
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
+
+# Orientations
+
+## orientations 2024
+
+<img width="700" height="227" alt="image" src="https://github.com/user-attachments/assets/3c69e5e7-194c-48c9-a224-c4802452c893" />
+
+##  [développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements) futurs
+
+<img width="417" height="232" alt="image" src="https://github.com/user-attachments/assets/63eff34e-d85b-40f2-9fed-1431eaf3a692" />
+
+## CR des années précédentes [ICI](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+[Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+
+
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
