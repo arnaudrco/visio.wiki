@@ -11,7 +11,9 @@ wiki de la réparation à partir de Docu wiki
 <img width="934" height="670" alt="image" src="https://github.com/user-attachments/assets/ce3eb698-ca76-4a45-932a-783514b19e27" />
 
 
-## éditeur wikipédia
+## éditeur Docuwiki
+
+Docuwiki est utilisé par wikipédia
 
 <img width="228" height="429" alt="image" src="https://github.com/user-attachments/assets/6a2f8c44-556c-4b32-9d73-143ee40cd0fb" />
 
