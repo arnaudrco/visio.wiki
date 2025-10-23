@@ -222,6 +222,12 @@ intelligence-artificielle [ici](https://github.com/anumby-source/developpement-v
 
 ## économie
 
+### Timothée Parrique
+
+la [décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance) : ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
+
+### Séries
+
 "Économie et environnement sont les deux faces d'une même médaille"
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/ad36e17e-24c5-4ae2-91b4-d074db895c75)
