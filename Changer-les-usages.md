@@ -2,6 +2,10 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# [Décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
+
+En 2024 nous avions des étudiants de Paris Saclay bénévoles ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
+
 # Changer en réparant
 
 [Actions Ecodélégués Orsay](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) Qui souhaite apporter des idées ? Corinne fait déjà des animations couture. Gilles a présenté nos réparations. Yannick a installé des pièges pour frelons asiatiques
