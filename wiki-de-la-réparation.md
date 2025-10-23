@@ -8,7 +8,14 @@ wiki de la réparation à partir de Docu wiki
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
+### table des matières
+
 <img width="170" height="344" alt="image" src="https://github.com/user-attachments/assets/927bba08-08c3-44c7-9754-528a4217603d" />
+
+### impact 
+
+<img width="869" height="342" alt="image" src="https://github.com/user-attachments/assets/d2411c79-27db-4f37-b409-da2c305e0f1c" />
+
 
 poly en cours d'écriture pour un enseignement "Tech Repair" à la fac 
 
