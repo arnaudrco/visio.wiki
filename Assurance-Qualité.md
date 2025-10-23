@@ -2,7 +2,7 @@
 
 # Mesure sur micro onde
 
-Qui veut essayer ? Testeur de fuite pour micro onde ou autre appareil WIFI aux Muses
+Qui veut essayer ? Le constructeur précise qu'un micro onde doit rester à moins de 5 mW/cm2 de radiation. Un appareil ancien ou avec une charnière abîmée peut présenter des risques. Testeur de fuite pour micro onde ou autres appareils aux Muses
 
 <img width="635" height="716" alt="image" src="https://github.com/user-attachments/assets/7b0a3a82-f607-43e9-ab29-2bc0a4f24bd1" />
 
