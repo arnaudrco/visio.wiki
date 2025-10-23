@@ -64,12 +64,33 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
 * [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
 * [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
+* [cours-d'électricité](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
+* [Apprentissage-manuel](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+* [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+* [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+* [Atelier-numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+* [Atelier-soudure---brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+* [Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+* [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+* [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
+* [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
+* [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
+* [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 
 ## Réalisations d'appareils
 
 * [Vélo-générateur-électrique](https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique)
 * [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
 * [Musique](https://github.com/anumby-source/jouets/wiki/Musique)
+* [BBQ](https://github.com/arnaudrco/exemples/wiki/BBQ)
+* [Caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on)
+* [Chargeur-de-piles-jetables](https://github.com/arnaudrco/exemples/wiki/Chargeur-de-piles-jetables)
+* [Eolienne](https://github.com/arnaudrco/exemples/wiki/Eolienne)
+* [Jeux-de-simulation](https://github.com/arnaudrco/exemples/wiki/Jeux-de-simulation)
+* [Jouets-amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
+* [Jouets-à-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+
 
 ## Composants
 
