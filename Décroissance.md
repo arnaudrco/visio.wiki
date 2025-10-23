@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# ne faites plus d'études
+
+C'était une question sur les bifurqueurs au début
+
+<img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
+
+
 # conférence Timothée Parrique
 
 <img width="310" height="416" alt="image" src="https://github.com/user-attachments/assets/5c26e819-a4b7-4709-8b71-6516ee5832bd" />
@@ -44,7 +51,11 @@ Face à la crise écologique, nous avons besoin d’une planification sophistiqu
 
 ## justice sociale
 
-## souci de bien être
+## souci de bien-être
+
+Extrait de la réponse de TB "Soyons lucides : la situation actuelle étant écologiquement intenable, les renoncements sont inévitables. Le véritable choix est le suivant. Préférons-nous une décroissance choisie et maîtrisée aujourd’hui ou bien un effondrement subi et inéquitable demain ? La minorité possédante qui s’enrichit de la dégradation du vivant ne sera jamais prête pour cette transition. Par contre, ceux qui cumulent les nuisances sans jamais avoir vu les bénéfices de cette fameuse "croissance" sont déjà prêts depuis longtemps.
+Pour qu’elle soit acceptable, cette transition doit se faire à plusieurs vitesses : une sobriété importante pour les gros pollueurs, un effort moindre pour les classes moyennes, et la possibilité d’avoir accès à plus de ressources pour les plus pauvres. Fini les taxes régressives et la politique des petits gestes, il va falloir éradiquer la richesse extrême et l’hubris environnemental qu’elle permet. Pour vivre mieux avec moins, partageons davantage. À l’opposé de la mentalité acquisitive qui pousse les individus à accumuler les uns contre les autres, il va nous falloir inventer une culture de l’abondance conviviale. Fini la publicité à outrance, l’obsolescence programmée, et la commercialisation de nos infrastructures vitales ; au lieu de trimer pour protéger le pouvoir d’achat, tâchons de limiter le pouvoir de vente. Organisons une économie du bien-être centrée sur les besoins et non plus sur les profits. Cette utopie concrète de la post-croissance et du post-capitalisme est une invitation à inventer ensemble un nouveau récit de civilisation joyeuse en harmonie avec le vivant."
+
 
 
 
