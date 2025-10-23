@@ -14,9 +14,6 @@ ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
 
 ## ne faites plus d'études
 
-<img width="868" height="218" alt="image" src="https://github.com/user-attachments/assets/1163d6a8-59b2-4304-af78-71fe58817ae6" />
-
-
 C'était une question sur les bifurqueurs au début
 
 <img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
