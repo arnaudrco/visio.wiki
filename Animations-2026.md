@@ -16,7 +16,32 @@ Calendrier à définir avec Orsay ; les vélos passent devant les machines à ca
 
 [Réparation de vélos](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 
+## quinzaine de la mobilité douce
 
+Anne Pruvost, du Collège Alain Fournier - référente DD  et prof. 
+
+les établissements scolaires d'Orsay participent à la semaine -quinzaine de la mobilité douce. 
+
+atelier de réglage et réparation vélo au collège
+
+un prof du collège va organiser un atelier de réparation de vélo  sur le temps du midi. 
+Je ne sais pas si ça vous intéresserait d'y participer. V
+L'idée de mon collège- féru de vélo- c'est de leur montrer avec des réglages et réparations de bases à partir de nos vélos. 
+Certains élèves apporteront peut-être leurs propres vélos à réparer. 
+Comme c'est une première fois, nous ne savons pas encore quelle va être l'affluence ni la participation des élèves. 
+On aimerait filmer pour faire un TUTO de réparation vélo 
+
+A minima, j'aimerais bien leur faire passer à cette occasion un flyer ou une pub 
+sur les activités du Repair Café et sur MDB. 
+
+    Une ou plusieurs RENCONTRE - INTERVENTION en classe  
+
+Le prof de techno des 6ème va aussi travailler sur le fonctionnement des vélos. 
+Si l'un d'entre vous a envie d'intervenir en classe de technologie auprès des élèves, c'est aussi possible. 
+
+Le format serait celui que vous préférez : 
+-Vous pourriez présenter ce que vous faites, comment vous vous organisez, pourquoi vous le faites - type rencontre élèves - adulte. C'est toujours enrichissant pour eux de voir comment les adultes se mobilisent. 
+-Vous pouvez aussi présenter des choses concrètes sur les vélos (gravage, réglages, réparations)/ 
 
 # Impression 3D samedi après midi
 
