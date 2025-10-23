@@ -16,7 +16,7 @@ wiki de la réparation à partir de Docu wiki
 
 <img width="869" height="342" alt="image" src="https://github.com/user-attachments/assets/d2411c79-27db-4f37-b409-da2c305e0f1c" />
 
-## chapitre 2
+###  chapitre 2
 
 <img width="426" height="229" alt="image" src="https://github.com/user-attachments/assets/97314f92-a53c-4959-8b1a-cffb00e6cc66" />
 
