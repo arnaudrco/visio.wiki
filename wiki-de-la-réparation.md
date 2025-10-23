@@ -58,6 +58,7 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture)
 * [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 * [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+* [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
 
 ## Méthodes 
 
@@ -90,6 +91,8 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Jeux-de-simulation](https://github.com/arnaudrco/exemples/wiki/Jeux-de-simulation)
 * [Jouets-amusants](https://github.com/arnaudrco/exemples/wiki/Jouets-amusants)
 * [Jouets-à-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
+* [Ruche-connectée](https://github.com/arnaudrco/exemples/wiki/Ruche-connect%C3%A9e)
 
 
 ## Composants
@@ -100,7 +103,7 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Afficheur-LVGL](https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL)
 * [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 * [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-* [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+* [Controleur](https://github.com/anumby-source/raspberry-pico/wiki)
 
 
 ## autres projets
