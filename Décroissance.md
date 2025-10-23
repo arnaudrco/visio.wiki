@@ -42,7 +42,7 @@ Face à la crise écologique, nous avons besoin d’une planification sophistiqu
 
 ## réduction de l'empreinte
 
-## une société juste
+## justice sociale
 
 ## souci de bien être
 
