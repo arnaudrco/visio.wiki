@@ -6,9 +6,32 @@ wiki de la réparation à partir de Docu wiki
 
 # Arborescence
 
-## 
+## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
-<img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/b6dc288b-dfb2-4904-aee7-bae4f9d8e64a" />
+
+poly en cours d'écriture pour un enseignement "Tech Repair" à la fac 
+
+<img width="897" height="436" alt="image" src="https://github.com/user-attachments/assets/437b3f6f-1312-4876-875e-c185d6901843" />
+
+Table des mati`eres
+1 Culture de la r´eparation 2
+1.1 Impact des appareils sur les ressources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.2 Impact d’´el`eves-ing´enieurs et ing´enieures . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.3 Ressources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+2 Ph´enom`enes physiques principaux 7
+2.1 Chaleur et temp´erature . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2 Tension et intensit´e . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2.1 Tension (ou diff´erence de potentiel) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2.2 Intensit´e (ou courant) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2.3 Source et circuit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2.4 Analogie tension - altitude . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2.5 Analogie chˆateau d’eau, robinet . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2.6 Analogie circuit de chauffage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2.7 Analogie train ´electrique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.2.8 Radiateurs et branchements dans un circuit d’eau . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.3 Puissance ´electrique . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+2.4 Magn´etisme . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+2.5 Effet Joule . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 
 ## [rcp5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
