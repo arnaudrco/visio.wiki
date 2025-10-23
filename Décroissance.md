@@ -8,7 +8,11 @@
 
 <img width="568" height="591" alt="image" src="https://github.com/user-attachments/assets/c8df7c60-07c1-4a9c-b917-35a07f1a22b6" />
 
+A lire "La Théorie du Donut définit l’espace sûr à atteindre. Elle démontre également les zones rouges de l’économie actuelle, que ce soit à l’intérieur du donut – les besoins essentiels qui ne sont pas encore assurés pour l’ensemble de l’humanité – et à l’extérieur – les équilibres planétaires déjà mis sous pression".
 
+<img width="540" height="480" alt="image" src="https://github.com/user-attachments/assets/1602bfac-a703-42a1-be0f-9a0806f6926b" />
+
+La théorie du Donut : une nouvelle économie est possible !
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
