@@ -19,6 +19,8 @@ A lire "La Théorie du Donut définit l’espace sûr à atteindre. Elle démont
 
 La théorie du Donut : une nouvelle économie est possible !
 
+[Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
+
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
