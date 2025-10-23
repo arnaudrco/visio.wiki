@@ -59,20 +59,31 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 * [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 
-Méthodes 
+## Méthodes 
 
 * [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
 * [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
 * [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
 
+## Réalisations d'appareils
+
+* [Vélo-générateur-électrique](https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique)
+* [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
+* [Musique](https://github.com/anumby-source/jouets/wiki/Musique)
+
+## Composants
+
+* [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+* [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+* [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+* [Afficheur-LVGL](https://github.com/anumby-source/developpement-voiture/wiki/Afficheur-LVGL)
+* [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+* [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+* [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
 
 
-1. [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
-1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
-1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
-1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+## autres projets
+
 1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
