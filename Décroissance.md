@@ -29,6 +29,23 @@ A lire dans [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT#r%C3%A9f%C3%
 
 Le livre de [Parrique](https://www.melchior.fr/sites/melchior/files/fichiers/Livre%20PARRIQUE.pdf) relate un triple défi : comprendre en quoi le modèle économique de la croissance est une impasse (le rejet) ; dessiner les contours d’une économie de la post-croissance (le projet) ; et concevoir la décroissance comme une transition pour y parvenir (le trajet). Au fil des chapitres, une idée simple mais forte est défendue : la croissance capitaliste est devenue un problème existentiel. La survie de l’humanité dépend de notre capacité à changer de modèle économique.
 
+5 thèmes abordés : 
+
+<img width="900" height="600" alt="image" src="https://github.com/user-attachments/assets/fdad5275-981f-4313-bbae-ac7a3d8771b6" />
+
+
+## décroissance de la production/consommation
+
+## planification démocratique
+
+Face à la crise écologique, nous avons besoin d’une planification sophistiquée qui nous permette de faire fonctionner l’économie sous contraintes biophysiques. Impossible de faire cela efficacement sans muscler notre démocratie économique : transformer les entreprises hiérarchiques en coopératives, décentraliser certains outils de gouvernance à l’échelle municipale, organiser des conventions citoyennes et des conventions d’entreprise, encourager la création de communs locaux pour organiser la gestion de ressources partagées, etc. Donner plus de pouvoir d’agir aux usagers voudra nécessairement dire limiter le pouvoir des actionnaires et des propriétaires. La révolution n’est pas que conceptuelle, elle est aussi politique, et le premier chantier de toute transition socio-écologique doit être la réduction systémique des inégalités, une condition sine qua non pour que l’on puisse tous vivre décemment sans dépasser nos limites écologiques. 
+
+## réduction de l'empreinte
+
+## une société juste
+
+## souci de bien être
+
 
 
 
