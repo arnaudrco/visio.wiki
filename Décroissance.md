@@ -30,7 +30,7 @@ La réponse sur les bifurqueurs : le système a une capacité socialisante énor
 
 la décroissance par le travail : moins d'heures travaillées cela fait plus d'heures pour les associations
 
-la taxe carbone ne marche pas ; tout ne passe pas par les taxes : faut-il donner un pris pour chaque panda tué ? Il faut mieux passer par l'utilisation du droit
+la taxe carbone ne marche pas ; tout ne passe pas par les taxes : faut-il donner un prix pour chaque panda tué ? Il faut mieux passer par l'utilisation du droit
 
 [ liste des réponses à terminer ]
 
