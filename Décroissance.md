@@ -20,6 +20,7 @@ Les etudes tuent elles la creativité ?
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/36836b7e-9ae4-4ecd-a5fc-37615f704de8" />
 
+La réponse sur les bifurqueurs : le système a une capacité socialisante énorme. Je ne suis pas sur d'avoir gagné avec mes longues études.  Son conseil aux étudiants : il faut suivre son instinct ! garder son esprit critique et avoir une pensée utopique
 
 ##  le [donut](https://www.oxfamfrance.org/actualite/la-theorie-du-donut-une-nouvelle-economie-est-possible/)
 
