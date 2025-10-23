@@ -20,9 +20,11 @@ wiki de la réparation à partir de Docu wiki
 
 <img width="426" height="229" alt="image" src="https://github.com/user-attachments/assets/97314f92-a53c-4959-8b1a-cffb00e6cc66" />
 
-Pour la partie résistance chauffante
+###  chapitre 7
 
 <img width="897" height="436" alt="image" src="https://github.com/user-attachments/assets/437b3f6f-1312-4876-875e-c185d6901843" />
+
+Lire aussi la partie [résistance chauffante](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante) traitée à Orsay
 
 poly en cours d'écriture pour un enseignement "Tech Repair" à la fac de Cyprien
 
