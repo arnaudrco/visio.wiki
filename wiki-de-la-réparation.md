@@ -3,6 +3,29 @@
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
+# Fiches 
+
+[Fiches-de-réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
+[Plaque-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
+[Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9)
+[Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
+[Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
+[batterie-plomb](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
+[Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
+[Telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
+[Tour et portable PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
+[Télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
+[Télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
+[Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture)
+[Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
+[électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
+
+Méthodes 
+
+[réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
+[Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
+[Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
+
 
 # Arborescence
 
