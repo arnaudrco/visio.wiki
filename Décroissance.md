@@ -19,6 +19,13 @@ A lire "La Théorie du Donut définit l’espace sûr à atteindre. Elle démont
 
 La théorie du Donut : une nouvelle économie est possible !
 
+### travaux du GIEC
+
+"Avoid, Shift, Improve"
+
+A lire dans [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT#r%C3%A9f%C3%A9rences)
+
+
 [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
