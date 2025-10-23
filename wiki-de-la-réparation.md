@@ -12,19 +12,19 @@ wiki de la réparation à partir de Docu wiki
 
 <img width="170" height="344" alt="image" src="https://github.com/user-attachments/assets/927bba08-08c3-44c7-9754-528a4217603d" />
 
-### impact 
+### chapitre 1 
 
 <img width="869" height="342" alt="image" src="https://github.com/user-attachments/assets/d2411c79-27db-4f37-b409-da2c305e0f1c" />
 
+## chapitre 2
 
-poly en cours d'écriture pour un enseignement "Tech Repair" à la fac 
-
-<img width="536" height="505" alt="image" src="https://github.com/user-attachments/assets/60f62726-fe60-4897-bba2-85782f5788a8" />
+<img width="426" height="229" alt="image" src="https://github.com/user-attachments/assets/97314f92-a53c-4959-8b1a-cffb00e6cc66" />
 
 Pour la partie résistance chauffante
 
 <img width="897" height="436" alt="image" src="https://github.com/user-attachments/assets/437b3f6f-1312-4876-875e-c185d6901843" />
 
+poly en cours d'écriture pour un enseignement "Tech Repair" à la fac de Cyprien
 
 ## [rcp5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
