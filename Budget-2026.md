@@ -24,7 +24,7 @@ une liste d’investissement possible, ou prévision avec des montants et les d�
 
 ## orientations nouvelles
 
-### wiki de la réparation
+### [wiki de la réparation](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration)
 
 thématiques nouvelles : comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.dokuwiki.org/fr:dokuwiki) comme le RCP5 ou le RC de Gif. ce wiki sera doté d'un moteur de recherche sur toutes les [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration) 
 
