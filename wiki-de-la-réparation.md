@@ -59,6 +59,7 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
 * [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 * [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
+* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 
 ## Méthodes 
 
