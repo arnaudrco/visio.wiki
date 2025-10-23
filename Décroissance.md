@@ -25,8 +25,14 @@ La théorie du Donut : une nouvelle économie est possible !
 
 A lire dans [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT#r%C3%A9f%C3%A9rences)
 
+# [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
-[Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
+Le livre de [Parrique](https://www.melchior.fr/sites/melchior/files/fichiers/Livre%20PARRIQUE.pdf) relate un triple défi : comprendre en quoi le modèle économique de la croissance est une impasse (le rejet) ; dessiner les contours d’une économie de la post-croissance (le projet) ; et concevoir la décroissance comme une transition pour y parvenir (le trajet). Au fil des chapitres, une idée simple mais forte est défendue : la croissance capitaliste est devenue un problème existentiel. La survie de l’humanité dépend de notre capacité à changer de modèle économique.
+
+
+
+
+
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
