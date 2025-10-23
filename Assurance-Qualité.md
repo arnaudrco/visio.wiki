@@ -6,6 +6,7 @@ Qui veut essayer ? Le constructeur précise qu'un micro onde doit rester à moin
 
 <img width="635" height="716" alt="image" src="https://github.com/user-attachments/assets/7b0a3a82-f607-43e9-ab29-2bc0a4f24bd1" />
 
+# Méthode proposée
 
 Les objets sortants du RCO avec un statut "réparé" nous laisse penser que le travail est fini.
 Malheureusement certains tombent en panne très peu de temps après leur sortie.
