@@ -14,6 +14,9 @@ ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
 
 ## ne faites plus d'études
 
+<img width="868" height="218" alt="image" src="https://github.com/user-attachments/assets/1163d6a8-59b2-4304-af78-71fe58817ae6" />
+
+
 C'était une question sur les bifurqueurs au début
 
 <img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
@@ -23,6 +26,16 @@ Les etudes tuent elles la creativité ?
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/36836b7e-9ae4-4ecd-a5fc-37615f704de8" />
 
 La réponse sur les bifurqueurs : le système a une capacité socialisante énorme. Je ne suis pas sur d'avoir gagné avec mes longues études.  Son conseil aux étudiants : il faut suivre son instinct ! garder son esprit critique et avoir une pensée utopique
+
+On peut apprendre par l'expérience ( démarche inductive ). Mais on perd un temps fou. Et on peut faire d'énormes erreurs. 
+
+(hors présentation ) : Les démarches “déductive” et “inductive” sont deux approches pédagogiques courantes. Dans la démarche déductive, l’enseignant présente d’abord les concepts généraux, puis les applique à des exemples spécifiques. À l’inverse, dans la démarche inductive, l’enseignant expose d’abord des exemples concrets, puis guide les apprenants vers les conclusions générales, qu’il structure ensuite
+
+la décroissance par le travail : moins d'heures travaillées cela fait plus d'heures pour les associations
+
+la taxe carbone ne marche pas ; tout ne passe pas par les taxes : faut-il donner un pris pour chaque panda tué ? Il faut mieux passer par l'utilisation du droit
+
+[ liste des réponses à terminer ]
 
 ##  le [donut](https://www.oxfamfrance.org/actualite/la-theorie-du-donut-une-nouvelle-economie-est-possible/)
 
