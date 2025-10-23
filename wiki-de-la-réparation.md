@@ -6,6 +6,11 @@ wiki de la réparation à partir de Docu wiki
 
 # Arborescence
 
+## 
+
+<img width="496" height="397" alt="image" src="https://github.com/user-attachments/assets/b6dc288b-dfb2-4904-aee7-bae4f9d8e64a" />
+
+
 ## [rcp5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
 <img width="934" height="670" alt="image" src="https://github.com/user-attachments/assets/ce3eb698-ca76-4a45-932a-783514b19e27" />
