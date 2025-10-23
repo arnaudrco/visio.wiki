@@ -1,10 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
-# ne faites plus d'études
-
-C'était une question sur les bifurqueurs au début
-
-<img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
 
 
 # conférence Timothée Parrique
@@ -15,8 +10,18 @@ ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/18a7b83f-0d37-4c24-aeef-895b00fde32b" />
 
+## ne faites plus d'études
 
-# le [donut](https://www.oxfamfrance.org/actualite/la-theorie-du-donut-une-nouvelle-economie-est-possible/)
+C'était une question sur les bifurqueurs au début
+
+<img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
+
+Les etudes tuent elles la creativité ? 
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/36836b7e-9ae4-4ecd-a5fc-37615f704de8" />
+
+
+##  le [donut](https://www.oxfamfrance.org/actualite/la-theorie-du-donut-une-nouvelle-economie-est-possible/)
 
 <img width="568" height="591" alt="image" src="https://github.com/user-attachments/assets/c8df7c60-07c1-4a9c-b917-35a07f1a22b6" />
 
