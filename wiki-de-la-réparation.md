@@ -94,6 +94,10 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Jouets-à-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [Escape-Game](https://github.com/arnaudrco/exemples/wiki/Escape-Game)
 * [Ruche-connectée](https://github.com/arnaudrco/exemples/wiki/Ruche-connect%C3%A9e)
+* [ Robot Service Jeunesse 2023](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki)
+* [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
+* [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
+* [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 
 
 ## Composants
