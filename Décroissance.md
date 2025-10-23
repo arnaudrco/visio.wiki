@@ -4,6 +4,8 @@
 
 # conférence Timothée Parrique
 
+L'acceptation de la décroissance a fait l'objet de peu de questions. C'est un des 5 thèmes de sa démarche (voir plus loin hors conférence). J'ai apprécié la modestie et le sens de l'humour qui a reconnu que l'effet sur le sexisme ou le racisme n'était pas dans son champ de recherche. L'amphi de plus de 600 places était rempli d'étudiants 😀
+
 <img width="310" height="416" alt="image" src="https://github.com/user-attachments/assets/5c26e819-a4b7-4709-8b71-6516ee5832bd" />
 
 ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
