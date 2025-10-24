@@ -79,6 +79,8 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
 * [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 * [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+* [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
+* [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
 ## Réalisations d'appareils
 
