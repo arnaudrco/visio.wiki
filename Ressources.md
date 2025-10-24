@@ -40,7 +40,7 @@ Nous avons aussi un wiki avec des pages [électroménager](https://github.com/ar
 
 Vous en connaissez d’autres ? N’hésitez-pas à nous le faire savoir…
 
-# Resssource aux Muses
+# Ressources aux Muses
 
-Placard
+[Placard](https://github.com/arnaudrco/visio/wiki/Placards)
 
