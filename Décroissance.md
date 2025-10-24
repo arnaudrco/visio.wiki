@@ -96,7 +96,27 @@ sont « chaotiques » -sensibles aux conditions initiales-. Cette sensibilité
 est un motif substantiel d’invalidité des modèles déterministes de
 prédiction dont il est de surcroît impossible de quantifier la probabilité."
 
+# Bruno Latour [Où atterrir, comment s’orienter en politique ?](https://www.editionsladecouverte.fr/ou_atterrir_-9782707197009)
 
+<img width="455" height="635" alt="image" src="https://github.com/user-attachments/assets/dfe700af-f103-4533-a621-5844c127669a" />
+
+
+«Voilà, vous avez atterri, vous vous êtes crachés,
+vous vous extrayez de Ground Zéro, vous avancez
+masqués, c’est à peine si on entend votre voix: comme
+celle de Gregor, comme la mienne, c’est une sorte
+de Borborygme. «Où suis-je? Que faire? Aller droit
+comme le conseillait Descartes à ceux qui sont perdus
+dans la forêt? Mais non, vous devez vous disperser
+au maximum, en éventail, pour explorer toutes les
+capacités de survie, pour conspirer, autant que
+possible, avec les puissances d’agir qui ont rendu
+habitables les lieux où vous avez atterri. Sous la
+voûte du ciel, redevenue pesante, d’autres humains
+mêlés à d’autres vivants. Ils s’émancipent enfin. Ils se
+déconfinent. se métamorphosent.»
+Bruno Latour
+Où atterrir, comment s’orienter en politique
 
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
