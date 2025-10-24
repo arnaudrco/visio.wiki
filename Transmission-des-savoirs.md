@@ -152,21 +152,6 @@ Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-p
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e8d52837-173d-4faa-875b-619fd5407d22)
 
-# Tutos
-
-Impossible de trouver ? J'utilise les [tutoriels-de-reparation]( https://www.repaircafe.org/fr/community/tutoriels-de-reparation/) sur internet. Celui du Repair café international est très bien fait : venez réparer et partager au repair café ! 
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/7ab54bcd-8c52-4329-9db7-6c0376061ab7)
-
-je n'ai pas trouvé comment réparer mes alimentations à découpage mais [ifixit](https://fr.ifixit.com/Device/Computer_Hardware) est bien documenté aussi
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/8d912ffd-aa90-4601-92ab-c198ecac566c)
-
-Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/2b010336-c31c-4126-9e7c-b53940dee65d)
-
-
 # Références
 
 A lire dans les rubriques références [alimentations-a-decoupage](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#r%C3%A9f%C3%A9rences)
