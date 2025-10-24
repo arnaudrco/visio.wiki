@@ -77,7 +77,7 @@ Pour qu’elle soit acceptable, cette transition doit se faire à plusieurs vite
 
 # [Le cygne noir](https://share.google/BdYzCDmSfs7xcu6oi)
 
-J'avais beaucoup aimé la fable pédagogique des dindes de thanksgiving
+J'avais beaucoup aimé la fable des dindes de thanksgiving des réunions du groupe ParisTech sur la pédagogie
 
 Extrait "La prolifération des agents artificiels produit en masse les conditions
 de ce que Nassim N. Taleb nomme un « cygne noir » 22, et qu’il
