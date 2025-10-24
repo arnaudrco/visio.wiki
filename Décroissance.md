@@ -119,6 +119,18 @@ déconfinent. se métamorphosent.»
 Bruno Latour
 Où atterrir, comment s’orienter en politique
 
+# Travaux de Schumpeter
+
+[la-destruction-creatrice-joseph-schumpeter](https://partageonsleco.com/2022/11/23/la-destruction-creatrice-joseph-schumpeter-fiche-concept/)
+
+<img width="422" height="303" alt="image" src="https://github.com/user-attachments/assets/bc1236b7-5412-4a14-9418-a4febcf8d6c1" />
+
+# ne-faites-plus-d'etudes
+
+
+
+<img width="252" height="372" alt="image" src="https://github.com/user-attachments/assets/cdbac377-06bd-4037-8642-f656481bc8d4" />
+
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
