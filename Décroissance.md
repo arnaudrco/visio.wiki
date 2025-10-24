@@ -98,6 +98,8 @@ prédiction dont il est de surcroît impossible de quantifier la probabilité."
 
 # [Où atterrir, comment s’orienter en politique ?](https://www.editionsladecouverte.fr/ou_atterrir_-9782707197009)
 
+Image [shepard-fairey-realise-sa-100eme-fresque-mondiale-a-paris](https://itinerrance.fr/actualites/shepard-fairey-realise-sa-100eme-fresque-mondiale-a-paris/)
+
 <img width="455" height="635" alt="image" src="https://github.com/user-attachments/assets/dfe700af-f103-4533-a621-5844c127669a" />
 
 «Voilà, vous avez atterri, vous vous êtes crachés,
