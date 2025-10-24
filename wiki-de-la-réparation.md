@@ -106,7 +106,6 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [Montages en python CROUS](https://github.com/arnaudrco/CROUS-micro-python)
 * [Montages sur esp32-C3](https://github.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf)
 * [Montages lutins pour programmer des jeux sur esp32](https://github.com/arnaudrco/exemples/blob/main/esp-Sprites/read-me-sprites.pdf)
-* [Montages caméleon avec 3 méthodes de colorimétrie](https://github.com/arnaudrco/exemples/blob/main/cameleon/read-me-cameleon.pdf)
 * [Montages voiture pour suivre une ligne blanche](https://github.com/anumby-source/jouets/blob/main/voiture-eclairee/read-me-voiture-eclairee.pdf)
 * [Montages un afficheur à distance avec un vieil écran VGA](https://github.com/anumby-source/jouets/blob/main/affichage-a-distance/read-me-affichage.pdf)
 * [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
