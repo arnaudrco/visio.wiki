@@ -100,7 +100,7 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 * [ Robot Service Jeunesse 2022](https://github.com/anumby-source/RobotServiceJeunesse2022/wiki)
 * [ Robot tournesol Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021)
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
-
+* [Séchoir](https://github.com/arnaudrco/exemples/wiki/S%C3%A9choir)
 
 ## Composants
 
