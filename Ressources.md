@@ -61,3 +61,36 @@ Et sur les ressources de notre site https://www.repaircafe-orsay.org/ressources/
 
 [Placard](https://github.com/arnaudrco/visio/wiki/Placards)
 
+# Livres
+
+
+# Références
+
+A lire dans les rubriques références [alimentations-a-decoupage](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#r%C3%A9f%C3%A9rences)
+
+Lecture chez Eyrolles [source](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
+
+
+
+Réparer soi-même : économique, écologique et valorisant Abondamment illustré et fourmillant de conseils pratiques, cet ouvrage est dédié à la réparation des principaux appareils électroniques : téléviseurs, ordinateurs, consoles de jeux, smartphones, appareils photo, chaînes hi-fi, vidéoprojecteurs, divers appareils électroménagers, outils électroportatifs, luminaires...
+
+Pour chaque type d'appareil, outre un descriptif fonctionnel succinct, nécessaire au réparateur et facile à comprendre, il fournit des méthodes pratiques et des conseils utiles pour diagnostiquer et réparer les pannes les plus fréquentes.
+
+Cette troisième édition a été entièrement revue pour répondre aux demandes des lecteurs. L'ouvrage donne des conseils de savoir-faire (guide de vérification des composants, utilisation des appareils de mesure complexes comme l'oscilloscope...), aide à la prise en compte des évolutions technologiques récentes (alimentations à découpage, rétroéclairage LED des écrans, chargeurs de batteries à contrôleurs BMS...) et traite les nouveaux appareils équipés de circuits électroniques (petit électroménager de cuisine...).
+Il propose également un focus sur les écrans QLED et OLED, encore peu abordés par les réparateurs. Nourri par l'expérience de son auteur, responsable d'un Repair Café, ce livre s'inscrit dans la mouvance du Do It Yourself : réparons pour éviter le gaspillage, épargner la planète et rendre l'utilisateur autonome et responsable !
+
+À qui s'adresse ce livre ?
+• Aux passionnés d'électronique, réparateurs amateurs, bricoleurs...
+• À tous ceux qui souhaitent donner une deuxième vie à leurs appareils électroniques
+
+
+Lire tout le chapitre sur la prévention
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/6307ee40-45ea-44d1-97f6-42667de9fd2e)
+
+Lire tout le chapitre sur la réparation d'un téléviseur
+
+![image](https://github.com/arnaudrco/visio/assets/90700891/1f602ba8-8988-48fe-9e2f-650e74f75502)
+
