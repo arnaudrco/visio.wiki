@@ -152,21 +152,6 @@ Liste pour trouver un Repair Café en Île de France [ici](https://repair-cafe-p
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e8d52837-173d-4faa-875b-619fd5407d22)
 
-# Références
-
-A lire dans les rubriques références [alimentations-a-decoupage](https://github.com/arnaudrco/exemples/wiki/Convertisseur-de-tension-:-doubleur-tripleur-et-buck#r%C3%A9f%C3%A9rences)
-
-Lecture chez Eyrolles [source](https://www.eyrolles.com/Informatique/Livre/reparez-vous-meme-vos-appareils-electroniques-9782212676211/)
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/289b6c67-3daa-49e9-b953-057f95d714e4)
-
-Lire tout le chapitre sur la prévention
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/6307ee40-45ea-44d1-97f6-42667de9fd2e)
-
-Lire tout le chapitre sur la réparation d'un téléviseur
-
-![image](https://github.com/arnaudrco/visio/assets/90700891/1f602ba8-8988-48fe-9e2f-650e74f75502)
 
 # Recherche d'information
 
