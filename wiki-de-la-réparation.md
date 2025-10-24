@@ -116,3 +116,7 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 1. [Zéro déchet](https://github.com/arnaudrco/festisol/wiki/Zero-d%C3%A9chet)
 1. [Derniers projets](https://github.com/arnaudrco/exemples/wiki/Derniers-projets)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+
+# [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
+
+tutos, livres, composants, pièces détachées
