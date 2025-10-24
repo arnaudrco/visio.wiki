@@ -20,7 +20,7 @@ C'était une question sur les bifurqueurs au début
 
 <img width="255" height="374" alt="image" src="https://github.com/user-attachments/assets/26991bf0-2198-46aa-911c-fd0999698788" />
 
- (hors présentation ) Les etudes tuent elles la creativité ? On peut apprendre par l'expérience ( démarche inductive ). Mais on perd un temps fou. Et on peut faire d'énormes erreurs.: Les démarches “déductive” et “inductive” sont deux approches pédagogiques courantes. Dans la démarche déductive, l’enseignant présente d’abord les concepts généraux, puis les applique à des exemples spécifiques. À l’inverse, dans la démarche inductive, l’enseignant expose d’abord des exemples concrets, puis guide les apprenants vers les conclusions générales, qu’il structure ensuite
+ (hors présentation ) [Le cygne noir](https://share.google/BdYzCDmSfs7xcu6oi) Les etudes tuent elles la creativité ? On peut apprendre par l'expérience ( démarche inductive ). Mais on perd un temps fou. Et on peut faire d'énormes erreurs.: Les démarches “déductive” et “inductive” sont deux approches pédagogiques courantes. Dans la démarche déductive, l’enseignant présente d’abord les concepts généraux, puis les applique à des exemples spécifiques. À l’inverse, dans la démarche inductive, l’enseignant expose d’abord des exemples concrets, puis guide les apprenants vers les conclusions générales, qu’il structure ensuite
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/36836b7e-9ae4-4ecd-a5fc-37615f704de8" />
 
@@ -75,7 +75,26 @@ Extrait de la réponse de TB "Soyons lucides : la situation actuelle étant éco
 Pour qu’elle soit acceptable, cette transition doit se faire à plusieurs vitesses : une sobriété importante pour les gros pollueurs, un effort moindre pour les classes moyennes, et la possibilité d’avoir accès à plus de ressources pour les plus pauvres. Fini les taxes régressives et la politique des petits gestes, il va falloir éradiquer la richesse extrême et l’hubris environnemental qu’elle permet. Pour vivre mieux avec moins, partageons davantage. À l’opposé de la mentalité acquisitive qui pousse les individus à accumuler les uns contre les autres, il va nous falloir inventer une culture de l’abondance conviviale. Fini la publicité à outrance, l’obsolescence programmée, et la commercialisation de nos infrastructures vitales ; au lieu de trimer pour protéger le pouvoir d’achat, tâchons de limiter le pouvoir de vente. Organisons une économie du bien-être centrée sur les besoins et non plus sur les profits. Cette utopie concrète de la post-croissance et du post-capitalisme est une invitation à inventer ensemble un nouveau récit de civilisation joyeuse en harmonie avec le vivant."
 
 
+# [Le cygne noir](https://share.google/BdYzCDmSfs7xcu6oi)
 
+J'avais beaucoup aimé la fable pédagogique des dindes de thanksgiving
+
+Extrait "La prolifération des agents artificiels produit en masse les conditions
+de ce que Nassim N. Taleb nomme un « cygne noir » 22, et qu’il
+décrit aussi à l’aide d’une dinde de Thanksgiving: engraissée sans
+cesse, la dinde grossit et voit l’avenir avec optimisme. Ses prévisions
+enthousiastes se vérifient jour après jour, pendant 999 jours. Confirmée
+par la récurrence et la régularité, la validité prédictive de son modèle
+ne fait que se renforcer. Malheureusement, le 1000e jour, ses prévisions
+s’effondrent alors qu’elle se retrouve cuisinée sur la table d’une petite
+famille. Il ne lui manquait qu’une toute petite information, dont elle
+n’avait jamais eu besoin jusqu’alors pour prospérer, mais avoir ou
+non cette information minoritaire pouvait changer radicalement son
+modèle de prévision. Le propre de ce type de phénomène de rupture,
+nous dit Taleb, c’est qu’il est insolvable dans l’expertise, car ses causes
+sont « chaotiques » -sensibles aux conditions initiales-. Cette sensibilité
+est un motif substantiel d’invalidité des modèles déterministes de
+prédiction dont il est de surcroît impossible de quantifier la probabilité."
 
 
 
