@@ -96,10 +96,9 @@ sont « chaotiques » -sensibles aux conditions initiales-. Cette sensibilité
 est un motif substantiel d’invalidité des modèles déterministes de
 prédiction dont il est de surcroît impossible de quantifier la probabilité."
 
-# Bruno Latour [Où atterrir, comment s’orienter en politique ?](https://www.editionsladecouverte.fr/ou_atterrir_-9782707197009)
+# [Où atterrir, comment s’orienter en politique ?](https://www.editionsladecouverte.fr/ou_atterrir_-9782707197009)
 
 <img width="455" height="635" alt="image" src="https://github.com/user-attachments/assets/dfe700af-f103-4533-a621-5844c127669a" />
-
 
 «Voilà, vous avez atterri, vous vous êtes crachés,
 vous vous extrayez de Ground Zéro, vous avancez
