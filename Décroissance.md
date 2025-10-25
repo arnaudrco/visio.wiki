@@ -4,6 +4,8 @@ En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair ca
 
 # conférence Timothée Parrique
 
+[video](https://www.youtube.com/watch?v=aueFnSCKPEw)
+
 L'acceptation de la décroissance a fait l'objet de peu de questions. C'est un des 5 thèmes de sa démarche (voir plus loin hors conférence). J'ai apprécié la modestie et le sens de l'humour : TP a reconnu sur une question d'étudiante que l'effet sur le sexisme ou le racisme n'était pas dans son champ de recherche, mais qu'il avait mis des chaussettes roses assorties aux fauteuils ! L'amphi de plus de 600 places était rempli d'étudiants 😀
 
 <img width="310" height="416" alt="image" src="https://github.com/user-attachments/assets/5c26e819-a4b7-4709-8b71-6516ee5832bd" />
@@ -27,6 +29,7 @@ C'était une question sur les bifurqueurs au début
 La réponse sur les bifurqueurs : le système a une capacité socialisante énorme. Je ne suis pas sur d'avoir gagné avec mes longues études.  Son conseil aux étudiants : il faut suivre son instinct ! garder son esprit critique et avoir une pensée utopique
 
 
+<img width="1230" height="712" alt="image" src="https://github.com/user-attachments/assets/7266ea9f-98c6-4dbd-abd0-ce3ad0694be4" />
 
 la décroissance par le travail : moins d'heures travaillées cela fait plus d'heures pour les associations
 
@@ -128,6 +131,8 @@ Où atterrir, comment s’orienter en politique
 # décroissance et innovation
 
 C'était une des questions posées. A juste titre. J'ai trouvé des réponses
+
+innovation sociale : prenez l'exemple des restos du cœur : non visible en gain économique actuel , un véritable gain au niveau social
 
 Peut-on concilier décroissance et progrès technologique ?
 
