@@ -4,7 +4,7 @@ En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair ca
 
 # Sobriété et frugalité
 
-
+Voulez vous connaître votre [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ?
 
 # conférence Timothée Parrique
 
