@@ -46,7 +46,7 @@ A lire "La Théorie du Donut définit l’espace sûr à atteindre. Elle démont
 <img width="540" height="480" alt="image" src="https://github.com/user-attachments/assets/1602bfac-a703-42a1-be0f-9a0806f6926b" />
 
 La théorie du Donut : une nouvelle économie est possible !
-
+Pas un euro de disponible pour la permaculture, l'agro économie , et pourtant les gains sont énormes 
 ### travaux du GIEC
 
 "Avoid, Shift, Improve"
@@ -134,12 +134,11 @@ C'était une des questions posées. A juste titre. J'ai trouvé des réponses
 
 innovation sociale : prenez l'exemple des restos du cœur : non visible en gain économique actuel , un véritable gain au niveau social
 
-Peut-on concilier décroissance et progrès technologique ?
+Peut-on concilier [décroissance et progrès technologique](https://reporterre.net/On-peut-concilier-decroissance-et-progres-technologique) ?
 
 <img width="591" height="325" alt="image" src="https://github.com/user-attachments/assets/e15f3626-896b-4f0e-a8fe-2e1600b9c392" />
 
-
-https://reporterre.net/On-peut-concilier-decroissance-et-progres-technologique
+Pas un euro disponible pour la permaculture, l'agro économie , et pourtant les gains sont énormes 
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
