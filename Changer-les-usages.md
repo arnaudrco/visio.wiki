@@ -4,6 +4,10 @@
 
 # [Décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
 
+Faut-il ne plus faire d'études à cause de l'IA ? apprenez tout le long de votre vie ! reconnaitre le "cygne noir" décrit à l’aide de la dinde de Thanksgiving ; faites du déductif
+
+ChatGPT me répond : "C'est une excellente approche ! L'apprentissage continu permet de rester curieux, de se développer personnellement et professionnellement, et de s'adapter aux changements constants dans notre monde".
+
 En 2024 nous avions des étudiants de Paris Saclay bénévoles ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
 
 # Changer en réparant
