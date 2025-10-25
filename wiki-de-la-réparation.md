@@ -144,8 +144,4 @@ comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.
 
 tutos, livres, composants, pièces détachées
 
-1. [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
-
 Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
