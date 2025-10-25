@@ -129,7 +129,10 @@ Où atterrir, comment s’orienter en politique
 
 C'était une des questions posées. A juste titre. J'ai trouvé des réponses
 
-Peut-on concilier décroissance et progrès technologique
+Peut-on concilier décroissance et progrès technologique ?
+
+<img width="591" height="325" alt="image" src="https://github.com/user-attachments/assets/e15f3626-896b-4f0e-a8fe-2e1600b9c392" />
+
 
 https://reporterre.net/On-peut-concilier-decroissance-et-progres-technologique
 
