@@ -5,6 +5,20 @@ wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, j
 
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
+# Wikipédia
+
+[Wikipédia est-il en perte de vitesse à cause de l'IA](https://www.danstapub.com/wikipedia-perd-trafic-cause-ia-reseaux-sociaux/) ? l'exploitation par IA est sans contrepartie ; nous pouvons avec des bénévoles du repair café faire un Wikipédia de la réparation ouvert, avec un contenu de type académique, riche et vérifié par des humains
+
+<img width="439" height="268" alt="image" src="https://github.com/user-attachments/assets/c473d2d0-3c68-4b7f-b1b1-a0d17dc20bf1" />
+
+Après quelques jours de tests, la communauté des contributeurs anglophones de l'encyclopédie en ligne Wikipédia a manifesté son rejet de l'usage de l'intelligence artificielle générative dans les contributions.
+
+Le média américain 404, spécialisé dans l’analyse des enjeux numériques, vient de rendre compte d’une expérience qui a tourné court. Depuis le début du mois de juin, un petit groupe de contributeurs anglophones testait les outils d’IA génératifs dans la rédaction des pages. Vous le savez, la richesse de cette encyclopédie fonctionne grâce à la vigilance et au temps accordé par des centaines de milliers de contributeurs bénévoles.
+
+Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/quand-wikipedia-dit-non-a-l-ia-7763524)
+
+
+
 # Arborescence
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
