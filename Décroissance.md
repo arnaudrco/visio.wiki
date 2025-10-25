@@ -125,6 +125,14 @@ Où atterrir, comment s’orienter en politique
 
 <img width="422" height="303" alt="image" src="https://github.com/user-attachments/assets/bc1236b7-5412-4a14-9418-a4febcf8d6c1" />
 
+# décroissance et innovation
+
+C'était une des questions posées. A juste titre. J'ai trouvé des réponses
+
+Peut-on concilier décroissance et progrès technologique
+
+https://reporterre.net/On-peut-concilier-decroissance-et-progres-technologique
+
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
