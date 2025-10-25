@@ -3,6 +3,8 @@
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
+Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
+
 # Arborescence
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
