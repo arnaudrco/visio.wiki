@@ -43,7 +43,9 @@ Docuwiki est utilisé par wikipédia
 
 comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.dokuwiki.org/fr:dokuwiki) comme le RCP5 ou le RC de Gif. ce wiki sera doté d'un moteur de recherche sur toutes les [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
 
-# Fiches 
+# Projet de tri 
+
+## Fiches 
 
 * [Fiches-de-réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
 * [Plaque-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
