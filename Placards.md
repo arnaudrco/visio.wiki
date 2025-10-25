@@ -25,6 +25,14 @@ Etagère/Niveau 0 Rep. 1D0
 - 1 pot en alu diam. 10 cm, ctn visserie et fixations diverses en vrac
 - 1 sac en plastic blanc ctn PD pour bouilloires et cafetières électrique et divers (ATTENTION A LA GRAISSE !!! Beeeeurk, plein les doigts !)
 
+# Armoire à composants
+
+<img width="266" height="148" alt="image" src="https://github.com/user-attachments/assets/a0502d25-fe55-4cd1-a259-74e4ac0da479" />
+
+Voici nos 2 tiro class parfaitement rangés. Merci José et Manuel !
+
+<img width="293" height="431" alt="image" src="https://github.com/user-attachments/assets/697fbdf4-3731-4527-8847-4c8c735664ba" />
+
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
