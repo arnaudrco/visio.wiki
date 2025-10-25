@@ -33,6 +33,18 @@ Voici nos 2 tiro class parfaitement rangés. Merci José et Manuel !
 
 <img width="293" height="431" alt="image" src="https://github.com/user-attachments/assets/697fbdf4-3731-4527-8847-4c8c735664ba" />
 
+## tiroir diodes et transistors
+
+<img width="1124" height="698" alt="image" src="https://github.com/user-attachments/assets/09dae0fe-24bf-4dd6-802f-436eb4bf7746" />
+
+# tiroir fusibles
+
+<img width="1208" height="705" alt="image" src="https://github.com/user-attachments/assets/f351d228-e277-45af-92ba-da1841090e9c" />
+
+# tiroir condensateurs
+
+<img width="1200" height="656" alt="image" src="https://github.com/user-attachments/assets/44f60e03-adae-426b-ae62-243aa3e7f824" />
+
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
