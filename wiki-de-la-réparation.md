@@ -11,9 +11,7 @@ Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qu
 
 <img width="439" height="268" alt="image" src="https://github.com/user-attachments/assets/c473d2d0-3c68-4b7f-b1b1-a0d17dc20bf1" />
 
-Après quelques jours de tests, la communauté des contributeurs anglophones de l'encyclopédie en ligne Wikipédia a manifesté son rejet de l'usage de l'intelligence artificielle générative dans les contributions.
-
-Le média américain 404, spécialisé dans l’analyse des enjeux numériques, vient de rendre compte d’une expérience qui a tourné court. Depuis le début du mois de juin, un petit groupe de contributeurs anglophones testait les outils d’IA génératifs dans la rédaction des pages. Vous le savez, la richesse de cette encyclopédie fonctionne grâce à la vigilance et au temps accordé par des centaines de milliers de contributeurs bénévoles.
+"Après quelques jours de tests, la communauté des contributeurs anglophones de l'encyclopédie en ligne Wikipédia a manifesté son rejet de l'usage de l'intelligence artificielle générative dans les contributions. [...] Vous le savez, la richesse de cette encyclopédie fonctionne grâce à la vigilance et au temps accordé par des centaines de milliers de contributeurs bénévole"s.
 
 Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/quand-wikipedia-dit-non-a-l-ia-7763524)
 
