@@ -6,7 +6,7 @@ En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair ca
 
 Voulez vous connaître votre [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ?
 
-# conférence Timothée Parrique
+# Bien-être pour Timothée Parrique
 
 [video](https://www.youtube.com/watch?v=aueFnSCKPEw)
 
