@@ -1,7 +1,39 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
+
+# [Bien‐être, sobriété et frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/c477cfd3-7c39-4406-ba6f-de301ca08fcb" />
 
 
-Le stratum
+Le bien-être pour Timothée Parrique
+
+# Le striatum
+
+Le striatum est-il néfaste ? Attention à nos envies qui nous poussent vers le toujours plus. Mais notre cerveau est en premier programmé pour survivre, sinon, nous ne serions pas là, aujourd’hui!
+
+Le striatum façonne nos désirs, nos motivations profondes,  en fabriquant de la dopamine, à chaque fois que nous réalisons certaines choses.
+
+<img width="284" height="177" alt="image" src="https://github.com/user-attachments/assets/509e7608-a6ab-465f-83fa-1093542cde66" />
+
 Sébastien Bohler
 
     "Le bug humain"
     "ou est le sens" le stratum guide nos envies et le monde
+
+Lire le [cerveau](https://www.orthophoniste-sophro.fr/cerveau-pousse-vers-labime-papier-revue-de-france-culture-n31-sebastien-bohler-interroge-olivia-gesbert/) 
+
+# S'adapter ou non
+
+<img width="241" height="209" alt="image" src="https://github.com/user-attachments/assets/498a93e3-5f63-4333-aa59-2ecba3ac1fc0" />
+
+A lire dans [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT#sadapter-ou-non)
+
+
+1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
+1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
+1. [CLIMAT](https://github.com/arnaudrco/visio/wiki/CLIMAT)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+
+Liste des ateliers [ici](https://github.com/arnaudrco/exemples/wiki/Proto-204)
