@@ -32,7 +32,7 @@ Lire le [cerveau](https://www.orthophoniste-sophro.fr/cerveau-pousse-vers-labime
 
 A lire dans [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT#sadapter-ou-non)
 
-
+1. [Bien‐être, sobriété et frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
