@@ -2,7 +2,7 @@
 
 En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair café Orsay ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
 
-# Sobriété et frugalité
+# Bien-être, sobriété et frugalité
 
 Voulez vous connaître votre [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ?
 
