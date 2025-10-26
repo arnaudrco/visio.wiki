@@ -40,9 +40,9 @@ Rousseau a longtemps cherché à mesurer le bonheur.
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3757887a-f162-4bd1-8c2c-e8ee0ea55822" />
 
-# mesurer le bien être
+# mesurer le bien-être
 
-
+La croissance n'a pas les bons outils de mesure . Les restos du cœur sont non visibles en économie, et pourtant il contribue au bien-être
 
 1. [Bien‐être, sobriété et frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
