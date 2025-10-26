@@ -4,25 +4,28 @@ En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair ca
 
 # Bien-être, sobriété et frugalité
 
+## mesurer sa consommation énergétique
+
 Voulez vous connaître votre [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ?
 
 ## [Culture de la réparation](https://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=tech-repair:detail_appareils.pdf)
 
 C'est le premier chapitre du cours de Cyprien à Pari
 
-1.1 Impact des appareils sur les ressources
+### Impact des appareils sur les ressources
 L’impact principal de nos appareils sur les ressources et sur le vivant est leur production.
 Solution : d´evelopper dans la population g´en´erale une culture de la r´eparation.
 — Renoncer au superflu.
 — Connnaˆıtre les fragilit´es de nos appareils, ´eviter les gestes qui les abˆıment.
 — Mutualiser, r´eparer, apprendre `a r´eparer.
 Et obtenir que la loi impose une r´eparabilit´e accrue : ouverture facile (vis), documentation technique disponible.
-1.2 Impact d’´el`eves-ing´enieurs et ing´enieures
+### Impact d’´el`eves-ing´enieurs et ing´enieures
 En embrassant des ´etudes d’ing´enierie, vous pouvez devenir tr`es rapidement un vecteur d’´emancipation du grand
 public que vous cˆotoyez : ´education aux enjeux (vue globale), ´education au fonctionnement, aux fragilit´es et au soin
 des appareils (vue locale).
-Vous pouvez ´egalement, tr`es rapidement, ˆetre utile et avoir un impact d´ecisif dans le milieu associatif pour pro-
-mouvoir et participer `a la pratique de la r´eparation, pour r´epliquer les lieux de r´eparation l`a o`u ils manquent.
+
+
+Vous pouvez ´egalement, tr`es rapidement, ˆetre utile et avoir un impact d´ecisif dans le milieu associatif pour pro-mouvoir et participer `a la pratique de la r´eparation, pour r´epliquer les lieux de r´eparation l`a o`u ils manquent.
 
 
 # Bien-être pour Timothée Parrique
