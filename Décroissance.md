@@ -7,6 +7,8 @@
 
 Le bien-être pour Timothée Parrique
 
+[video](https://www.dailymotion.com/video/x8kvmow)
+
 # Le striatum
 
 Le striatum est-il néfaste ? Attention à nos envies qui nous poussent vers le toujours plus. Mais notre cerveau est en premier programmé pour survivre, sinon, nous ne serions pas là, aujourd’hui!
