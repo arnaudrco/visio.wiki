@@ -10,22 +10,13 @@ Voulez vous connaître votre [consommation énergétique](https://github.com/arn
 
 ## [Culture de la réparation](https://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=tech-repair:detail_appareils.pdf)
 
-C'est le premier chapitre du cours de Cyprien à Pari
+C'est le premier chapitre du cours de Cyprien à Paris
 
 ### Impact des appareils sur les ressources
-L’impact principal de nos appareils sur les ressources et sur le vivant est leur production.
-Solution : d´evelopper dans la population g´en´erale une culture de la r´eparation.
-— Renoncer au superflu.
-— Connnaˆıtre les fragilit´es de nos appareils, ´eviter les gestes qui les abˆıment.
-— Mutualiser, r´eparer, apprendre `a r´eparer.
-Et obtenir que la loi impose une r´eparabilit´e accrue : ouverture facile (vis), documentation technique disponible.
-### Impact d’´el`eves-ing´enieurs et ing´enieures
-En embrassant des ´etudes d’ing´enierie, vous pouvez devenir tr`es rapidement un vecteur d’´emancipation du grand
-public que vous cˆotoyez : ´education aux enjeux (vue globale), ´education au fonctionnement, aux fragilit´es et au soin
-des appareils (vue locale).
+<img width="830" height="124" alt="image" src="https://github.com/user-attachments/assets/ad698e98-179b-431b-8d9a-d043ec327ff8" />
+ 
+<img width="867" height="100" alt="image" src="https://github.com/user-attachments/assets/5be2c6f9-1380-42ae-9362-82c67c1842b3" />
 
-
-Vous pouvez ´egalement, tr`es rapidement, ˆetre utile et avoir un impact d´ecisif dans le milieu associatif pour pro-mouvoir et participer `a la pratique de la r´eparation, pour r´epliquer les lieux de r´eparation l`a o`u ils manquent.
 
 
 # Bien-être pour Timothée Parrique
