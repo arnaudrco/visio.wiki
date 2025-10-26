@@ -14,7 +14,8 @@ C'est le premier chapitre du cours de Cyprien à Paris
 
 ### Impact des appareils sur les ressources
 <img width="830" height="124" alt="image" src="https://github.com/user-attachments/assets/ad698e98-179b-431b-8d9a-d043ec327ff8" />
- 
+
+### pour les futurs ingénieurs
 <img width="867" height="100" alt="image" src="https://github.com/user-attachments/assets/5be2c6f9-1380-42ae-9362-82c67c1842b3" />
 
 
