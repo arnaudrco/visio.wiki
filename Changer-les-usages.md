@@ -2,7 +2,7 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
-# [Décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
+# [Bien‐être sobriété frugalité](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
 
 Faut-il ne plus faire d'études à cause de l'IA ? apprenez tout le long de votre vie ! reconnaitre le "cygne noir" décrit à l’aide de la dinde de Thanksgiving ; faites du déductif
 
