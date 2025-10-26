@@ -34,6 +34,8 @@ A lire dans [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT#sadapter-ou-
 
 # Le bonheur
 
+
+
 Rousseau a longtemps cherché à mesurer le bonheur. 
 
 "Celui qui désire imagine ce qu’il désire, il imagine comme cela sera bien d’obtenir ce qu’il veut et ce rêve le rend heureux." 
@@ -41,6 +43,12 @@ Rousseau a longtemps cherché à mesurer le bonheur.
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/3757887a-f162-4bd1-8c2c-e8ee0ea55822" />
 
 # mesurer le bien-être
+
+## rendre gratuit le payant
+
+Internet propose des solutions pour rendre payant le gratuit. Comment passer d'un service gratuit à un service payant sans tout gâcher ? Le bénévolat change la donne.
+
+## de bons outils de mesure
 
 La croissance n'a pas les bons outils de mesure . Les restos du cœur sont non visibles en économie, et pourtant il contribue au bien-être
 
