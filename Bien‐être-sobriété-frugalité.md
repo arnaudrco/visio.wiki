@@ -20,7 +20,7 @@ C'est le premier chapitre du cours de Cyprien à Paris
 
 
 
-# Bien-être pour Timothée Parrique
+# Le bien-être avec Timothée Parrique
 
 [video](https://www.youtube.com/watch?v=aueFnSCKPEw)
 
