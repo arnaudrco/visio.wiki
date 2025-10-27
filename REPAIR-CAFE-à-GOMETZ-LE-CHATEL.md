@@ -31,7 +31,7 @@ On a désossé :
 The team: Basile, Christine, Gilles D & E, Jacques, Laurent, Pierre.
 Avec Corinne et Emmanuelle (ambassadrices Filatati) 
 Bises à Hoang Mai qui n'a pas pu nous rejoindre. 
-Visiteuses et visiteurs: Danielle, Jean Marie, Elias, Audrey , Karine, Ginou.  
+Visiteuses.eurs: Danielle, Jean Marie, Elias, Audrey , Karine, Ginou.  
 * Lisseur : fonctionnel  
 * Blender: diagnostic pas terminé   
 * Ordinateur : backup fini  
@@ -46,19 +46,19 @@ Visiteuses et visiteurs: Danielle, Jean Marie, Elias, Audrey , Karine, Ginou.
 ![IMG_20250927_105716](https://github.com/user-attachments/assets/3ae9ec97-3dd1-4c07-bb7c-66f32ad46e81)  
 Réparateurs : Basile, Benoît, Christine, Gilles E, Laurent   
 Visiteuses. eurs : Danielle, Jacques, Jamel, Jean Jacques, Yann   
-Radio Grundig: réglée et testée: OK   
-Aspirateur Miele: démonté et réparé: OK   
-Grille pain: démonté et diagnostiqué, pas réparé par sécurité: HS   
-Taille haie: démonté et diagnostiqué: à suivre   
+* Radio Grundig: réglée et testée: OK   
+* Aspirateur Miele: démonté et réparé: OK   
+* Grille pain: démonté et diagnostiqué, pas réparé par sécurité: HS   
+* Taille haie: démonté et diagnostiqué: à suivre   
 
 # samedi 13 septembre 
 ![IMG_20250913_104632](https://github.com/user-attachments/assets/5de1fbcb-4aa9-416b-862b-ef7f75d7f0da)
 Réparateurs : Basile, Benoît, Gilles D et E, Hoang Mai, Laurent, Pierre   
 Visiteuses. eurs : Michèle, Cécile, Jean Marie, Pierre     
-Tronçonneuse: réglée et testée, OK   
-Broyeur de végétaux: démonté et nettoyé, OK   
-ordinateur portable: mise à jour d'applications, à confirmer   
-ordinateur portable (2) : démontage et nettoyage du circuit de refroidissement CPU   
+* Tronçonneuse: réglée et testée, OK   
+* Broyeur de végétaux: démonté et nettoyé, OK   
+* ordinateur portable: mise à jour d'applications, à confirmer   
+* ordinateur portable (2) : démontage et nettoyage du circuit de refroidissement CPU   
 # [--- vacances d'été du RCG ---]   
 # samedi 28 juin 
 ![rcg_28juin2025_101116](https://github.com/user-attachments/assets/d6793df9-8f0b-4638-8564-7e52d8b3578f)
