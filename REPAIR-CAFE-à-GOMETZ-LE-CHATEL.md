@@ -8,12 +8,42 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à   rc_gometz@framagroupes.org   en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-*  samedi 18 et 25 octobre 
-*  samedi 22 et 29 novembre
-*  samedi 20 et 27 décembre
+#  samedi 22 et 29 novembre
+#  samedi 20 et 27 décembre
 
-# samedi 27 septembre 2025 
-![IMG_20250927_105716](https://github.com/user-attachments/assets/3ae9ec97-3dd1-4c07-bb7c-66f32ad46e81)
+# samedi 25 octobre 2025 
+![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)
+The Team: Christine, Claire, Hoang Mai, Jacques , Jose H (merci José), Laurent, Pierre.   
+Visiteuses.eurs: Corinne, Erna, Stéphanie (venue de loin pour nous apporter des cookies), Marie, Serge, Hélène, Jean Yves   
+On a désossé :   
+* Loutre en peluche interactive = ok  
+* Robot ménager = HS  
+* Trottinette   
+* Rallonge secteur = ok 
+* lecteur CD = en cours  
+* onduleur 12v = ok  
+* machine à café   
+* lampadaire = ok  
+* variateur de lampe halogène = en cours  
+
+# samedi 18 octobre 
+![RCG_18oct](https://github.com/user-attachments/assets/1f26352d-759c-49e0-ab8e-8a738a3c361c)   
+The team: Basile, Christine, Gilles D & E, Jacques, Laurent, Pierre.
+Avec Corinne et Emmanuelle (ambassadrices Filatati) 
+Bises à Hoang Mai qui n'a pas pu nous rejoindre. 
+Visiteuses et visiteurs: Danielle, Jean Marie, Elias, Audrey , Karine, Ginou.  
+* Lisseur : fonctionnel  
+* Blender: diagnostic pas terminé   
+* Ordinateur : backup fini  
+* Fer à vapeur : fonctionnel  
+* Moule à gaufres : diagnostic terminé  
+* Pédale distorsion : interrupteur à remplacer   
+* Thermomix : fonctionnel  
+* Mixeur : fonctionnel  
+* Voiture miniature : fonctionnelle  
+
+# samedi 27 septembre 
+![IMG_20250927_105716](https://github.com/user-attachments/assets/3ae9ec97-3dd1-4c07-bb7c-66f32ad46e81)  
 Réparateurs : Basile, Benoît, Christine, Gilles E, Laurent   
 Visiteuses. eurs : Danielle, Jacques, Jamel, Jean Jacques, Yann   
 Radio Grundig: réglée et testée: OK   
