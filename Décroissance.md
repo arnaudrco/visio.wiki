@@ -50,6 +50,11 @@ Internet propose des solutions pour rendre payant le gratuit. Comment passer d'u
 
 ## de bons outils de mesure
 
+Source [insee](file:///home/nano/T%C3%A9l%C3%A9chargements/Insee-En-Bref-PIB-vFR-Interactif.pdf)
+
+<img width="891" height="391" alt="image" src="https://github.com/user-attachments/assets/57b7c6b6-47de-4c6e-9e0c-a09b1ea73193" />
+
+
 La croissance n'a pas les bons outils de mesure . Les restos du cœur sont non visibles en économie, et pourtant il contribue au bien-être
 
 1. [Bien‐être, sobriété et frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
