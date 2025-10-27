@@ -1,5 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Sondage 
+
+Voici un sondage qu'on gardera toute l'année 2025-2026 (même lien toute l'année, je rajouterai des dates au fur et à mesure).
+Merci de vous inscrire quand vous savez être disponible !
+Marianne
+
+<img width="493" height="446" alt="image" src="https://github.com/user-attachments/assets/852d3edb-d9b0-4c2d-b2e7-2005a043ebd0" />
+
+https://framadate.org/bbfnP51QdSzRf2Lu
+
 # Repair café et animation Centrale Supelec
 
 <img width="1168" height="546" alt="image" src="https://github.com/user-attachments/assets/8bcd49cc-4cc1-4a50-b832-0e41e967c768" />
