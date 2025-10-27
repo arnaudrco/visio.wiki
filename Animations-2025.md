@@ -1,6 +1,16 @@
  [exemples](https://github.com/arnaudrco/exemples/wiki) ateliers | [visio](https://github.com/arnaudrco/visio/wiki) communication | [festisol](https://github.com/arnaudrco/festisol/wiki) animations | [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques   | [robot](https://github.com/anumby-source/developpement-voiture/wiki) intelligence artificielle |[micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)  |
 -- | -- | -- | -- | -- | --
 
+# Sondage 
+
+Voici un sondage qu'on gardera toute l'année 2025-2026 (même lien toute l'année, je rajouterai des dates au fur et à mesure).
+Merci de vous inscrire quand vous savez être disponible !
+Marianne
+
+<img width="493" height="446" alt="image" src="https://github.com/user-attachments/assets/852d3edb-d9b0-4c2d-b2e7-2005a043ebd0" />
+
+https://framadate.org/bbfnP51QdSzRf2Lu
+
 # Repair café [Centrale Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) lundi 8 décembre 2025 
 
 9H à 16H30 à Centrale-Supelec
