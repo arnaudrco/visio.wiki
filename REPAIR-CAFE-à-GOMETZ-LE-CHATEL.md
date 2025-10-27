@@ -8,8 +8,8 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à   rc_gometz@framagroupes.org   en indiquant l'objet en panne.
 
 ### Prochains ateliers: 
-#  samedi 22 et 29 novembre
-#  samedi 20 et 27 décembre
+* samedi 22 et 29 novembre
+* samedi 20 et 27 décembre
 
 # samedi 25 octobre 2025 
 ![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)
