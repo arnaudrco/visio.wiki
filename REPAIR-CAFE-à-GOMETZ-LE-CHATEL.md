@@ -5,17 +5,17 @@ votre REPAIR CAFE propose un cadre convivial et collaboratif à la réparation d
 un lieu d'échange pour éviter de jeter, favoriser réparation et récupération, tout en apprenant par soi-même.
 
 Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé ou cassé?  
-Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 13:30 les samedis. Avant de venir envoyez nous un e.mail à   rc_gometz@framagroupes.org   en indiquant l'objet en panne.
+Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 12:30 les samedis.  
+Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers: 
 * samedi 22 et 29 novembre
 * samedi 20 et 27 décembre
 
 # samedi 25 octobre 2025 
-![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)
+![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)  
 The Team: Christine, Claire, Hoang Mai, Jacques , Jose H (merci José), Laurent, Pierre.   
 Visiteuses.eurs: Corinne, Erna, Stéphanie (venue de loin pour nous apporter des cookies), Marie, Serge, Hélène, Jean Yves   
-On a désossé :   
 * Loutre en peluche interactive = ok  
 * Robot ménager = HS  
 * Trottinette   
@@ -30,7 +30,6 @@ On a désossé :
 ![RCG_18oct](https://github.com/user-attachments/assets/1f26352d-759c-49e0-ab8e-8a738a3c361c)   
 The team: Basile, Christine, Gilles D & E, Jacques, Laurent, Pierre.
 Avec Corinne et Emmanuelle (ambassadrices Filatati) 
-Bises à Hoang Mai qui n'a pas pu nous rejoindre. 
 Visiteuses.eurs: Danielle, Jean Marie, Elias, Audrey , Karine, Ginou.  
 * Lisseur : fonctionnel  
 * Blender: diagnostic pas terminé   
