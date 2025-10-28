@@ -1,5 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+Timothée Parrique a donné une conférence à Paris Saclay mercredi 22 novembre 2025 ; certains membres du Repair Café sont venus ; j'ai noté mes remarques 
+
+<img width="1230" height="712" alt="image" src="https://github.com/user-attachments/assets/7266ea9f-98c6-4dbd-abd0-ce3ad0694be4" />
+
 En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair café Orsay ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
 
 # Bien-être, sobriété et frugalité
@@ -45,9 +49,6 @@ C'était une question sur les bifurqueurs au début
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/36836b7e-9ae4-4ecd-a5fc-37615f704de8" />
 
 La réponse sur les bifurqueurs : le système a une capacité socialisante énorme. Je ne suis pas sur d'avoir gagné avec mes longues études.  Son conseil aux étudiants : il faut suivre son instinct ! garder son esprit critique et avoir une pensée utopique
-
-
-<img width="1230" height="712" alt="image" src="https://github.com/user-attachments/assets/7266ea9f-98c6-4dbd-abd0-ce3ad0694be4" />
 
 la décroissance par le travail : moins d'heures travaillées cela fait plus d'heures pour les associations
 
