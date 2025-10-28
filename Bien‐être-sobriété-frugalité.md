@@ -22,6 +22,10 @@ C'est le premier chapitre du cours de Cyprien à Paris
 ### pour les futurs ingénieurs
 <img width="867" height="100" alt="image" src="https://github.com/user-attachments/assets/5be2c6f9-1380-42ae-9362-82c67c1842b3" />
 
+### la-sobriete-n-est-pas-une-option
+
+[Jancovici](https://www.lanouvellerepublique.fr/a-la-une/jean-marc-jancovici-la-sobriete-n-est-pas-une-option)
+
 
 
 # Le bien-être avec Timothée Parrique
