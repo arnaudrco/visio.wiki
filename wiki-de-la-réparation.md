@@ -21,8 +21,7 @@ Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/francecultu
 
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
-<img width="710" height="172" alt="image" src="https://github.com/user-attachments/assets/6f737362-b7bf-4fd9-824f-796542b1564d" />
-
+<img width="710" height="189" alt="image" src="https://github.com/user-attachments/assets/d6663154-2c9a-49ff-b888-46cbff8a9658" />
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
