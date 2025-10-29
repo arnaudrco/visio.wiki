@@ -88,5 +88,3 @@
 # [https://github.com/arnaudrco/exemples/wiki/Derniers-projets Derniers projets]
 # [https://github.com/arnaudrco/visio/wiki/Visio Visio]
 
-<span id="ressources"></span>
-= [https://github.com/arnaudrco/visio/wiki/Ressources Ressources] =
