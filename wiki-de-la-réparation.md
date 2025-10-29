@@ -16,7 +16,9 @@ Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 ## installation
 
 Pour convertir markdown en mediawiki, installer pandoc
+
     sudo apt-get install pandoc
+
     pandoc -f markdown -t mediawiki text.md -o test.wiki
 
 
