@@ -17,44 +17,44 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 
 === Fiches ===
 
-==== [Fiches-de-réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration) ====
-* [Plaque-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
-* [Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9)
-* [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
-* [Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique)
-* [batterie-au-plomb](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb)
-* [batterie-au-plomb 6V](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb)
-* [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine)
-* [Telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable)
-* [Tour et portable PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC)
-* [Télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande)
-* [Télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
-* [Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture)
-* [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo)
-* [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
-* [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
-* [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
+==== [https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration Fiches-de-réparation] ====
+==== [https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction Plaque-à-induction] ====
+==== [Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9) ====
+==== [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre) ====
+==== [Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique) ====
+==== [batterie-au-plomb](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) ====
+==== [batterie-au-plomb 6V](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) ====
+==== [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine) ====
+==== [Telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable) ====
+==== [Tour et portable PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC) ====
+==== [Télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande) ====
+==== [Télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) ====
+==== [Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture) ====
+==== [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo) ====
+==== [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager) ====
+==== [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde) ====
+==== [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC) ====
 
 === Méthodes ===
 
-* [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
-* [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
-* [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
-* [cours-d'électricité](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
-* [Apprentissage-manuel](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
-* [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
-* [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
-* [Atelier-numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
-* [Atelier-soudure---brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-* [Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-* [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
-* [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-* [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
-* [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
-* [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
-* [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
-* [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
-* [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
+==== [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
+==== [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
+==== [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
+==== [cours-d'électricité](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
+==== [Apprentissage-manuel](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
+==== [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
+==== [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
+==== [Atelier-numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
+==== [Atelier-soudure---brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
+==== [Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+==== [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
+==== [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
+==== [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
+==== [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
+==== [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
+==== [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
+==== [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
+==== [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
 === Réalisations d'appareils ===
 
@@ -76,7 +76,7 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 * [ Robot éclairé Festisol 2021](https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e)
 * [Séchoir](https://github.com/arnaudrco/exemples/wiki/S%C3%A9choir)
 
-## Composants
+=== Composants ====
 
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 * [Montages en python CROUS](https://github.com/arnaudrco/CROUS-micro-python)
