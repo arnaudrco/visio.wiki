@@ -1,5 +1,3 @@
-Source : https://github.com/poltergeist42/arboProject/blob/master/VoLAB.rst
-
 Bienvenue sur le wiki de [https://www.repaircafe-orsay.org RepairCafeOrsay] !
 
 == Principales rubriques du wiki ==
