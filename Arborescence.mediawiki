@@ -37,24 +37,24 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 
 === Méthodes ===
 
-==== [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
-==== [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
-==== [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables)
-==== [cours-d'électricité](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
-==== [Apprentissage-manuel](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel)
-==== [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie)
-==== [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois)
-==== [Atelier-numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique)
-==== [Atelier-soudure---brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure)
-==== [Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-==== [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration)
-==== [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
-==== [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique)
-==== [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D)
-==== [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
-==== [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
-==== [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
-==== [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
+==== [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer) ====
+==== [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute) ====
+==== [Réparations-incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables) ====
+==== [cours-d'électricité](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9) ====
+==== [Apprentissage-manuel](https://github.com/arnaudrco/exemples/wiki/Apprentissage-manuel) ====
+==== [Atelier-Batterie](https://github.com/arnaudrco/exemples/wiki/Atelier-Batterie) ====
+==== [Atelier-Bois](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois) ====
+==== [Atelier-numérique](https://github.com/arnaudrco/exemples/wiki/Atelier-num%C3%A9rique) ====
+==== [Atelier-soudure---brasure](https://github.com/arnaudrco/exemples/wiki/Atelier-soudure---brasure) ====
+==== [Atelier-Textile](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile) ====
+==== [Ateliers-participatifs-de-réparation](https://github.com/arnaudrco/exemples/wiki/Ateliers-participatifs-de-r%C3%A9paration) ====
+==== [Connaitre-sa-consommation](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ====
+==== [Domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) ====
+==== [Impression-3D](https://github.com/arnaudrco/exemples/wiki/Impression-3D) ====
+==== [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins) ====
+==== [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer) ====
+==== [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources) ====
+==== [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences) ====
 
 === Réalisations d'appareils ===
 
