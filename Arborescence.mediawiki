@@ -7,23 +7,22 @@ Bienvenue sur le wiki de [https://www.repaircafe-orsay.org RepairCafeOrsay] !
 
 === Fiches ===
 
-==== [https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration Fiches-de-réparation] ====
-==== [https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction Plaque-à-induction] ====
-==== [Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9) ====
-==== [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre) ====
-==== [Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique) ====
-==== [batterie-au-plomb](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-une-batterie-au-plomb) ====
-==== [batterie-au-plomb 6V](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) ====
-==== [Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine) ====
-==== [Telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable) ====
-==== [Tour et portable PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC) ====
-==== [Télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande) ====
-==== [Télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) ====
-==== [Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture) ====
-==== [Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo) ====
-==== [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager) ====
-==== [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde) ====
-==== [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC) ====
+[https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration Fiches-de-réparation]
+[https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction Plaque-à-induction] 
+[Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9) 
+[Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
+[Installation-électrique](https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique) 
+[batterie-au-plomb 6V](https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb) 
+[Piscine](https://github.com/arnaudrco/exemples/wiki/Piscine) 
+[Telephone-portable](https://github.com/arnaudrco/exemples/wiki/Telephone-portable) 
+[Tour et portable PC](https://github.com/arnaudrco/exemples/wiki/Tour-PC) 
+[Télécommande](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande) 
+[Télécommande IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR) 
+[Voiture](https://github.com/arnaudrco/exemples/wiki/Voiture) 
+[Vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo) 
+[électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager) 
+[micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde) 
+[Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC) 
 
 === Méthodes ===
 
