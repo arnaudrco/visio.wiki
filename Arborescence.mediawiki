@@ -4,23 +4,6 @@ Bienvenue sur le wiki de [https://www.repaircafe-orsay.org RepairCafeOrsay] !
 
 == Principales rubriques du wiki ==
 
-* '''[[Nos Projets]]'''
-* Documentation :
-** [[Microcontroleurs et Nano-Ordinateurs]]
-** [[Impression et modélisation 3D]]
-** [[Installer OpenCV pour Python]]
-** [[Adafruit-multi-tasking-the-arduino-part-1|Une introduction toute en douceur à la programmation Objet]] (traduction d'un article Adafruit)
-** [[La Saga Jojo versus Bluetooth]]
-** [[Stepstick et moteurs pas à pas]] '''A4988''' et '''DRV8825'''
-<!-- ** [[Conseils pour les photos]] -->
-* Ateliers et formations :
-** [[Atelier d'initiation à la modélisation 3D]]
-** [[Atelier initiation à la programmation avec Thymio]]
-** [[Propositions d'ateliers]]
-*[[Urlthèque]] une collection de liens à la fois vers de la doc ou des ressources
-
-* [[Agendas]] des événements, salons, expositions, etc.
-* [[Nos media]]
 <!-- * [[Todo list]] -->
 <!-- * [[Wish list]] -->
 
