@@ -3,8 +3,6 @@
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
-<img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
-
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
 # [Wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
@@ -12,6 +10,9 @@ Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qu
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 <img width="710" height="189" alt="image" src="https://github.com/user-attachments/assets/d6663154-2c9a-49ff-b888-46cbff8a9658" />
+
+<img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
+
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
