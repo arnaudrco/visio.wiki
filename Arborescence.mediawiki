@@ -5,16 +5,6 @@ Bienvenue sur le wiki de [https://www.repaircafe-orsay.org RepairCafeOrsay] !
 <!-- * [[Todo list]] -->
 <!-- * [[Wish list]] -->
 
-== À propos ==
-
-Les informations inscrites dans ce wiki sont '''publiques'''.
-Elles doivent être rédigées de préférence en langue française.
-
-Une page d''''aide sur la syntaxe du wiki''' est disponible [http://fr.wikipedia.org/wiki/Aide:Syntaxe ici].
-
-Pensez à utiliser la page de discussion de chaque article (souvent négligée dans la plupart des wikis).
-
-
 === Fiches ===
 
 ==== [https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration Fiches-de-réparation] ====
@@ -90,4 +80,13 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 * [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
 * [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
 * [Controleur](https://github.com/anumby-source/raspberry-pico/wiki)
+
+== À propos ==
+
+Les informations inscrites dans ce wiki sont '''publiques'''.
+Elles doivent être rédigées de préférence en langue française.
+
+Une page d''''aide sur la syntaxe du wiki''' est disponible [http://fr.wikipedia.org/wiki/Aide:Syntaxe ici].
+
+Pensez à utiliser la page de discussion de chaque article (souvent négligée dans la plupart des wikis).
 
