@@ -15,9 +15,9 @@ Une page d''''aide sur la syntaxe du wiki''' est disponible [http://fr.wikipedia
 Pensez à utiliser la page de discussion de chaque article (souvent négligée dans la plupart des wikis).
 
 
-## Fiches 
+=== Fiches ===
 
-* [Fiches-de-réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
+==== [Fiches-de-réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration) ====
 * [Plaque-à-induction](https://github.com/arnaudrco/exemples/wiki/Plaque-%C3%A0-induction)
 * [Machine-à-café](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9)
 * [Machine-à-coudre](https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-coudre)
@@ -35,7 +35,7 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 * [micro-onde](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parer-un-micro-onde)
 * [Logiciels-libres-PC](https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC)
 
-## Méthodes 
+=== Méthodes ===
 
 * [réparer l'irréparable](https://github.com/arnaudrco/exemples/wiki/Ne-pas-r%C3%A9parer)
 * [Réparation-minute](https://github.com/arnaudrco/exemples/wiki/R%C3%A9paration-minute)
@@ -56,7 +56,7 @@ Pensez à utiliser la page de discussion de chaque article (souvent négligée d
 * [Ressources](https://github.com/arnaudrco/visio/wiki/Ressources)
 * [Références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 
-## Réalisations d'appareils
+=== Réalisations d'appareils ===
 
 * [Vélo-générateur-électrique](https://github.com/anumby-source/jouets/wiki/V%C3%A9lo-g%C3%A9n%C3%A9rateur-%C3%A9lectrique)
 * [instruments-de-vol](https://github.com/anumby-source/jouets/wiki/instruments-de-vol)
