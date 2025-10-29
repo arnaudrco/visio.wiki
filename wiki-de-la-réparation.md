@@ -5,7 +5,7 @@ wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, j
 
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
-# [Wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
+# [Installation du wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
 
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
@@ -13,7 +13,7 @@ Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 <img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
 
-## installation
+## installation d'un convertisseur
 
 Pour convertir markdown en mediawiki, installer pandoc
 
