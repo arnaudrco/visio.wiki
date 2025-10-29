@@ -1,5 +1,5 @@
 <span id="wiki-reparation"></span>
-= classement des pages wiki =
+= wiki de la réparation =
 
 <span id="fiches"></span>
 == Fiches ==
