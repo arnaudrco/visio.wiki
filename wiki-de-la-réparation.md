@@ -17,7 +17,12 @@ Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/francecultu
 
 
 
-# Arborescence
+# [Arborescence](https://github.com/arnaudrco/visio/wiki/Arborescence)
+
+Pensez à cocher la case "MediaWiki". L'arborescence est en construction
+
+<img width="710" height="172" alt="image" src="https://github.com/user-attachments/assets/6f737362-b7bf-4fd9-824f-796542b1564d" />
+
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
