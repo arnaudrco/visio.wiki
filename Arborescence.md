@@ -1,4 +1,4 @@
-Bienvenue sur le wiki de [https://www.repaircafe-orsay.org/blog/] !
+Bienvenue sur le wiki du Repair Café Orsay
 
 Ce wiki est un espace de partage de bonnes idées et de documentation des projets menés au [http://www.vorobotics.com/wp/le-projet-volab/ VoLab].
 
