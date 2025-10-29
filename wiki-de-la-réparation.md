@@ -13,6 +13,12 @@ Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 <img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
 
+## installation
+
+Pour convertir markdown en mediawiki, installer pandoc
+    sudo apt-get install pandoc
+    pandoc -f markdown -t mediawiki text.md -o test.wiki
+
 
 ## cours [Tech Repair](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=tech-repair:start)
 
