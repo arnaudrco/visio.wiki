@@ -11,8 +11,6 @@ Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 <img width="710" height="189" alt="image" src="https://github.com/user-attachments/assets/d6663154-2c9a-49ff-b888-46cbff8a9658" />
 
-<img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
-
 ## installation d'un convertisseur
 
 Pour convertir markdown en mediawiki, installer pandoc
