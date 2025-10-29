@@ -1,4 +1,4 @@
-8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+[Wiki](https://github.com/arnaudrco/visio/wiki/Wiki) [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
@@ -7,19 +7,7 @@ wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, j
 
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
-# Wikipédia
-
-[Wikipédia est-il en perte de vitesse à cause de l'IA](https://www.danstapub.com/wikipedia-perd-trafic-cause-ia-reseaux-sociaux/) ? l'exploitation par IA est sans contrepartie ; nous pouvons avec des bénévoles du repair café faire un Wikipédia de la réparation ouvert, avec un contenu de type académique, riche et vérifié par des humains
-
-<img width="439" height="268" alt="image" src="https://github.com/user-attachments/assets/c473d2d0-3c68-4b7f-b1b1-a0d17dc20bf1" />
-
-"Après quelques jours de tests, la communauté des contributeurs anglophones de l'encyclopédie en ligne Wikipédia a manifesté son rejet de l'usage de l'intelligence artificielle générative dans les contributions. [...] Vous le savez, la richesse de cette encyclopédie fonctionne grâce à la vigilance et au temps accordé par des centaines de milliers de contributeurs bénévoles."
-
-Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/quand-wikipedia-dit-non-a-l-ia-7763524)
-
-
-
-# [Arborescence](https://github.com/arnaudrco/visio/wiki/Arborescence)
+# [Wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
 
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
@@ -60,6 +48,16 @@ Docuwiki est utilisé par wikipédia
 
 
 comment mettre en œuvre un wiki de la réparation sous [docu wiki](https://www.dokuwiki.org/fr:dokuwiki) comme le RCP5 ou le RC de Gif. ce wiki sera doté d'un moteur de recherche sur toutes les [fiches de réparation](https://github.com/arnaudrco/exemples/wiki/Fiches-de-r%C3%A9paration)
+
+# Wikipédia
+
+[Wikipédia est-il en perte de vitesse à cause de l'IA](https://www.danstapub.com/wikipedia-perd-trafic-cause-ia-reseaux-sociaux/) ? l'exploitation par IA est sans contrepartie ; nous pouvons avec des bénévoles du repair café faire un Wikipédia de la réparation ouvert, avec un contenu de type académique, riche et vérifié par des humains
+
+<img width="439" height="268" alt="image" src="https://github.com/user-attachments/assets/c473d2d0-3c68-4b7f-b1b1-a0d17dc20bf1" />
+
+"Après quelques jours de tests, la communauté des contributeurs anglophones de l'encyclopédie en ligne Wikipédia a manifesté son rejet de l'usage de l'intelligence artificielle générative dans les contributions. [...] Vous le savez, la richesse de cette encyclopédie fonctionne grâce à la vigilance et au temps accordé par des centaines de milliers de contributeurs bénévoles."
+
+Source : [quand-wikipedia-dit-non-a-l-ia](https://www.radiofrance.fr/franceculture/podcasts/un-monde-connecte/quand-wikipedia-dit-non-a-l-ia-7763524)
 
 # classement des pages wiki 
 
