@@ -3,6 +3,8 @@
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
+<img width="257" height="339" alt="image" src="https://github.com/user-attachments/assets/63605a18-7a78-4338-8e15-edad52dd412e" />
+
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
 # Wikipédia
