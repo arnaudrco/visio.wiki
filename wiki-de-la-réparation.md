@@ -7,6 +7,8 @@ Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qu
 
 # [Installation du wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
 
+Une page d'aide sur la syntaxe du wiki http://fr.wikipedia.org/wiki/Aide:Syntaxe
+
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 <img width="710" height="189" alt="image" src="https://github.com/user-attachments/assets/d6663154-2c9a-49ff-b888-46cbff8a9658" />
