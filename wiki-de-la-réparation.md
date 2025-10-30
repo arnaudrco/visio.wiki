@@ -9,7 +9,7 @@ Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qu
 
 Une page d'aide sur la syntaxe du wiki http://fr.wikipedia.org/wiki/Aide:Syntaxe
 
-pour positionner une table des matières ___TOC___
+pour positionner une table des matières __TOC__
 
 Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
