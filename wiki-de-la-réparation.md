@@ -3,15 +3,18 @@
 
 # Avec [Repair Café RCP5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
-Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations 
+Souvent nos visiteurs sont découragés. Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations pour montrer tout ce qu'il est possible de faire, même des réparations incroyables 
 
-* pas de réécriture ni de tutos vidéos
+* pas de réécriture pas de tutos vidéos qui existent déjà
 * tri des fiches Orsay et Bures pour les incorporer dans les fiches RCP
 * ajout de liens sur RCP sur les fiches RCO
 
-Pour être complétement compatible, j'utilise un convertisseur automatique (voir plus loin) ; plusieurs pages sont au format MEDIAWIKI comme [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+Pour être complétement compatible, j'utilise un [convertisseur](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration#installation-dun-convertisseur) automatique (voir plus loin) ; plusieurs pages sont déjà au format MEDIAWIKI comme [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
-https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration#installation-dun-convertisseur
+<img width="216" height="265" alt="image" src="https://github.com/user-attachments/assets/3fea2272-05a7-4d12-8480-a380a54add63" />
+
+
+
 
 
 # encyclopédie en ligne de la réparation
