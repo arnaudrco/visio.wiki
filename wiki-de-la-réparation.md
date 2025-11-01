@@ -1,9 +1,9 @@
 [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
 
-wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
+# Avec Repair Café RCP5
 
-Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
+Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations 
 
 # encyclopédie en ligne de la réparation
 Source [ifixit](https://fr.ifixit.com/)
@@ -16,8 +16,16 @@ Les témoignages sont dans les histoires
 
 "Mon conseil : Il faut un peu tatônner pour déclipser les côtés sans rien casser, mais j'ai joint la photo pour aider à localiser les clips. Sinon, il faut un tournevis un peu long, car certains trous sont un peu profonds, et les tournevis à embout seront trop gros pour entrer dedans."
 
+wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
-# [Installation du wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
+Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
+
+
+# [Installation du wiki](https://github.com/arnaudrco/exemples/wiki/)
+
+wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
+
+Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
 Une page d'aide sur la syntaxe du wiki http://fr.wikipedia.org/wiki/Aide:Syntaxe
 
