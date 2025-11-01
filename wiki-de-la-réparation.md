@@ -15,6 +15,8 @@ Pour être complétement compatible, j'utilise un [convertisseur](https://github
 
 # Avec l'academie-du-recyclage
 
+<img width="166" height="151" alt="image" src="https://github.com/user-attachments/assets/0d4bbd41-69ee-4cef-852c-938d86e7a731" />
+
 Voici nos documents :
 https://academie-du-recyclage.fr/Statuts-de-l-association
 https://academie-du-recyclage.fr/Charte-des-Repair-Cafe
