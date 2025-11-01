@@ -25,7 +25,8 @@ https://academie-du-recyclage.fr/Reglement-Interieur-de-l-association
 Pour notre Wiki, il n'est pas encore prêt. Notre collègue est en train de mettre au point un formulaire pour faciliter l'écriture des fiches.
 
 # encyclopédie en ligne de la réparation
-Source [ifixit](https://fr.ifixit.com/)
+
+Encyclopédie commerciale [ifixit](https://fr.ifixit.com/)
 
 <img width="385" height="360" alt="image" src="https://github.com/user-attachments/assets/4bf3cfa3-704a-41ec-a38d-a638442b4dfa" />
 
@@ -34,6 +35,8 @@ Les témoignages sont dans les histoires
 <img width="296" height="458" alt="image" src="https://github.com/user-attachments/assets/1ced54bb-476f-4e7d-8be8-205fb1b3da0b" />
 
 "Mon conseil : Il faut un peu tatônner pour déclipser les côtés sans rien casser, mais j'ai joint la photo pour aider à localiser les clips. Sinon, il faut un tournevis un peu long, car certains trous sont un peu profonds, et les tournevis à embout seront trop gros pour entrer dedans."
+
+<img width="300" height="225" alt="image" src="https://github.com/user-attachments/assets/8a0dba54-ffa0-4106-ba7e-7e5595d09e9f" />
 
 wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, je ne voulais pas faire des tutos, plutôt donner envie de venir nous voir autour d'exemples de réalisations et explorer des sujets : math, musique, développements pour étudiants ...
 
