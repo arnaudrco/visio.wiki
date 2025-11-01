@@ -11,6 +11,8 @@ Souvent nos visiteurs sont découragés. Qui veut écrire des témoignages ou de
 
 Pour être complétement compatible, j'utilise un [convertisseur](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration#installation-dun-convertisseur) automatique (voir plus loin) ; plusieurs pages sont déjà au format MEDIAWIKI comme [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
 
+## formations à Paris
+
 <img width="216" height="265" alt="image" src="https://github.com/user-attachments/assets/3fea2272-05a7-4d12-8480-a380a54add63" />
 
 # Avec l'academie-du-recyclage
