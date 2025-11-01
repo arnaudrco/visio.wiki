@@ -5,6 +5,18 @@ wiki de la réparation à partir de Docu wiki : un moteur de recherche manque, j
 
 Beaucoup de tutos et de livres existent déjà ; je ne voulais pas refaire ce qui existe ; j'ai fait des listes des fiches déjà écrites en triant les réparations, les créations et des méthodes pour réparer. 
 
+# encyclopédie en ligne de la réparation
+Source [ifixit](https://fr.ifixit.com/)
+
+<img width="385" height="360" alt="image" src="https://github.com/user-attachments/assets/4bf3cfa3-704a-41ec-a38d-a638442b4dfa" />
+
+Les témoignages sont dans les histoires
+
+<img width="296" height="458" alt="image" src="https://github.com/user-attachments/assets/1ced54bb-476f-4e7d-8be8-205fb1b3da0b" />
+
+"Mon conseil : Il faut un peu tatônner pour déclipser les côtés sans rien casser, mais j'ai joint la photo pour aider à localiser les clips. Sinon, il faut un tournevis un peu long, car certains trous sont un peu profonds, et les tournevis à embout seront trop gros pour entrer dedans."
+
+
 # [Installation du wiki](https://github.com/arnaudrco/visio/wiki/Wiki)
 
 Une page d'aide sur la syntaxe du wiki http://fr.wikipedia.org/wiki/Aide:Syntaxe
