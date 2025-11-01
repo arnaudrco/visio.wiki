@@ -9,6 +9,10 @@ Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a r
 * tri des fiches Orsay et Bures pour les incorporer dans les fiches RCP
 * ajout de liens sur RCP sur les fiches RCO
 
+Pour être complétement compatible, j'utilise un convertisseur automatique (voir plus loin) ; plusieurs pages sont au format MEDIAWIKI comme [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki)
+
+https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration#installation-dun-convertisseur
+
 
 # encyclopédie en ligne de la réparation
 Source [ifixit](https://fr.ifixit.com/)
