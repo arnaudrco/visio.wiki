@@ -13,9 +13,14 @@ Pour être complétement compatible, j'utilise un [convertisseur](https://github
 
 <img width="216" height="265" alt="image" src="https://github.com/user-attachments/assets/3fea2272-05a7-4d12-8480-a380a54add63" />
 
+# Avec l'academie-du-recyclage
 
+Voici nos documents :
+https://academie-du-recyclage.fr/Statuts-de-l-association
+https://academie-du-recyclage.fr/Charte-des-Repair-Cafe
+https://academie-du-recyclage.fr/Reglement-Interieur-de-l-association
 
-
+Pour notre Wiki, il n'est pas encore prêt. Notre collègue est en train de mettre au point un formulaire pour faciliter l'écriture des fiches.
 
 # encyclopédie en ligne de la réparation
 Source [ifixit](https://fr.ifixit.com/)
