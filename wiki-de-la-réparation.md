@@ -3,7 +3,7 @@
 
 # Avec [Repair Café RCP5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
-Souvent nos visiteurs sont découragés. Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations pour montrer tout ce qu'il est possible de faire, même des réparations incroyables 
+Souvent nos visiteurs sont découragés. Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations pour montrer tout ce qu'il est possible de faire, même des [réparations incroyables](https://github.com/arnaudrco/exemples/wiki/R%C3%A9parations-incroyables) 
 
 * pas de réécriture pas de tutos vidéos qui existent déjà
 * tri des fiches Orsay et Bures pour les incorporer dans les fiches RCP
