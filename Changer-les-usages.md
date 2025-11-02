@@ -10,6 +10,13 @@ ChatGPT me répond : "C'est une excellente approche ! L'apprentissage continu pe
 
 En 2024 nous avions des étudiants de Paris Saclay bénévoles ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
 
+## Planifier
+
+"Il faut concilier la temporalité du projet et la temporalité du végétal". 
+
+<img width="1219" height="684" alt="image" src="https://github.com/user-attachments/assets/9af58a72-a46d-4e52-9d6c-147549a4b583" />
+
+
 # Changer en réparant
 
 [Actions Ecodélégués Orsay](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s) Qui souhaite apporter des idées ? Corinne fait déjà des animations couture. Gilles a présenté nos réparations. Yannick a installé des pièges pour frelons asiatiques
