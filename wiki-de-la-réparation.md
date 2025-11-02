@@ -2,11 +2,15 @@
 
 # wiki et innovation
 
-Les technologies subissent la "vallée de la mort" ; les réparations ont aussi leur passage difficile ; avec le repair café nous souhaitons donner de l'enthousiasme 
+Les technologies subissent la "vallée de la mort" ; les réparations ont aussi leur passage difficile ; la réussite est au bout !
 
 <img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/5bdbfa4d-d292-4f73-b178-73ece64b3518" />
 
+Réparation réussie
 
+<img width="253" height="199" alt="image" src="https://github.com/user-attachments/assets/82e6d440-6cbc-4b43-a1f9-2828c72e89c6" />
+
+Qui veut écrire des témoignages ou des histoires de réparation ? Étienne a remonté le moral de nombreux visiteurs. Avec Sylvain et nos amis parisiens nous travaillons sur une encyclopédie des réparations
 
 # Avec [Repair Café RCP5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
