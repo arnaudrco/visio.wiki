@@ -1,5 +1,12 @@
 [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# wiki et innovation
+
+Les technologies subissent la "vallée de la mort" ; les réparations ont aussi leur passage difficile ; avec le repair café nous souhaitons donner de l'enthousiasme 
+
+<img width="705" height="607" alt="image" src="https://github.com/user-attachments/assets/5bdbfa4d-d292-4f73-b178-73ece64b3518" />
+
+
 
 # Avec [Repair Café RCP5](https://repair-cafe-paris-05.ouvaton.org/w/doku.php?id=formation:documentation)
 
