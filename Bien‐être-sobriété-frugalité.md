@@ -12,7 +12,7 @@ En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair ca
 ## [planifier](https://github.com/anumby-source/jouets/wiki/Math#planifier) avant de construire
 ## mesurer sa [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 
-connaître sa [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) permet de mieux la réduite
+connaître sa [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) permet de mieux la réduire
 
 ## [Culture de la réparation](https://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=tech-repair:detail_appareils.pdf)
 
