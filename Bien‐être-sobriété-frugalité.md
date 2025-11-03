@@ -6,11 +6,13 @@ On ne peut pas tout lire ou toujours assister aux excellentes réflexions donné
 
 En 2024 nous avions des étudiants de Paris Saclay bénévoles pour le repair café Orsay ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
 
-# Bien-être, sobriété et frugalité
+# Sobriété et frugalité
 
-## mesurer sa consommation énergétique
+## suivre les conseils [numérique vert](https://github.com/arnaudrco/festisol/wiki#le-num%C3%A9rique-vert)
+## [planifier](https://github.com/anumby-source/jouets/wiki/Math#planifier) avant de construire
+## mesurer sa [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation)
 
-Voulez vous connaître votre [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) ?
+connaître sa [consommation énergétique](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation) permet de mieux la réduite
 
 ## [Culture de la réparation](https://repair-cafe-paris-05.ouvaton.org/w/lib/exe/fetch.php?media=tech-repair:detail_appareils.pdf)
 
