@@ -212,6 +212,8 @@ Je propose une action : contact Arnaud 07 82 60 65 27 ou mel arnaud@repaircafe-o
 
 # Changer les comportements
 
+Lire [décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
+
 ## motivation et pulsions
 
 Peut-on résister aux injonctions du striatum ? le striatum fait  que l'on veut toujours plus à manger, toujours plus de sexe, toujours plus de grosses voitures parce qu'il libère de la dopamine.
