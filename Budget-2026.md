@@ -10,6 +10,10 @@ Le bureau prépare un budget 2026.
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
 
+## dons
+
+dons pour WIKIPEDIA et FRAMASOFT
+
 ## achats ou formations
 
 une liste d’investissement possible, ou prévision avec des montants et les décider ou pas.
