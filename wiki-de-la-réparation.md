@@ -76,7 +76,10 @@ Pensez à cocher la case "MediaWiki". L'arborescence est en construction
 
 ## installation d'un convertisseur
 
-Pour convertir markdown en mediawiki, installer pandoc
+<img width="814" height="191" alt="image" src="https://github.com/user-attachments/assets/37286a90-a11f-4fd3-b0be-f8e5df1cfc0d" />
+
+
+Pour convertir markdown en mediawiki, installer pandoc ; pour Linux c'est rapide 
 
     sudo apt-get install pandoc
 
