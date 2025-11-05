@@ -2,7 +2,7 @@
 
 # Mesure de la fidélisation
 
-RCO participe au projet [mobilisation-transition-écologique-de-paris-saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
+RCO participe au projet [mobilisation-transition-écologique-de-paris-saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay). La fidélisation se mesure avec notre outil intranet KAWAPP 
 
 ## les raisons de venir
 
@@ -27,7 +27,7 @@ Malheureusement certains tombent en panne très peu de temps après leur sortie.
 
 Il faudra :
 
-    s'assurer que la réparation est toujours effective environ  1 mois après la réparation pour les appareils à risque
+    s'assurer que la réparation est toujours effective quelques mois après la réparation pour les appareils à risque
     inciter les usagers à nous signaler tout défaut (même s'ils ne souhaitent pas revenir nous voir !).
     désigner des référents qui contrôleront les réparations "a risque" pour les "jeunes" réparateurs.
 
