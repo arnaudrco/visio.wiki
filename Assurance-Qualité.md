@@ -2,9 +2,11 @@
 
 # Mesure de la fidélisation
 
+RCO participe au projet [mobilisation-transition-écologique-de-paris-saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
+
 ## les raisons de venir
 
-les raisons premières de venir pas forcément écologiques au départ 
+les raisons premières de venir pas forcément écologiques au départ : raison économique, attachement à un objet de valeur sentimentale
 
 ## effet indirect du passage au repair café
 
