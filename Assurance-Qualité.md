@@ -2,7 +2,9 @@
 
 # Mesure de la fidélisation
 
-RCO participe au projet [mobilisation-transition-écologique-de-paris-saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay). La fidélisation se mesure avec notre outil intranet KAWAPP 
+<img width="286" height="176" alt="image" src="https://github.com/user-attachments/assets/b9b7af9a-ddc0-4cca-a98a-45398799b9f4" />
+
+Nous ne sommes pas des commerciaux ! La fidélisation se mesure avec notre outil intranet KAWAPP. RCO participe au projet [mobilisation-transition-écologique-de-paris-saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay) et cherche à quantifier son impact.
 
 ## les raisons de venir
 
