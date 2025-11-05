@@ -238,7 +238,7 @@ Actions proposées dans climat-synthese-vulgarisee-giec du 6ème rapport du GIEC
 
 Livre de Jancovici sur le Shift Project
 
-Timothée Parrique Ralentir ou périr: L'économie de la [décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
+Timothée Parrique Ralentir ou périr: L'économie de la [décroissance](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)(https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
 
 Merci à Chris de Bures pour sa compilation
 
