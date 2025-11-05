@@ -4,7 +4,7 @@
 
 # Le climat et le repair café Orsay
 
-Par rapport à d'autres associations, le repair café Orsay se positionne et agit localement, il n'agit pas directement sur le système ou les organismes politiques, mais sur les objets sans hésiter à travailler manuellement ; il est sur un créneau bien défini : nous nous amusons à réparer et à discuter convivialement. Les personnes qui viennent nous voir ne le font pas toujours pour l'écologie ( voir [fidélisation](https://github.com/arnaudrco/visio/wiki/Assurance-Qualit%C3%A9#mesure-de-la-fid%C3%A9lisation) ) mais cela n'empêche pas de participer à [Mobilisation Transition écologique ](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay) de Paris Saclay et à comprendre ensemble l'environnement
+Avis personnel : Par rapport à d'autres associations, le repair café Orsay se positionne et agit localement, il n'agit pas directement sur le système ou les organismes politiques, mais sur les objets sans hésiter à travailler manuellement ; il est sur un créneau bien défini : nous nous amusons à réparer et à discuter convivialement. Les personnes qui viennent nous voir ne le font pas toujours pour l'écologie ( voir [fidélisation](https://github.com/arnaudrco/visio/wiki/Assurance-Qualit%C3%A9#mesure-de-la-fid%C3%A9lisation) ) mais cela n'empêche pas de participer à [Mobilisation Transition écologique ](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay) de Paris Saclay et à comprendre ensemble l'environnement
 
 ## réparer plutôt que détruire
 
