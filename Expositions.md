@@ -2,6 +2,8 @@
 
 # animations culturelles
 
+Merci à Fred de Bures pour les photos
+
 réalisation de projet en lien avec l'environnement
 
 Vasilisa est venue pour avoir de l'aide pour concrétiser un projet artistique ; nous sommes en contact avec des eco délégués, les projets des Olympiades de Physique, des TIPE 
