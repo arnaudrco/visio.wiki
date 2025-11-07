@@ -4,7 +4,9 @@
 
 Comment accueillir des profils très différents ? Pas facile de montrer la mise en œuvre en pratique par le numérique pour une artiste. J'avais préparé un [détecteur à ultrasons](https://github.com/anumby-source/raspberry-pico/wiki#changer-la-couleur-avec-votre-main) pour les "murs murmurants" . Merci à Fred de Bures pour les photos
 
-réalisation de projet en lien avec l'environnement
+## Passage de l'idée à la réalisation
+
+La réalisation de projets en lien avec l'environnement n'est pas facile pour un néophite. Avec un assemblage de briques comme un détecteur de distance un lecteur MP3 et un moteur pas à pas des maquettes sont rapidement réalisables
 
 Vasilisa est venue pour avoir de l'aide pour concrétiser un projet artistique ; nous sommes en contact avec des eco délégués, les projets des Olympiades de Physique, des TIPE 
 
