@@ -8,5 +8,17 @@ Vasilisa est venue pour avoir de l'aide pour concrétiser un projet artistique ;
 
 Exposition de Vasilisa Nikiforova
 
+## Fresque 
+
+"la métamorphose de la poubelle jaune"
+
+<img width="815" height="683" alt="image" src="https://github.com/user-attachments/assets/dc6b3b69-1036-4f98-98b4-f37abbf6b843" />
+
+ou
+
+<img width="435" height="345" alt="image" src="https://github.com/user-attachments/assets/3c3adeee-fda4-4150-8c69-8415c2188f8e" />
+
+## Main
+
 <img width="610" height="744" alt="image" src="https://github.com/user-attachments/assets/5a3242ab-8b66-4be6-933d-362aec0fdbed" />
 
