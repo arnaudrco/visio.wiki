@@ -4,7 +4,9 @@
 
 réalisation de projet en lien avec l'environnement
 
-eco délégué, Olympiade, TIPE
+Vasilisa est venue pour avoir de l'aide pour concrétiser un projet artistique ; nous sommes en contact avec des eco délégués, les projets des Olympiades de Physique, des TIPE 
+
+Exposition de Vasilisa Nikiforova
 
 <img width="610" height="744" alt="image" src="https://github.com/user-attachments/assets/5a3242ab-8b66-4be6-933d-362aec0fdbed" />
 
