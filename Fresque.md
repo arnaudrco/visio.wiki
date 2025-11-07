@@ -4,6 +4,10 @@
 
 Tout n'est pas noté ! Nous avons beaucoup réparé au Repair café d'Orsay :+1:  chaque bénévole peut proposer des projets, monter un nouveau repair café, m'envoyer quelques photos d'une réparation réussie ou demander des conseils pour en discuter autour d'un café. Petit résumé de nos activités. La Fresque des évènements reprend quelques articles du blog de 2019 comme les [travaux d'été](https://www.repaircafe-orsay.org/travaux-dete/) et propose des activités. 
 
+Des fresques dans [Expositions](https://github.com/arnaudrco/visio/wiki/Expositions)
+
+
+
 ![image](https://github.com/arnaudrco/visio/assets/90700891/84a2bd02-fd1c-415a-927a-d4419248c6c2)
 
 Liste complète Animations-2024 [ICI](https://github.com/arnaudrco/visio/wiki/Animations-2024)
