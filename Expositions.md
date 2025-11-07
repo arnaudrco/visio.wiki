@@ -2,7 +2,7 @@
 
 # animations culturelles
 
-Merci à Fred de Bures pour les photos
+Comment accueillir des profils très différents ? Pas facile de montrer la mise en œuvre en pratique par le numérique pour une artiste. J'avais préparé un [détecteur à ultrasons](https://github.com/anumby-source/raspberry-pico/wiki#changer-la-couleur-avec-votre-main) pour les "murs murmurants" . Merci à Fred de Bures pour les photos
 
 réalisation de projet en lien avec l'environnement
 
