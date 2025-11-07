@@ -3,3 +3,20 @@
 <img width="252" height="107" alt="image" src="https://github.com/user-attachments/assets/e7a6cf75-e00b-4747-a68e-270a7c593b01" />
  
 Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est preparé et compétent pour ça ? Car je pense que les gens en général sont déjà informés des bonnes pratiques à adopter. Ce qui rend la com à ce sujet extrêmement compliqué sans passer pour un donneur de leçons ou un rabat-joie (ce qui serait contre productif). Donner un déclic au gens pour la mise en pratique c'est très compliqué car c'est au cas par cas (Sûrement plus complexe que des réparations 😅)
+
+
+1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
+1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
+1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
+1. [Organigramme](https://github.com/arnaudrco/visio/wiki/Organigramme)
+1. [Tiers Lieu 2020](https://github.com/arnaudrco/visio/wiki/Tiers-Lieu)
+1. [Zéro déchet 2021](https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet)
+1. [Visio OTOMAT 2021-2022](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Low-Tech 2023](https://github.com/arnaudrco/visio/wiki/Low-Tech)
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
+1. [changer-les-usages](https://github.com/arnaudrco/visio/wiki/CLIMAT#changer-les-usages)
+1. [Repair Café à Gometz le Chatel](https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL)
+1. [Olympiade et appels à projets](https://github.com/arnaudrco/visio/wiki/OLYMPIADE)
+*   [Video](https://github.com/arnaudrco/visio/wiki/Video)
+*  [Mode-d'emploi-pour-ajouter-des-animations](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations)
+*  [Mode-d'emploi-pour-ajouter-des-articles](https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-articles)
