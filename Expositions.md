@@ -26,3 +26,12 @@ ou
 
 <img width="610" height="744" alt="image" src="https://github.com/user-attachments/assets/5a3242ab-8b66-4be6-933d-362aec0fdbed" />
 
+# Casse tête 3D
+
+Avec Alba
+
+<img width="677" height="189" alt="image" src="https://github.com/user-attachments/assets/690c1693-f2c5-4a8a-b5f0-c8bbfa73f554" />
+
+Avec Laurent: puzzles en 3D réalisés avec des cubes en bois
+
+
