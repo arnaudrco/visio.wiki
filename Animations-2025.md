@@ -11,6 +11,12 @@ Marianne
 
 https://framadate.org/bbfnP51QdSzRf2Lu
 
+# Séance SIOM octobre 2025
+
+un bilan quantitatif des ateliers menés par le Repair Café Orsay au [SIOM](https://github.com/arnaudrco/exemples/wiki/SIOM) de Saclay en 2025.
+ 
+Au total sur l’année 2025, près de 230 kg de déchets évités. 58 visiteurs différents sur les séances de juillet, août, septembre, octobre, pour 66 objets traités. Jusqu’à 15 objets apportés par séance (le 19-07), on a été débordés et on n’a pas pu tous les traiter...
+
 # Repair café [Centrale Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) lundi 8 décembre 2025 
 
 9H à 16H30 à Centrale-Supelec
