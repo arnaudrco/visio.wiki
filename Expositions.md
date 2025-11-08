@@ -34,4 +34,6 @@ Avec Alba
 
 Avec Laurent: puzzles en 3D réalisés avec des cubes en bois
 
+<img width="388" height="466" alt="image" src="https://github.com/user-attachments/assets/b4bb6409-e315-4d5c-a774-243f24612e64" />
 
+Cube soma casse-tête du cube de Soma inventé par le danois Piet Hein en 1933 : 7 pièces faites de cubes. 
