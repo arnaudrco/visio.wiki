@@ -2,7 +2,7 @@
 
 # 2019 
 
-Création du repair café Orsay
+Création du repair café Orsay avec Patrick ( secrétaire ), Jean ( président ) et sa fille Agathe ( trésorière )
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/e80e422a-a91e-48bc-91cb-79e9210f9260)
 
