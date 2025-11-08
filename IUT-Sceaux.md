@@ -6,3 +6,5 @@ On vous écrit aujourd'hui car on aimerait mieux connaître votre association et
 * Quelles ont été vos principales motivations qui vous ont poussé à ouvrir votre propre Repair Café ? - 
 * Quels dispositifs aviez vous mis en place pour mener à bien ce projet ? statut choisi et pourquoi ? local payant? investissement nécessaire? (dimension économique) - 
 * Avez vous rencontré des contraintes qui ont pu ou failli freiner votre projet de Repair café?
+
+Michael,  Arthur et Lucandy
