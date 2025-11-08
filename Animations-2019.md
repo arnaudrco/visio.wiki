@@ -12,6 +12,7 @@ Première journée des associations à Orsay
 
 Au départ, nous nous sommes réunis entre amis : autour d'un gâteau partagé, nous avons tracé les grandes lignes de l'organisation ; très vite le COVID est arrivé mais nous avons reconfiguré les réparations sur les appareils essentiels comme les fours ou les plaques de cuisson, et organisé des auto formations ...
 
+Et voila un nouveau Repair Café était lancé !
 
 1. [Animations-2024](https://github.com/arnaudrco/visio/wiki/Animations-2024)
 1. [Animations-2023](https://github.com/arnaudrco/visio/wiki/Animations-2023)
