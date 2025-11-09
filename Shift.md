@@ -4,6 +4,19 @@
  
 Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est preparé et compétent pour ça ? Car je pense que les gens en général sont déjà informés des bonnes pratiques à adopter. Ce qui rend la com à ce sujet extrêmement compliqué sans passer pour un donneur de leçons ou un rabat-joie (ce qui serait contre productif). Donner un déclic au gens pour la mise en pratique c'est très compliqué car c'est au cas par cas (Sûrement plus complexe que des réparations 😅)
 
+<img width="153" height="134" alt="image" src="https://github.com/user-attachments/assets/cf557228-4076-4332-988c-9e2afb23d28a" />
+
+L’association est indépendante de toute institution politique ou religieuse
+
+# actions du SHFT qui intéressent le RCO
+
+# actions de réparations qui intéressent le SHIFT
+
+# Fait ce qu'il te plaît, fais ce que tu veux
+
+L'art de persuader consiste autant en celui d'agréer qu'en celui de convaincre.
+
+Blaise Pascal
 
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
