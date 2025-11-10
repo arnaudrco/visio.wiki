@@ -8,11 +8,17 @@ Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est prep
 
 L’association est indépendante de toute institution politique ou religieuse
 
-# actions du SHFT qui intéressent le RCO
+# actions du SHFT 
 
-# actions de réparations qui intéressent le SHIFT
+actions du SHFT qui intéressent le RCO
+
+# actions de réparations
+
+actions de réparations qui intéressent le SHIFT
 
 # Fait ce qu'il te plaît, fais ce que tu veux
+
+Tu fais comme tu veux, disais-je à ma grand-mère 
 
 L'art de persuader consiste autant en celui d'agréer qu'en celui de convaincre.
 
