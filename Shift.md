@@ -2,7 +2,7 @@
 
 <img width="252" height="107" alt="image" src="https://github.com/user-attachments/assets/e7a6cf75-e00b-4747-a68e-270a7c593b01" />
  
-Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est preparé et compétent pour ça ? Car je pense que les gens en général sont déjà informés des bonnes pratiques à adopter. Ce qui rend la com à ce sujet extrêmement compliqué sans passer pour un donneur de leçons ou un rabat-joie (ce qui serait contre productif). Donner un déclic au gens pour la mise en pratique c'est très compliqué car c'est au cas par cas (Sûrement plus complexe que des réparations 😅)
+Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est preparé et compétent pour ça ? Car je pense que les gens en général sont déjà informés des bonnes pratiques à adopter. Ce qui rend la com à ce sujet extrêmement compliquée sans passer pour un donneur de leçons ou un rabat-joie (ce qui serait contre productif). Donner un déclic aux gens pour la mise en pratique c'est très compliqué car c'est au cas par cas (Sûrement plus complexe que des réparations 😅)
 
 <img width="153" height="134" alt="image" src="https://github.com/user-attachments/assets/cf557228-4076-4332-988c-9e2afb23d28a" />
 
@@ -10,9 +10,10 @@ L’association est indépendante de toute institution politique ou religieuse
 
 # actions du SHFT 
 
-actions du SHFT qui intéressent le RCO
+actions du SHIFT qui intéressent le RCO
 
 # actions de réparations
+TEST JO
 
 actions de réparations qui intéressent le SHIFT
 
