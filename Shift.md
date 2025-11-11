@@ -10,21 +10,17 @@ L’association est indépendante de toute institution politique ou religieuse
 
 # actions du SHIFT 
 
-Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT veut agir pour une transition pour réduire nos émissions de carbone
+Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT veut agir pour une transition pour réduire nos émissions de carbone. Regardons les actions du SHIFT qui intéressent le RCO. 
 
-actions du SHIFT qui intéressent le RCO. 
+<img width="493" height="832" alt="image" src="https://github.com/user-attachments/assets/0101cb84-5492-4155-802f-5884e7b5480f" />
 
-<img width="720" height="1440" alt="image" src="https://github.com/user-attachments/assets/ca5d38f1-436b-4b21-9554-31f9dd376413" />
-
+[ autres, académique, a lister ]
 
 # actions de réparations
 
-Le RCO encourage la sobriété. "Ne pas jeter" est la meilleure façon d'éliminer les déchets. 
+Quelles actions de réparations intéressent le SHIFT ? Le RCO encourage la sobriété. "Ne pas jeter" est la meilleure façon d'éliminer les déchets. 
 
 numérique : Éviter de jeter des ordinateurs obsolètes 
-
-
-actions de réparations qui intéressent le SHIFT
 
 # Fait ce qu'il te plaît, fais ce que tu veux
 
