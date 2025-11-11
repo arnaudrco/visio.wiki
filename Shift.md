@@ -9,33 +9,25 @@ Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est prep
 L’association est indépendante de toute institution politique ou religieuse
 
 # Reflexion Générale
-Jeter : pas question ! (mais parfois inévitable ..)  
+Au delà de la réparation 
 
-La production à grande échelle intègre de plus en plus souvent un protocole de dépollution et de recyclage dès la conception. Généralement, Toute chose fabriquée pour le grand public finit tôt ou tard au recyclage.
+Aujourd’hui, la production à grande échelle intègre de plus en plus le recyclage dès la conception. Au final, tout objet fabriqué pour le grand public finit, tôt ou tard, par être recyclé.
+Du point de vue écologique, le rôle d’un Repair Café  dépasse le plaisir de la réparation. Il s’agit surtout d’éviter un rachat.
 
-D'un point de vue écologique, le rôle d’un Repair Café (au delà du réel plaisir de la réparation) n’est pas tant de sauver les objets, mais permet d’empêcher d’en acheter de nouveaux. 
-Deux moyens permettent d’y parvenir :
+Pour cela, deux démarches se complètent :
+    1. Réparer : prolonger la vie des objets avant leur fin de cycle.
+    2. Repenser nos besoins : se demander si l’on peut s’en passer.
 
-1) Réparer : cela prolonge temporairement la vie d’un objet, même si celui-ci finira tôt ou tard au recyclage.  
-2) Essayer, si possible, de s’en passer.
+Par exemple, après deux micro-ondes tombés en panne coup sur coup, j’ai décidé de ne plus en avoir du tout… et finalement, cela ne m’a demandé aucun effort particulier.
 
-Personnellement, après deux micro-ondes tombés en panne coup sur coup, j’ai tenté de m’en passer complètement. Je pensais que ca serait pas pratique, mais finalement, cela n’a posé aucun problème.
+d'une certaine manière, la réparation, bien qu'essentielle, peut aussi entretenir notre dépendance aux appareils et n'est pas incompatible avec une réflexion sur nos besoins d'équipements.
+particulierement pour les objets trop fragiles ou trop complexes ; Aspirateurs sans fil, robots-aspirateurs, imprimantes, robots de cuisine, sont souvent difficiles à entretenir. En limiter le nombre c’est déjà agir pour la transition écologique.
 
-La réparation bien qu'indispensable, peut aussi entretenir notre dépendance aux appareils. On peut alors se sentir légitime d’en acheter un neuf, après avoir “sauvé” plusieurs fois l’ancien.
-Ou dit autrement ; la réparation est essentielle mais pourrait s'accompagner d'une réflexion sur nos besoins d'équipements
+Une piste souvent oubliée est le co-partage.
+Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement : nettoyeur vapeur, shampouineuse, décapeur, imprimante… Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction.
+Le cas de la voiture électrique (souvent cité par le Shift Project) l’illustre bien : remplacer 100 % du parc thermique par des véhicules électriques individuels n’a pas de sens. En revanche, une voiture électrique partagée peut être une réelle solution.
 
-Certains appareils, fragiles ou irréparables, posent particulièrement problème : robots-aspirateurs, aspirateurs sans fil, imprimantes, cafetières trop complexes, etc. Sans parler de la multiplication d’appareils de cuisson ; air-fryer, robots-cuisinier micro-ondes, plaques, fours… 
-
-Limiter le nombre d’appareils est tout aussi crucial pour la transition écologique. 
-Jeter, pourquoi pas, à condition de racheter (ou non) de manière réfléchie et seulement si c’est nécessaire.
-
-Sans devenir minimaliste, l'idée est de poser la question : “Ai-je vraiment besoin de ce truc ?”
-
-Une piste, souvent sous-estimée, est le "co-partage". Dans une résidence, pourquoi pas faire circuler les objets utilisés ponctuellement. comme par exemple un nettoyeurs vapeur, shampouineuses, décolleuses de papier peint… Ces outils se prêtent facilement à une utilisation partagée, car leur usage est peu fréquent. Cette démarche ne prive personne et permet de lutter efficacement contre la surproduction.
-
-Le cas de la voiture électrique (souvent pris en exemple par le "Shift project") l’illustre bien : remplacer 100% du parc thermique par des voitures électriques individuelles est irréaliste et non souhaitable. En revanche, la voiture électrique partagée est une solution cohérente avec les enjeux actuels.
-
-Les Repair Cafés, ancrés sur le terrain, pourraient devenir des relais précieux pour diffuser subtilement les idées portées par le Shift project : sobriété, réparabilité, coopération. Reste à trouver les bons mots pour sensibiliser nos visiteurs, sans être moralisateur, qu’il est à la fois urgent et désirable de changer nos habitudes dans la mesure du possible
+Les Repair Cafés, ancrés sur le terrain, peuvent devenir des intermédiaires pour diffuser subtilement les idées portées par le Shift project : sobriété, réparabilité, coopération. En apprenant à trouver les mots justes pour sensibiliser nos visiteurs sans être moralisateur.
   
 
 # actions du SHIFT 
