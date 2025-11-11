@@ -8,12 +8,21 @@ Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est prep
 
 L’association est indépendante de toute institution politique ou religieuse
 
-# actions du SHFT 
+# actions du SHIFT 
 
-actions du SHIFT qui intéressent le RCO
+Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT veut agir pour une transition pour réduire nos émissions de carbone
+
+actions du SHIFT qui intéressent le RCO. 
+
+<img width="720" height="1440" alt="image" src="https://github.com/user-attachments/assets/ca5d38f1-436b-4b21-9554-31f9dd376413" />
+
 
 # actions de réparations
-TEST JO
+
+Le RCO encourage la sobriété. "Ne pas jeter" est la meilleure façon d'éliminer les déchets. 
+
+numérique : Éviter de jeter des ordinateurs obsolètes 
+
 
 actions de réparations qui intéressent le SHIFT
 
