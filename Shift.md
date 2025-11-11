@@ -52,7 +52,21 @@ Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT veut agir p
 
 Quelles actions de réparations intéressent le SHIFT ? Le RCO encourage la sobriété. "Ne pas jeter" est la meilleure façon d'éliminer les déchets. 
 
-numérique : Éviter de jeter des ordinateurs obsolètes 
+## [numérique](https://theshiftproject.org/thematiques/numerique/)
+
+Éviter de jeter des ordinateurs obsolètes 
+
+## [energie](https://theshiftproject.org/thematiques/energie/)
+
+réduire la consommation en ayant une meilleure mesure
+
+## [Agriculture & Alimentation](https://theshiftproject.org/thematiques/agriculture/)
+
+jardins et planter des arbres
+
+## [Emploi, formation & enseignement](https://theshiftproject.org/thematiques/emploi/)
+
+formations à la réparation
 
 # Fait ce qu'il te plaît, fais ce que tu veux
 
