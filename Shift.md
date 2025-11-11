@@ -9,19 +9,19 @@ Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est prep
 L’association est indépendante de toute institution politique ou religieuse
 
 # Reflexion Générale
-Au delà de la réparation 
+Au delà de la réparation,
 
-Aujourd’hui, la production à grande échelle intègre de plus en plus le recyclage dès la conception. Au final, tout objet fabriqué pour le grand public finit, tôt ou tard, par être recyclé.
-Du point de vue écologique, le rôle d’un Repair Café  dépasse le plaisir de la réparation. Il s’agit surtout d’éviter un rachat.
+Aujourd’hui, la production à grande échelle intègre de plus en plus le recyclage dès la conception. Au final, tout objet fabriqué pour le grand public finit tôt ou tard par être recyclé.
 
-Pour cela, deux démarches se complètent :
-    1. Réparer : prolonger la vie des objets avant leur fin de cycle.
-    2. Repenser nos besoins : se demander si l’on peut s’en passer.
+Du point de vue écologique, le rôle d’un Repair Café dépasse le plaisir de la réparation. Il s’agit surtout d’éviter un rachat.
+Deux démarches se complètent :
+1) Réparer : prolonger la vie des objets avant leur fin de cycle.
+2) Repenser nos besoins : se demander si l’on peut s’en passer.
 
 Par exemple, après deux micro-ondes tombés en panne coup sur coup, j’ai décidé de ne plus en avoir du tout… et finalement, cela ne m’a demandé aucun effort particulier.
 
 d'une certaine manière, la réparation, bien qu'essentielle, peut aussi entretenir notre dépendance aux appareils et n'est pas incompatible avec une réflexion sur nos besoins d'équipements.
-particulierement pour les objets trop fragiles ou trop complexes ; Aspirateurs sans fil, robots-aspirateurs, imprimantes, robots de cuisine, sont souvent difficiles à entretenir. En limiter le nombre c’est déjà agir pour la transition écologique.
+particulierement pour les objets trop fragiles ou trop complexes ; Aspirateurs sans fil, robots-aspirateurs, imprimantes, robots de cuisine, qui sont souvent difficiles à entretenir. Limiter leur nombre c’est déjà agir pour la transition écologique.
 
 Une piste souvent oubliée est le co-partage.
 Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement : nettoyeur vapeur, shampouineuse, décapeur, imprimante… Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction.
