@@ -42,11 +42,7 @@ Les Repair Cafés, ancrés sur le terrain, pourraient devenir des relais précie
 
 # actions du SHIFT 
 
-Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT veut agir pour une transition pour réduire nos émissions de carbone. Regardons les actions du SHIFT qui intéressent le RCO. 
-
-<img width="493" height="832" alt="image" src="https://github.com/user-attachments/assets/0101cb84-5492-4155-802f-5884e7b5480f" />
-
-[ autres, académique, a lister ]
+Manuel m'a demandé de lui expliquer les actions du SHIFT . Le SHIFT se présente comme un groupe de réflexion veut agir pour une transition pour réduire nos émissions de carbone. Les actions du SHIFT intéressent le RCO. 
 
 # actions de réparations
 
