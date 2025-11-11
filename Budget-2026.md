@@ -10,6 +10,10 @@ Le bureau prépare un budget 2026.
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
 
+# Banque d'appareils à prêter
+
+beaucoup d'appareils de mesures ou de tests sont coûteux ; nous allons les prêter au sein de l'association ; j'avais testé à Orsay et Bures une procédure pour Connaitre-sa-consommation avec les [OWL](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation#montage-owl-au-niveau-du-disjoncteur) avec un chèque non encaissé de la valeur de l'appareil ; si l'emprunteur rend l'appareil, le chèque est simplement détruit 
+
 ## dons
 
 dons pour WIKIPEDIA et FRAMASOFT
