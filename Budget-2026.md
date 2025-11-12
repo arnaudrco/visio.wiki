@@ -10,9 +10,15 @@ Le bureau prépare un budget 2026.
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
 
-# Banque d'appareils à prêter
+# Suggestions
+
+## Banque d'appareils à prêter
 
 beaucoup d'appareils de mesures ou de tests sont coûteux ; nous allons les prêter au sein de l'association ; j'avais testé à Orsay et Bures une procédure pour Connaitre-sa-consommation avec les [OWL](https://github.com/arnaudrco/exemples/wiki/Connaitre-sa-consommation#montage-owl-au-niveau-du-disjoncteur) avec un chèque non encaissé de la valeur de l'appareil ; si l'emprunteur rend l'appareil, le chèque est simplement détruit 
+
+## [co partage](https://github.com/arnaudrco/visio/wiki/Shift#reflexion-g%C3%A9n%C3%A9rale)
+
+"Une piste souvent oubliée est le co-partage. Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement : nettoyeur vapeur, shampouineuse, décapeur, imprimante… Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction. Le cas de la voiture électrique (souvent cité par le Shift Project) l’illustre bien : remplacer 100 % du parc thermique par des véhicules électriques individuels n’a pas de sens. En revanche, une voiture électrique partagée peut être une réelle solution."
 
 ## dons
 
