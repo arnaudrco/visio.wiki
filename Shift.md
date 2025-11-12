@@ -24,8 +24,8 @@ d'une certaine manière, la réparation, bien qu'essentielle, peut aussi entrete
 particulierement pour les objets trop fragiles ou trop complexes ; Aspirateurs sans fil, robots-aspirateurs, imprimantes, robots de cuisine, qui sont souvent difficiles à entretenir. Limiter leur nombre c’est déjà agir pour la transition écologique.
 
 Une piste souvent oubliée est le co-partage.
-Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement : nettoyeur vapeur, shampouineuse, décapeur, imprimante… Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction.
-Le cas de la voiture électrique (souvent cité par le Shift Project) l’illustre bien : remplacer 100 % du parc thermique par des véhicules électriques individuels n’a pas de sens. En revanche, une voiture électrique partagée peut être une réelle solution.
+Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement ; Nettoyeur vapeur, shampouineuse, décapeur, imprimante...  Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction.
+Le cas de la voiture électrique (souvent cité par le Shift Project) l’illustre bien : remplacer 100% du parc thermique par des véhicules électriques individuels n’a pas de sens. En revanche, une voiture électrique partagée peut être une réelle solution.
 
 Les Repair Cafés, ancrés sur le terrain, peuvent devenir des intermédiaires pour diffuser subtilement les idées portées par le Shift project : sobriété, réparabilité, coopération. En apprenant à trouver les mots justes pour sensibiliser nos visiteurs sans être moralisateur.
   
