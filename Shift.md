@@ -56,6 +56,10 @@ formations à la réparation
 
 # Fait ce qu'il te plaît, fais ce que tu veux
 
+* Dimension solidaire 
+* conseil 
+* partage
+
 Tu fais comme tu veux, disais-je à ma grand-mère 
 
 L'art de persuader consiste autant en celui d'agréer qu'en celui de convaincre.
