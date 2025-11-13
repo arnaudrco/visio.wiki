@@ -6,7 +6,14 @@ Question de Jocelyn : Pour le shift je connais bien : est-ce que le RCO est prep
 
 <img width="153" height="134" alt="image" src="https://github.com/user-attachments/assets/cf557228-4076-4332-988c-9e2afb23d28a" />
 
-L’association est indépendante de toute institution politique ou religieuse
+L’association est indépendante de toute institution politique ou religieuse. L'action du Repair Café Orsay est
+
+* locale
+* concréte
+* solidaire
+
+Nous agissons localement tout en rayonnant sur d'autres repair café autour de nous ou avec des animations, nous réparons des objets concréts sans hésiter à réaliser des travaux manuels et à réfléchir à des méthodes complexes de réparation, nous sommes solidaires pour aider tous ceux qui viennent de façon conviviale et ayant aussi des actions "hors les murs"... 
+
 
 # Reflexion Générale
 Au delà de la réparation,
