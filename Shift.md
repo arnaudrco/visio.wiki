@@ -12,7 +12,7 @@ L’association est indépendante de toute institution politique ou religieuse. 
 * concréte
 * solidaire
 
-Nous agissons localement tout en rayonnant sur d'autres repair café autour de nous ou avec des animations, nous réparons des objets concréts sans hésiter à réaliser des travaux manuels et à réfléchir à des méthodes complexes de réparation, nous sommes solidaires pour aider tous ceux qui viennent de façon conviviale et ayant aussi des actions "hors les murs"... 
+Nous agissons localement tout en rayonnant sur d'autres repair-cafés autour de nous ou avec des animations, nous réparons des objets concréts sans hésiter à réaliser des travaux manuels et à réfléchir à des méthodes complexes de réparation, nous sommes solidaires pour aider tous ceux qui viennent de façon conviviale et ayant aussi des actions "hors les murs"... 
 
 
 # Reflexion Générale
