@@ -56,7 +56,7 @@ formations à la réparation
 
 # Fait ce qu'il te plaît, fais ce que tu veux
 
-* Dimension solidaire 
+* solidarité 
 * conseil 
 * partage
 
