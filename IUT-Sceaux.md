@@ -6,6 +6,22 @@ On vous écrit aujourd'hui car on aimerait mieux connaître votre association et
 * Quelles ont été vos principales motivations qui vous ont poussé à ouvrir votre propre Repair Café ? - 
 * Quels dispositifs aviez vous mis en place pour mener à bien ce projet ? statut choisi et pourquoi ? local payant? investissement nécessaire? (dimension économique) - 
 * Avez vous rencontré des contraintes qui ont pu ou failli freiner votre projet de Repair café?
+* N’importe qui peut s’inscrire en tant que bénévole ou faut-il déjà des compétences en réparation ?
+* Comment trouvez vous les fonds pour vous  procurez les objets et instruments pour réparer ? (thème économique)
+* Quels freins existent encore à la réparation textile (coût, temps, savoir-faire…) ?
+* Les réparations sont-elles faites dans une logique de durabilité ou juste de dépannage ?
+* Les bénévoles peuvent-ils refuser une réparation, et pour quelles raisons (état du vêtement, sécurité, manque de matériel, etc.) ?
+* Aviez-vous une estimation de la quantité d'objets sauvés de la poubelle grâce à vos ateliers ?
+* Quels leviers faudrait-il activer pour que la réparation devienne un réflexe plus courant chez les consommateurs ?
+* Est-ce que les clients en sortant de vos ateliers, sont plus responsables ?
+* Comment percevez-vous le rôle du reconditionnement dans la transition écologique ?
+* Quelles sont les grands défis autres que l'écologie auquel vous faites face ?
+
+* Est-ce que les tendances de consommation actuelle s'orientent plus vers le reconditionnement ou plus vers l'achat de produits neuf ?
+
+* Quelles sont vos liens avec les autres entreprises ?
+
+* Pensez-vous qu’il soit possible de parvenir un jour à un accord entre vos démarches et les intérêts économiques des fabricants ?
 
 Michael,  Arthur et Lucandy
 
