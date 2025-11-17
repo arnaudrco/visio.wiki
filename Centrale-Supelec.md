@@ -4,7 +4,7 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
 
 
-# Sondage 
+# [Sondage](https://framadate.org/bbfnP51QdSzRf2Lu) 
 
 Voici un sondage qu'on gardera toute l'année 2025-2026 (même lien toute l'année, je rajouterai des dates au fur et à mesure).
 Merci de vous inscrire quand vous savez être disponible !
