@@ -16,6 +16,8 @@ https://framadate.org/bbfnP51QdSzRf2Lu
 
 # [Tableur](https://github.com/arnaudrco/visio/blob/main/OrganisationCentraleSupelec.xlsx) 
 
+Nous avons un tableau Excel partagé pour les outils/objets
+
 <img width="813" height="102" alt="image" src="https://github.com/user-attachments/assets/73925161-5a09-4c5f-95be-5ae7e66a1902" />
 
 
