@@ -2,6 +2,12 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Faut-il creuser ?
+
+<img width="559" height="448" alt="image" src="https://github.com/user-attachments/assets/928c6a01-e7c0-4d95-a9d1-831d352181f5" />
+
+ "creuse bébé creuse" ; avant de creuser peut-être commencer par être plus sobre et suffisant ; suivez nos conseils pour réduire vos déchets et la consommation !
+
 # [Bien‐être sobriété frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 
 
