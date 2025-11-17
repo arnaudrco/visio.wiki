@@ -16,12 +16,10 @@ On vous écrit aujourd'hui car on aimerait mieux connaître votre association et
 * Est-ce que les clients en sortant de vos ateliers, sont plus responsables ?
 * Comment percevez-vous le rôle du reconditionnement dans la transition écologique ?
 * Quelles sont les grands défis autres que l'écologie auquel vous faites face ?
-
 * Est-ce que les tendances de consommation actuelle s'orientent plus vers le reconditionnement ou plus vers l'achat de produits neuf ?
-
 * Quelles sont vos liens avec les autres entreprises ?
-
 * Pensez-vous qu’il soit possible de parvenir un jour à un accord entre vos démarches et les intérêts économiques des fabricants ?
+[...]
 
 Michael,  Arthur et Lucandy
 
