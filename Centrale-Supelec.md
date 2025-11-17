@@ -2,6 +2,8 @@
 
 Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer
 
+
+
 # Sondage 
 
 Voici un sondage qu'on gardera toute l'année 2025-2026 (même lien toute l'année, je rajouterai des dates au fur et à mesure).
@@ -11,6 +13,11 @@ Marianne
 <img width="493" height="446" alt="image" src="https://github.com/user-attachments/assets/852d3edb-d9b0-4c2d-b2e7-2005a043ebd0" />
 
 https://framadate.org/bbfnP51QdSzRf2Lu
+
+# [Tableur](https://github.com/arnaudrco/visio/blob/main/OrganisationCentraleSupelec.xlsx) 
+
+<img width="813" height="102" alt="image" src="https://github.com/user-attachments/assets/73925161-5a09-4c5f-95be-5ae7e66a1902" />
+
 
 # Repair café et animation Centrale Supelec
 
