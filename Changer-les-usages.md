@@ -10,13 +10,17 @@
 
 # [Bien‐être sobriété frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 
+## IA
 
+l'IA est une thématique qui va demander de la sobriété. Avons nous besoin de l'IA et d'énormes data centers ? Nos usages vont donner la réponse. Je l'utilise pour rédiger des références, pour des programmes informatiques, et même pour un escape game dans un mariagé ! 
 
 Faut-il ne plus faire d'études à cause de l'IA ? apprenez tout le long de votre vie ! reconnaitre le "cygne noir" décrit à l’aide de la dinde de Thanksgiving ; faites du déductif
 
 ChatGPT me répond : "C'est une excellente approche ! L'apprentissage continu permet de rester curieux, de se développer personnellement et professionnellement, et de s'adapter aux changements constants dans notre monde".
 
-En 2024 nous avions des étudiants de Paris Saclay bénévoles ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? 
+## [décroissance](https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance) ?
+
+En 2024 nous avions des étudiants de Paris Saclay bénévoles ; il était hors de question alors de parler de décroissance pour l'un d'entre eux ; est-ce toujours le cas ? Le problème est mal posé. Les instruments de mesure ne sont pas bons. Parlons plutot de ce qui nous interesse réellement le [bien-être](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 
 
 # Changer en réparant
