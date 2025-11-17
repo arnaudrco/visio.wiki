@@ -29,6 +29,11 @@ Le repair café Orsay a été créé en [2019](https://github.com/arnaudrco/visi
 
 <img width="675" height="512" alt="image" src="https://github.com/user-attachments/assets/d593b09b-cbc1-4139-9c0b-676e7f1bc952" />
 
+## défis
+
+Certaines questions sont difficiles. Pour les défis vous avez les pages développements. Fidélisation pour bien réparer. Toucher plus d'étudiants. Espace de stockage dans nos petits placards...
+
+Le défi placard n'est pas le plus simple, lorsque nous avions plus de place nous gérons avec une autre association des bocaux en verre pour éviter broyeur et refonte : il faut en discuter avec Manuel notre chef Placard !
 
 Pages connexes :
 
