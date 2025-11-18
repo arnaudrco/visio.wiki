@@ -10,6 +10,33 @@ Le bureau prépare un budget 2026.
 * Des règles d'achat pour les petits appareils de moins de 50€ ou les consommables. 
 * Des achats ou des formations dans des thématiques qui nous intéressent
 
+## ce que l'on ne veut pas faire
+
+* ni politique
+* ni religieux
+* ni esclavagiste
+
+L’association est indépendante de toute institution politique ou religieuse. Pas d'esclavagisme : Souvent je reçois des propositions sur ce que l'association devrait faire. "Mais moi je ne sais pas faire". 
+
+## ce que l'on veut faire
+
+L'association est ouverte. Plein de bonnes idées sont possibles si vous vous engagez seul ou avec un groupe convaincu dans un esprit de solidarité, en apportant des conseils ou en partageant des outils.
+
+Les objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%202025vf.pdf)
+
+* promouvoir une consommation responsable
+* proposer un espace convivial d'échange
+* réparer bénévolement
+* transmettre aux utilisateurs un savoir-faire
+
+L'action du Repair Café Orsay est
+
+* locale
+* concrète
+* solidaire
+
+Nous agissons localement tout en rayonnant sur d'autres repair-cafés autour de nous ou avec des animations, nous réparons des objets concréts sans hésiter à réaliser des travaux manuels et à réfléchir à des méthodes complexes de réparation, nous sommes solidaires pour aider tous ceux qui viennent de façon conviviale et ayant aussi des actions "hors les murs"...
+
 # Suggestions
 
 ## Banque d'appareils à prêter
