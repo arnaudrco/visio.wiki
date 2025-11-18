@@ -2,6 +2,8 @@
 
 # Les défis
 
+Beaucoup de travail à réaliser pour atteindre nos objectifs. A partir de ce que nous voulons faire et du budget à conquérir ou à distribuer, nous avons de nombreux défis : pour nos visiteurs, pour avoir de nouveaux visiteurs, pour nos bénévoles. 
+
 * Mieux réparer
 * Fidélisation des visiteurs 
 * Toucher de nouveaux visiteurs, plus d'étudiants. 
