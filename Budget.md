@@ -16,7 +16,7 @@ Le bureau prépare un budget 2026.
 * ni religieux
 * ni esclavagiste
 
-L’association est indépendante de toute institution politique ou religieuse. Pas d'esclavagisme : Souvent je reçois des propositions sur ce que l'association devrait faire. "Mais moi je ne sais pas faire". 
+Nous devons voir tous les projets tiers dans lesquels il est proposé de s'impliquer mais qui ne relève pas du repair café. L’association est indépendante de toute institution politique ou religieuse. Pas d'esclavagisme : Souvent je reçois des propositions sur ce que l'association devrait faire. "Mais moi je ne sais pas faire". 
 
 ## ce que l'on veut faire
 
