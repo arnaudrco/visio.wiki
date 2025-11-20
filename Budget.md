@@ -18,6 +18,10 @@ Le bureau prépare un budget 2026.
 
 Nous devons voir tous les projets tiers dans lesquels il est proposé de s'impliquer mais qui ne relève pas du repair café. L’association est indépendante de toute institution politique ou religieuse. Pas d'esclavagisme : Souvent je reçois des propositions sur ce que l'association devrait faire. "Mais moi je ne sais pas faire". 
 
+* réparations trop longues : on arrête
+* les adhérents : signer leur renouvellement obligatoirement
+* remboursement d'un casque non réparé : ce n'est pas dans le règlement
+
 ## ce que l'on veut faire
 
 L'association est ouverte. Plein de bonnes idées sont possibles si vous vous engagez seul ou avec un groupe convaincu dans un esprit de solidarité, en apportant des conseils, en partageant des outils...
