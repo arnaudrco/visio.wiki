@@ -4,6 +4,20 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
 
 
+    Bouge La Science est un évènement de médiation scientifique organisé par l'association étudiante Espé.
+
+    Il a lieu ce 8 décembre, de 9h à 16h30, à CentraleSupélec (3, rue Joliot Curie, Gif-sur-Yvette), bâtiment Gustave Eiffel
+
+    Des collégiens de 5ème et 4ème seront invités pour découvrir différentes facettes des sciences de façon ludique et intéractive. Ils circuleront par petits groupes entre 6 et 8 élèves à travers un circuit réparti en blocs par thème.
+
+    Le Repair'Café sera dans le bloc sur le thème du développement durable. Il y présentera les activités suivantes :
+
+                    - détection et réparation d'un appareil dont le fusible a sauté. Matériel (multimètre, appareil, fusible de remplacement) à apporter par le Repair'Café -> 20 minutes (en comptant la présentation de votre association)
+
+                    - démontage d'une roue de vélo. Matériel (clé, gants, vélo) fourni par Espé    +    modulation et visualisation d'un signal sonore. Matériel : générateur fourni par le Repair'Café, oscilloscope fourni par Espé -> 20 minutes en tout
+
+
+
 # [Sondage](https://framadate.org/bbfnP51QdSzRf2Lu) 
 
 Voici un sondage qu'on gardera toute l'année 2025-2026 (même lien toute l'année, je rajouterai des dates au fur et à mesure).
