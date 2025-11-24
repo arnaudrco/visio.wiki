@@ -130,7 +130,7 @@ Les adhérents sont des bénévoles. Tous les projets sont portés par les bén�
 
 Marianne Moutarde : secrétaire de l’association 
 Arnaud Reichart : président de l’association 07 82 60 65 27
-Bertrand Reyss : trésorier de l’association
+Bertrand R : trésorier de l’association
 Jean Sellenart : président d'honneur de l'association
 Arnaud Bruyere : vice président
 Etienne René : vice président
