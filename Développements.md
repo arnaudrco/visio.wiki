@@ -13,6 +13,13 @@ Beaucoup de travail à réaliser pour atteindre nos objectifs. A partir de ce qu
 
 Le défi placard n'est pas le plus simple, lorsque nous avions plus de place nous voulions gérer avec une autre association des bocaux en verre pour éviter broyeur et refonte : il faut en discuter avec Manuel notre chef Placard !
 
+## les freins au développement 
+
+Les habitants de St Lo ont longtemps refusé le train jugé "trop dangereux". Le train Paris-Cherbourg passe à coté dans le gare de Lison. C'est en 1860 qu'un premier train enfin relie Saint-Lô à Lison. Depuis les Normands sont devenus beaucoup plus ouverts à l'innovation et sont pionnier en énergie verte ! 
+
+<img width="553" height="344" alt="image" src="https://github.com/user-attachments/assets/5c8a9436-78cf-4570-a09e-23c066808bd2" />
+
+
 
 ## nos actions actuelles de développement
 
