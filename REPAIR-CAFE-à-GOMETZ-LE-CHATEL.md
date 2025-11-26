@@ -9,10 +9,27 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers: 
-* samedi 22 et 29 novembre
+* samedi 29 novembre
 * samedi 20 et 27 décembre
 
-# samedi 25 octobre 2025 
+# samedi 22 novembre 2025 
+![IMG_20250910_203947](https://github.com/user-attachments/assets/03ca825b-b64f-4db6-ba91-83d2acb713dd)
+Photo des 2/3 de l'équipe du RCG, à la réunion de septembre 2025.
+The Team: Basile, Benoît, Christine, Gilles D et E.   
+Visiteuses.eurs: Danielle, Karine, Sandrine, Elizabeth, Jean Jacques, Jean Yves, Bernard, Clément, Léo, Gilbert   
+On a décortiqué : 
+* centrale vapeur 
+* casque audio 
+* sonnette extérieure
+* taille-haies
+* ponceuse excentrique 
+* grille-pain 
+* Machine à café 
+* Plaque de cuisson à induction 
+* Capteur météo 
+* Bip d'ouverture de portail 
+
+# samedi 25 octobre 
 ![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)  
 The Team: Christine, Claire, Hoang Mai, Jacques , Jose H (merci José), Laurent, Pierre.   
 Visiteuses.eurs: Corinne, Erna, Stéphanie (venue de loin pour nous apporter des cookies), Marie, Serge, Hélène, Jean Yves   
