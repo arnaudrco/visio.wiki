@@ -61,11 +61,15 @@ une liste d’investissement possible, ou prévision avec des montants et les d�
 
 ## modalités
 
-1. sauf exception, les achat doit être justifié par une facture, qu’il faut transmettre par mail au trésorier.
+1. sauf exception, l' achat doit être justifié par une facture, qu’il faut transmettre par mail au trésorier.
 1. essayer de limiter le nombre de personne réalisant des achats. 
 1. pour les montants faibles, on peut imaginer ne pas avoir une autorisation du bureau… mais les limites sont difficiles à définir.
 
+Proposition : on fait une liste (chacun de son coté) avant la prochaine réunion et une case oui une case non, en suivant le nom de celui / celle qui s'en occupe, si ce n'est pas dans la liste ben c'est que cela ne manque pas vraiment
 
+Nous avions déjà testé avec OWL le prêt de matériel ;  l'idée de réduire sa consommation énergétique en la connaissant mieux comme le recommande ADEME ; après il faut rester ouvert et garder nos actions solidaires même si ce n'est pas prévu au départ.
+
+pour les achats, il faut simplifier la procédure : le bureau missionne une personne avec un "mandat" pour cadrer l’achat comme nous l'avions fait pour la soudeuse ; après il y a des sujets qui n'avancent pas comme un oscillo ( c'est le mien qui est aux Muses) ou une camera thermique qui est restée au point mort depuis 4 ans.
 
 ## [wiki de la réparation](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration)
 
