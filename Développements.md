@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# mieux réparer ou moins consommer ?
+
+"mieux réparer" fait parti du schéma hollandais historique : nous devons veiller à la qualité des réparations même après, fidéliser nos visiteurs, veiller à l'embarquement des nouveaux réparateurs .. Notons que le repair café international participe maintenant à une action "install party" avec des kits pour remplacer windows par linux. 
+
+"moins consommer" nous avions lors la première AG de l'association présenté le "repair café plus". les statuts de l'association ont des objectifs plus grands : les formations "repair confit" pendant le COVID, les "ateliers numériques" au Proto, nous avons décidé de nous impliquer dans la Mobilisation Transition écologique de l'agglo tout récemment qui n'est pas de la réparation pure ...
+
+La transmission de savoirs n'est pas réservée aux seuls membres mais à l'ensemble des utilisateurs ( cf statuts )
+
 # Les défis
 
 Beaucoup de travail à réaliser pour atteindre nos objectifs. A partir de ce que nous voulons faire et du [budget](https://github.com/arnaudrco/visio/wiki/Budget) à conquérir ou à distribuer, nous avons de nombreux défis : pour nos visiteurs, pour avoir de nouveaux visiteurs, pour nos bénévoles. 
