@@ -51,6 +51,12 @@ beaucoup d'appareils de mesures ou de tests sont coûteux ; nous allons les prê
 
 "Une piste souvent oubliée est le co-partage. Dans une résidence, pourquoi ne pas faire circuler certains appareils utilisés ponctuellement : nettoyeur vapeur, shampouineuse, décapeur, imprimante… Leur usage peu fréquent et se prête bien à la mutualisation. Ce partage ne prive personne et réduit efficacement la surproduction. Le cas de la voiture électrique (souvent cité par le Shift Project) l’illustre bien : remplacer 100 % du parc thermique par des véhicules électriques individuels n’a pas de sens. En revanche, une voiture électrique partagée peut être une réelle solution."
 
+Nous étudions le partage pour des nouveaux achats
+
+* achat individuel que l'on garde uniquement pour soi
+* achat pour l'association que l'on garde à disposition gratuite des membres
+* co partage avec une procédure pour faire circuler à tous
+
 ## dons
 
 dons pour WIKIPEDIA et FRAMASOFT
