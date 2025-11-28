@@ -16,7 +16,14 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
                     - démontage d'une roue de vélo. Matériel (clé, gants, vélo) fourni par Espé    +    modulation et visualisation d'un signal sonore. Matériel : générateur fourni par le Repair'Café, oscilloscope fourni par Espé -> 20 minutes en tout
 
+- l'accueil se fera à l'entrée OUEST du batiment Gustave Eiffel. (3 rue Joliot Curie, Gif).
+On nous conduira aux stands qui se situent dans l'ancienne bibliothèque. 
 
+- Les deux stands pour nous, sur le thème développement durable: réparation et mécanique transport (vélo et mesures). 
+On apporte les OUTILS  pour la mecanique. Vélo fourni. 
+On apporte les montages electronique pour la mesure . Oscillo fourni. 
+
+-L'acceuil des groupes pendant une 1h30.  A priori 4 groupes de 8 (20' par groupe), avec acompagnateur. 
 
 # [Sondage](https://framadate.org/bbfnP51QdSzRf2Lu) 
 
