@@ -36,6 +36,11 @@ Le cas de la voiture électrique (souvent cité par le Shift Project) l’illust
 
 Les Repair Cafés, ancrés sur le terrain, peuvent devenir des intermédiaires pour diffuser subtilement les idées portées par le Shift project : sobriété, réparabilité, coopération. En apprenant à trouver les mots justes pour sensibiliser nos visiteurs sans être moralisateur.
   
+Pistes à regarder avec le SHIFT : le partage de savoirs pour mieux comprendre notre environnement ; savoir être, la valeur de l'exemple, savoir faire y compris des travaux manuels y compris une connaissance des matériaux ; savoir techniques et partage de compétences multiples ...
+
+En apprenant à trouver les mots justes pour sensibiliser nos visiteurs sans être moralisateur : Bohler qui est dans la mouvance su SHIFT parle de notre striatum. Avec le lycée Blaise Pascal nous regardons comment amener des élèves au repair café en suivant leurs envies sur un défilé frida kahlo et une [harpe à frelon](https://www.repaircafe-orsay.org/harpe-a-frelons/) !
+
+
 
 # actions du SHIFT 
 
