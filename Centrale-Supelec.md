@@ -23,7 +23,7 @@ On nous conduira aux stands qui se situent dans l'ancienne bibliothèque.
 On apporte les OUTILS  pour la mécanique. Vélo fourni.
 On apporte les montages électronique pour la mesure . Oscillo fourni.
 
--L’accueil des groupes pendant une 1h30.  A priori 4 groupes de 8 (20' par groupe), avec accompagnateur. 
+- accueil des groupes pendant une 1h30.  A priori 4 groupes de 8 (20' par groupe), avec accompagnateur. 
 
 # [Sondage](https://framadate.org/bbfnP51QdSzRf2Lu) 
 
