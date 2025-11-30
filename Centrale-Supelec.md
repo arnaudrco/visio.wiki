@@ -4,7 +4,7 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
 # un cœur qui bat 
 
-Voir un "signal" n'est pas facile ; nous avons monté des animations et un [stand mesure](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures) ; ici une petite LED est connectée sur un des 3 générateurs de forme d'onde : sinusoïdale, triangle ou carré ; et nous pouvons faire battre deux signaux ensemble pour faire apparaitre un petit poisson sur des oscilloscopes prêtés par le Repair Café de Centrale ! 
+Voir un "signal" n'est pas facile ; nous avons monté des animations et un [stand mesure](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures) ; ici une petite LED est connectée sur un des générateurs de forme d'onde à manipuler : sinusoïdale, triangle ou carré ; un haut parleur permet d'écouter et nous pouvons faire battre deux signaux ensemble pour faire apparaitre un petit poisson sur des oscilloscopes prêtés par le Repair Café de Centrale ! 
 
 https://github.com/user-attachments/assets/43169c41-01e5-4974-8658-698509cccffb
 
