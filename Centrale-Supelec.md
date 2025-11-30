@@ -2,6 +2,13 @@
 
 Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer
 
+# un cœur qui bat 
+
+voir un "signal" n'est pas facile ; nous avons monter des animations stand mesure ; ici une petite LED est connecté sur un des 3 générateurs de forme d'onde : sinusoidale, triangle ou carré ; et nous pouvons faire battre 2 signaux ensemble pour faire apparaitre un petit poisson sur des oscilloscopes prêtés par le Repair Café de Centrale ! 
+
+https://github.com/user-attachments/assets/43169c41-01e5-4974-8658-698509cccffb
+
+
 
 
     Bouge La Science est un évènement de médiation scientifique organisé par l'association étudiante Espé.
