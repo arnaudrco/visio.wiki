@@ -10,7 +10,7 @@ La transmission de savoirs n'est pas réservée aux seuls membres mais à l'ense
 
 # Les défis
 
-Beaucoup de travail à réaliser pour atteindre nos objectifs. A partir de ce que nous voulons faire et du [budget](https://github.com/arnaudrco/visio/wiki/Budget) à conquérir ou à distribuer, nous avons de nombreux défis : pour nos visiteurs, pour avoir de nouveaux visiteurs, pour nos bénévoles. 
+Chaque réparation est déjà un défi ! Beaucoup de travail à réaliser pour atteindre nos objectifs. A partir de ce que nous voulons faire et du [budget](https://github.com/arnaudrco/visio/wiki/Budget) à conquérir ou à distribuer, nous avons de nombreux défis : pour nos visiteurs, pour avoir de nouveaux visiteurs, pour nos bénévoles. 
 
 * Mieux réparer
 * Fidélisation des visiteurs 
