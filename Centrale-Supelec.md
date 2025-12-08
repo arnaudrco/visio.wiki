@@ -2,6 +2,87 @@
 
 Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer
 
+# Interactions avec les élèves
+
+<img width="302" height="463" alt="image" src="https://github.com/user-attachments/assets/51c63066-0be3-48e4-b7b7-6f25a7c60de4" />
+
+
+## Impératifs: 
+- objet facile à réaliser.  
+    (dominos, bois, vis, matériel courant selon les personnes)
+    (bois/plastique  dominos/cosses potentiomètre/montage électronique etc...) 
+- costaud... 
+    Doit être manipulable par des jeunes. 
+- sans danger.
+    pour les utilisateurs, pour le matériel. 
+    prévoir des tournevis pas trop 'agressifs'. 
+    alimentation à piles/batteries. Je pensais 5v avec une entrée usb. A voir. 
+    Sinon: une prise qui ne peut pas être utilisée sur autre chose que du faible voltage. 
+    
+- facile à comprendre. 
+    Y compris avec les mains. On suit le passage du courant facilement.
+    Peu ou pas de chose difficiles à expliquer. 
+- facile à schématiser.
+    Interrupteur / Fusible / Resistance chauffante (Ici avec des leds pour illustrer le chauffage)
+    Potentiomètre (Rhéostat pour les puristes) pour simuler une puissance de Chauffage. 
+    Des fils qui relient les composants via des dominos. 
+- facile à utiliser pour rechercher une panne.
+    Les dominos aux bornes des composants donnent de bonnes bornes pour les pointes
+    de touches d'un testeur. 
+    On peut dévisser, retirer un fil et isoler une partie de circuit. 
+    Peut être même 
+- facile à utiliser pour simuler une panne. 
+    Les dominos. On met un fil isolé, ou un bout de chatterton pour simuler une coupure. 
+
+Je joins un schéma qui me semble convenir à ces objectifs: 
+Je fais un proto demain. 
+Pour moi, le facile c'est bois, plastique et dominos. 
+
+Si possible dans un boitier qui demande de dévisser quelques vis avant de 
+voir ce qui est à l'intérieur...
+
+## Exemple d'interaction: 
+
+- Comment on dépanne un objet:
+    - L'objet: Son nom.  Une crêpière, plaque chauffante, autre. Au choix. 
+    - On va jouer à dépanner.  Jouer = Faire semblant.
+      On utilise une "maquette" d'objet réel. (Moins dangereux, plus facile à démonter, 
+        mais pas plus simple.)
+    - Comprendre comment ça marche: 
+        Courant dans la prise / interrupteur On,Off / résistance qui produit la chaleur. 
+    - Panne ? Que se passe t'il. 
+        Vu de l'utilisateur: Ça ne chauffe plus / ça grésille / cela fait sauter les plombs etc...
+        Vu du réparateur ou de celui qui sait comment cela marche. 
+            - selon description: quel élément peut être en panne / est probablement en panne. 
+    - Peut être un schéma pour synthétiser les connaissances...
+            - un truc qui chauffe, un interrupteur, un bouton pour régler la puissance etc... 
+    - Diagnostique: 
+        Tester ce qui peut l’être sans démonter. (Par exemple: aux bornes de la prise) 
+        Ouvrir/Démonter.             
+            Identifier les composants: 
+            Vérifier que ce que l'on voit correspond à l'idée qu'on s'en faisait. 
+            Adopter une stratégie: 
+                prendre les composants dans l'ordre (haut/bas/sens du courant autre ? ) 
+                ou tester ce que l'on sait tester, demander ou ignorer pour le reste
+                ou tester des grands blocs, pour identifier rapidement le bloc défectueux... 
+    
+- Suggestion : 
+    si il reste du temps ou pour discuter: demander des idées d'amélioration sur l'objet simulé:
+        - ex: ajout d'un voyant de marche.
+        - ex: extinction automatique après un certain temps etc...
+    Discuter à chaque fois de la façon de faire, des risques, des "couts".
+
+
+Gilles et d'autres sans doute ont l'habitude de contacts avec des néophytes, par des expériences
+type académie du Repair café. 
+On a toujours tendance à vouloir trop en faire, ou à présumer des compétences et savoirs techniques. 
+Je considère l'exemple au dessus comme une "session de 20 minutes pour un groupe de 8" assez 
+réaliste et ambitieuse. 
+ 
+Chacun aura envie de faire plus sciences, plus association, plus expérience, plus écolo etc... 
+C'est tant mieux
+L'essentiel est de passer un bon moment. 
+
 # un cœur qui bat 
 
 Voir un "signal" n'est pas facile ; nous avons monté des animations et un [stand mesure](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#stand-mesures) ; ici une petite LED est connectée sur un des générateurs de forme d'onde à manipuler : sinusoïdale, triangle ou carré ; un haut parleur permet d'écouter et nous pouvons faire battre deux signaux ensemble pour faire apparaitre un petit poisson sur des oscilloscopes prêtés par le Repair Café de Centrale ! 
