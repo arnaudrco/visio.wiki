@@ -4,11 +4,14 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
 # Imagerie thermique
 
-Nous avions lundi 8 décembre 2025 des groupes de 8 enfants très hétérogènes. En demandant à chacun leurs sujets d'intéret nous avons réussi à capter leur attention. Les faire maniper avec des appareils de mesures ensuite.  Gros succès de la [caméra thermique](https://github.com/arnaudrco/exemples/wiki/Camera-thermique) de Maxime. Merci a Christine Laurent José Christophe Gilles de leur partticipation, à l'organisation de l'Ecole pour les appareils fournis sur place et à Ines pour son aide avec l'association Espé. 
+Nous avions lundi 8 décembre 2025 des groupes de 8 enfants très hétérogènes. En demandant à chacun leurs sujets d'intéret nous avons réussi à capter leur attention. Les faire maniper avec des appareils de mesures ensuite.  Gros succès de la [caméra thermique](https://github.com/arnaudrco/exemples/wiki/Camera-thermique) de Maxime. Merci a Christine Laurent José Christophe Gilles et Michel de leur partticipation, à l'organisation de l'Ecole pour les appareils fournis sur place et à Ines pour son aide avec l'association Espé. 
 
 
 <img width="359" height="471" alt="image" src="https://github.com/user-attachments/assets/1153bf45-c6c8-44c6-bd14-e18e44b3c646" />
 
+Démontration avec Christophe et Michel, lequel a eu beaucoup de succès auprès des élèves avec son appareil pour prendre la température des bouts des doigts !
+
+<img width="287" height="382" alt="image" src="https://github.com/user-attachments/assets/a6d55611-9db8-4b64-a985-54ca2847f0d2" />
 
 # Interactions avec les élèves
 
