@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer
+Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer. Le Repair Café est partenaire
+
+<img width="553" height="210" alt="image" src="https://github.com/user-attachments/assets/f43e67e3-5489-43aa-9d6f-e4f84ee58603" />
 
 # Imagerie thermique
 
