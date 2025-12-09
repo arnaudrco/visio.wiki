@@ -2,6 +2,14 @@
 
 Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui viennent en bus de toute l'Essonne. Nous avons 2 tables et le repair café nous apporte des oscillos et des vélos à réparer
 
+# Imagerie thermique
+
+
+
+
+<img width="359" height="471" alt="image" src="https://github.com/user-attachments/assets/1153bf45-c6c8-44c6-bd14-e18e44b3c646" />
+
+
 # Interactions avec les élèves
 
 <img width="302" height="463" alt="image" src="https://github.com/user-attachments/assets/51c63066-0be3-48e4-b7b7-6f25a7c60de4" />
