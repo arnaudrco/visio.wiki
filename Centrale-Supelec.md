@@ -4,6 +4,11 @@ Animation prévue à Centrale lundi 8 décembre pour des enfants de collège qui
 
 <img width="553" height="210" alt="image" src="https://github.com/user-attachments/assets/f43e67e3-5489-43aa-9d6f-e4f84ee58603" />
 
+# Vélo
+
+<img width="481" height="529" alt="image" src="https://github.com/user-attachments/assets/df6247f4-0bfb-45ff-a7e5-f66ce1453f99" />
+
+
 # Imagerie thermique
 
 Nous avions lundi 8 décembre 2025 des groupes de 8 enfants très hétérogènes. En demandant à chacun leurs sujets d'intéret nous avons réussi à capter leur attention. Les faire maniper avec des appareils de mesures ensuite.  Gros succès de la [caméra thermique](https://github.com/arnaudrco/exemples/wiki/Camera-thermique) de Maxime. Merci a Christine Laurent José Christophe Gilles et Michel de leur partticipation, à l'organisation de l'Ecole pour les appareils fournis sur place et à Ines pour son aide avec l'association Espé. 
