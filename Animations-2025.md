@@ -19,6 +19,11 @@ Au total sur l’année 2025, près de 230 kg de déchets évités. 58 visiteurs
 
 # Repair café [Centrale Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec) lundi 8 décembre 2025 
 
+Christophe 
+
+<img width="317" height="340" alt="image" src="https://github.com/user-attachments/assets/95204de1-872b-4e7d-addb-5bdddd9f464d" />
+
+
 9H à 16H30 à Centrale-Supelec
 
 <img width="959" height="546" alt="image" src="https://github.com/user-attachments/assets/d6e6866e-fc44-4b67-9ba3-8c8a853517e9" />
