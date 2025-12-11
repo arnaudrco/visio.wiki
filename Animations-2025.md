@@ -27,6 +27,10 @@ Stand de l'après midi
 
 <img width="529" height="505" alt="image" src="https://github.com/user-attachments/assets/673f15bf-7e42-4f34-aec3-c964eee2ef42" />
 
+Démonstration de Laurent avec l'oscilloscope
+
+<img width="531" height="553" alt="image" src="https://github.com/user-attachments/assets/19fb2df9-330b-4329-99a7-30fbb896fbb8" />
+
 
 9H à 16H30 à [Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec)
 
