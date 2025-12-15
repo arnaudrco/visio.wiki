@@ -16,7 +16,7 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 # samedi 29 novembre 2025 
 ![IMG_20251129_112645](https://github.com/user-attachments/assets/ca593a50-6926-496f-ba84-1b68449f6e39)  
 The Team: Basile, Benoît, Christine, Gilles E, Laurent    
-Visiteuses.eurs: Danielle, Karine, Gilbert, Jean Pierre, Frédéric     
+Visiteuses.eurs: Danielle, Karine, Gilbert, Jean Pierre, Frédéric  
 On a décortiqué : 
 * ordinateur portable 
 * machine à coudre  
@@ -28,7 +28,7 @@ On a décortiqué :
 * scooter sous-marin  
 * Ponceuse excentrique  
 
-# samedi 22 novembre 2025 
+# samedi 22 novembre  
 ![IMG_20250910_203947](https://github.com/user-attachments/assets/03ca825b-b64f-4db6-ba91-83d2acb713dd)
 Photo des 2/3 de l'équipe du RCG, à la réunion de septembre 2025.   
 The Team: Basile, Benoît, Christine, Gilles D et E.   
