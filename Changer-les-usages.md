@@ -6,7 +6,10 @@
 
 « Deux choses sont infinies : l’Univers et la bêtise humaine. Mais, en ce qui concerne l’Univers, je n’en ai pas encore acquis la certitude absolue. » A. Einstein.
 
-Éric Lagadec (astrophysicien) et Guillaume Meurice (spécialiste autoproclamé de la connerie) nous proposent un voyage à travers ces deux infinis. Lorsque l'humoriste a demandé de constituer un CCC conseil consulatif sur la connerie les réponses ont fusé : "il faut tuer tout le monde" ( je commence par qui ? ) "abbatre le patriarcat, les religions" ... Essayer d'abord les solutions sur soi. Faire son propre bilan carbone. Cultiver son jardin. Je crois à la valeur de l'exemple 
+Éric Lagadec (astrophysicien) et Guillaume Meurice (spécialiste autoproclamé de la connerie) nous proposent un voyage à travers ces deux infinis. Lorsque l'humoriste a demandé de constituer un conseil consulatif les réponses ont fusé : "il faut tuer tout le monde" ( je commence par qui ? ) "abbatre le patriarcat, les religions" ... Essayer d'abord les solutions sur soi. Faire son propre bilan carbone. Cultiver son jardin. Pratiquement tous etaient venus en voiture, alors que le spectacle était local : faites du vélo. Donnez l'exemple !
+
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/cb6285d4-317f-4835-9ebc-9661fd9daf24" />
+
 
 # Faut-il creuser ?
 
