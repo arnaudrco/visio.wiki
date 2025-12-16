@@ -8,8 +8,7 @@
 
 Éric Lagadec (astrophysicien) et Guillaume Meurice (spécialiste autoproclamé de la connerie) nous proposent un voyage à travers ces deux infinis. Lorsque l'humoriste a demandé de constituer un conseil consulatif les réponses ont fusé : "il faut tuer tout le monde" ( je commence par qui ? ) "abbatre le patriarcat, les religions" ... Essayer d'abord les solutions sur soi. Faire son propre bilan carbone. Cultiver son jardin. Pratiquement tous etaient venus en voiture, alors que le spectacle était local : faites du vélo. Donnez l'exemple !
 
-<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/cb6285d4-317f-4835-9ebc-9661fd9daf24" />
-
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/8dcad2a7-ed98-44f0-b0e8-965ddea86e2c" />
 
 # Faut-il creuser ?
 
