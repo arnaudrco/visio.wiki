@@ -2,6 +2,13 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Comprendre l'obsolescence
+
+[FULU](https://fulu.org/) (Freedom from Unethical Limitations on Users), c'est une fondation à but non lucratif créée par Louis Rossmann, le réparateur le plus célèbre de YouTube, et Kevin O'Reilly et leur idée c'est de payer des hackers pour qu'ils trouvent des moyens de contourner les verrous numériques que les fabricants mettent sur leurs produits.
+
+<img width="301" height="168" alt="image" src="https://github.com/user-attachments/assets/d2bb917c-c8f4-4576-9750-fcd6110abc68" />
+
+
 # Commencer par soi
 
 « Deux choses sont infinies : l’Univers et la bêtise humaine. Mais, en ce qui concerne l’Univers, je n’en ai pas encore acquis la certitude absolue. » A. Einstein.
