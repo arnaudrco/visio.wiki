@@ -18,6 +18,15 @@ Maintenant plein d'objets ne fonctionnent plus parce que le fabricant a changé 
 
 [domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) 
 
+## trouver une solution durable
+
+les poubelles sont pleines de lampe de jardin solaire "jetables" ; faites votre [guirlande](https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie#batterie-pour-%C3%A9clairer-un-chemin-de-nuit)
+
+
+
+<img width="138" height="231" alt="image" src="https://github.com/user-attachments/assets/0237b47c-5620-49c2-828a-024d3c888430" />
+
+
 
 # Commencer par soi
 
