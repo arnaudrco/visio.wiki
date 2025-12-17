@@ -4,9 +4,19 @@
 
 # Comprendre l'obsolescence
 
-[FULU](https://fulu.org/) (Freedom from Unethical Limitations on Users), c'est une fondation à but non lucratif créée par Louis Rossmann, le réparateur le plus célèbre de YouTube, et Kevin O'Reilly et leur idée c'est de payer des hackers pour qu'ils trouvent des moyens de contourner les verrous numériques que les fabricants mettent sur leurs produits.
+## comprendre les objets connectés
+
+Maintenant plein d'objets ne fonctionnent plus parce que le fabricant a changé ; les lapins nabaztag ont été un succès commercial ; le logiciel était propriétaire.
+
+<img width="292" height="173" alt="image" src="https://github.com/user-attachments/assets/b60508df-5f6f-46c7-996b-abaf5e0e18cc" />
+
+[FULU](https://fulu.org/) (Freedom from Unethical Limitations on Users) fondation à but non lucratif pour des hackers qui contournent les verrous numériques que les fabricants mettent sur leurs produits.
 
 <img width="301" height="168" alt="image" src="https://github.com/user-attachments/assets/d2bb917c-c8f4-4576-9750-fcd6110abc68" />
+
+### faire son propre logiciel
+
+[domotique](https://github.com/arnaudrco/exemples/wiki/Domotique) 
 
 
 # Commencer par soi
