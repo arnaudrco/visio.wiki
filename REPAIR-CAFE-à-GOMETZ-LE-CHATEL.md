@@ -15,12 +15,12 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 
 # samedi 20 décembre 2025 
 ![IMG_20251220_103442](https://github.com/user-attachments/assets/277516c4-97c4-4263-b379-f5d305470a09)
-The team: Benoît, Christine, Gilles D & E, Jacques, Laurent.
-avec l'aide de Filatati
-Filatateam: Corinne, Emmanuelle, Laurence, Madeleine 
-Visiteuses.eurs: Cécile, Marie Claude, Bernard, Christian, Jean Pierre, Julien, Matthieu 
-On a épluché: 
-* scooter humide = en cours
+The team: Benoît, Christine, Gilles D & E, Jacques, Laurent.  
+avec l'aide de Filatati  
+Filatateam: Corinne, Emmanuelle, Laurence, Madeleine   
+Visiteuses.eurs: Cécile, Marie Claude, Bernard, Christian, Jean Pierre, Julien, Matthieu   
+On a épluché:  
+* scooter humide = en cours 
 * lecteur CD = ok
 * lecteur CD (2) = ok
 * piano électrique = ok
