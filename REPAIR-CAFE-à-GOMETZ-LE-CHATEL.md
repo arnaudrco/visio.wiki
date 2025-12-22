@@ -20,7 +20,7 @@ avec l'aide de Filatati
 Filatateam: Corinne, Emmanuelle, Laurence, Madeleine   
 Visiteuses.eurs: Cécile, Marie Claude, Bernard, Christian, Jean Pierre, Julien, Matthieu   
 On a épluché:  
-* scooter humide = en cours 
+* scooter sous-marin = en cours 
 * lecteur CD = ok
 * lecteur CD (2) = ok
 * piano électrique = ok
@@ -34,36 +34,36 @@ On a épluché:
 The Team: Basile, Benoît, Christine, Gilles E, Laurent    
 Visiteuses.eurs: Danielle, Karine, Gilbert, Jean Pierre, Frédéric  
 On a décortiqué : 
-* ordinateur portable 
-* machine à coudre  
-* yaourtière  
-* balance électronique 
-* mixer 
-* chauffe - tasse 
-* Plaque de cuisson à induction (n°2) 
-* scooter sous-marin  
-* Ponceuse excentrique  
+* ordinateur portable = ok
+* machine à coudre =ok 
+* yaourtière = hs 
+* balance électronique= hs 
+* mixer = ok
+* chauffe - tasse = hs
+* Plaque de cuisson à induction (n°2) = ok
+* scooter sous-marin  = en cours
+* Ponceuse excentrique  = ok
 
 # samedi 22 novembre  
 ![IMG_20250910_203947](https://github.com/user-attachments/assets/03ca825b-b64f-4db6-ba91-83d2acb713dd)
 Photo des 2/3 de l'équipe du RCG, à la réunion de septembre 2025.   
-The Team: Basile, Benoît, Christine, Gilles D et E.   
+The Team: Basile, Benoît, Christine, Gilles x 2.   
 Visiteuses.eurs: Danielle, Karine, Sandrine, Elizabeth, Jean Jacques, Jean Yves, Bernard, Clément, Léo, Gilbert   
 On a décortiqué : 
-* centrale vapeur 
-* casque audio 
-* sonnette extérieure
-* taille-haies
-* ponceuse excentrique 
-* grille-pain 
-* Machine à café 
-* Plaque de cuisson à induction 
-* Capteur météo 
-* Bip d'ouverture de portail 
+* centrale vapeur = ok
+* casque audio = ok
+* sonnette extérieure = à revoir
+* taille-haies = ok
+* ponceuse excentrique = en cours
+* grille-pain = ok
+* Machine à café = ok
+* Plaque de cuisson à induction = en cours
+* Capteur météo = hs
+* Bip d'ouverture de portail = ok
 
 # samedi 25 octobre 
 ![IMG_20251025_120138](https://github.com/user-attachments/assets/c456d587-f3a2-4f5e-85b2-3dad3070f1f9)  
-The Team: Christine, Claire, Hoang Mai, Jacques , Jose H (merci José), Laurent, Pierre.   
+The Team: Christine, Claire, Hoang Mai, Gilles E, Jacques, Jose H (merci José), Laurent, Pierre.   
 Visiteuses.eurs: Corinne, Erna, Stéphanie (venue de loin pour nous apporter des cookies), Marie, Serge, Hélène, Jean Yves   
 * Loutre en peluche interactive = ok  
 * Robot ménager = HS  
