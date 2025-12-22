@@ -9,11 +9,27 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers: 
-* samedi 20 et 27 décembre
+* samedi 27 décembre
 * samedi 24 et 31 janvier 2026
 * samedi 21 et 28 février   
 
-# samedi 29 novembre 2025 
+# samedi 20 décembre 2025 
+![IMG_20251220_103442](https://github.com/user-attachments/assets/277516c4-97c4-4263-b379-f5d305470a09)
+The team: Benoît, Christine, Gilles D & E, Jacques, Laurent.
+avec l'aide de Filatati
+Filatateam: Corinne, Emmanuelle, Laurence, Madeleine 
+Visiteuses.eurs: Cécile, Marie Claude, Bernard, Christian, Jean Pierre, Julien, Matthieu 
+On a épluché: 
+* scooter humide = en cours
+* lecteur CD = ok
+* lecteur CD (2) = ok
+* piano électrique = ok
+* bouilloire = à tester
+* ordinateur portable = fonctionnel
+* sacoche cuir = ok
+* aspirateur = ok
+
+# samedi 29 novembre 
 ![IMG_20251129_112645](https://github.com/user-attachments/assets/ca593a50-6926-496f-ba84-1b68449f6e39)  
 The Team: Basile, Benoît, Christine, Gilles E, Laurent    
 Visiteuses.eurs: Danielle, Karine, Gilbert, Jean Pierre, Frédéric  
