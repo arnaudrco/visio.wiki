@@ -13,9 +13,13 @@ La transmission des savoirs a de multiples facettes. Le savoir faire manuel s'ap
 
 pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chaque partie
 
+### [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo#comprendre-la-m%C3%A9t%C3%A9o)
+
+### [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio#comprendre-le-fonctionnement)
+
 ## lien avec les écoles
 
-apprentissage par projet fait partie des méthodes d'enseignements
+L'apprentissage par projet fait partie des méthodes d'enseignements
 
 <img width="471" height="242" alt="image" src="https://github.com/user-attachments/assets/fcf2b3ce-ee7b-4e2f-bb6c-51c6e750eb81" />
 
