@@ -4,9 +4,7 @@ La transmission des savoirs a de multiples facettes. Le savoir faire manuel s'ap
 
 # comprendre en réalisant des projets
 
-## bancs de test pour chaque composant
-
-https://github.com/arnaudrco/exemples/wiki/Banc-de-test
+## [bancs de test pour chaque composant](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 
 ## réalisation de projets 
 
