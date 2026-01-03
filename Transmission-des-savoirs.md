@@ -8,11 +8,16 @@ La transmission des savoirs a de multiples facettes. Le savoir faire manuel s'ap
 
 https://github.com/arnaudrco/exemples/wiki/Banc-de-test
 
-réalisation de projets 
+## réalisation de projets 
 
 pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chaque partie
 
-apprentissage par projet
+## lien avec les écoles
+
+apprentissage par projet fait partie des méthodes d'enseignements
+
+<img width="471" height="242" alt="image" src="https://github.com/user-attachments/assets/fcf2b3ce-ee7b-4e2f-bb6c-51c6e750eb81" />
+
 
 # Repair Académie à Gometz le Chatel
 
