@@ -2,6 +2,18 @@
 
 La transmission des savoirs a de multiples facettes. Le savoir faire manuel s'apprend surtout en touchant soi même et des réparations même pour un matériel sophistiqué passe souvent par une approche intuitive pas facile à transmettre. Le partage d'expérience et de projet est toujours enrichissant.
 
+# comprendre en réalisant des projets
+
+## bancs de test pour chaque composant
+
+https://github.com/arnaudrco/exemples/wiki/Banc-de-test
+
+réalisation de projets 
+
+pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chaque partie
+
+apprentissage par projet
+
 # Repair Académie à Gometz le Chatel
 
 Gilles est un familier de la Repair Académie du RCP5 ; nous avons préparé une présentation [ICI](https://github.com/arnaudrco/visio/blob/main/conf_JNR2023.pdf)
