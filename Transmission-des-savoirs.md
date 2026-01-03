@@ -2,7 +2,9 @@
 
 La transmission des savoirs a de multiples facettes. Le savoir faire manuel s'apprend surtout en touchant soi même et des réparations même pour un matériel sophistiqué passe souvent par une approche intuitive pas facile à transmettre. Le partage d'expérience et de projet est toujours enrichissant.
 
-# comprendre en réalisant des projets
+# comprendre le fonctionnement
+
+Comment comprendre le fonctionnement des appareils ? L'école utilise l'apprentissage par projet et c'est très instructif de monter des bancs de test
 
 ## [bancs de test pour chaque composant](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
 
