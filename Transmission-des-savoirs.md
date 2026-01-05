@@ -12,7 +12,7 @@ Comment comprendre le fonctionnement des appareils ? L'école utilise l'apprenti
 
 ## des projets pour comprendre le fonctionnement
 
-pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chaque partie
+pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chacune des composantes
 
 ### [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo#comprendre-la-m%C3%A9t%C3%A9o)
 
