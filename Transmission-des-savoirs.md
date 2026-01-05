@@ -34,6 +34,7 @@ L'apprentissage par projet fait partie des méthodes d'enseignements
 
 <img width="471" height="242" alt="image" src="https://github.com/user-attachments/assets/fcf2b3ce-ee7b-4e2f-bb6c-51c6e750eb81" />
 
+[Centrale-Supelec](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec)
 
 # Repair Académie à Gometz le Chatel
 
