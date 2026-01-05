@@ -196,6 +196,7 @@ A lire sur [Eco délégues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A
 <img width="858" height="686" alt="image" src="https://github.com/user-attachments/assets/ec3c6abc-d31a-4e01-a0c6-fb5ddf30982d" />
 
 
+1. [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
 1. [robot-a-deux-roues-motorisé](https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###)
 1. [récréations mathématiques](https://github.com/anumby-source/jouets/wiki/Math)
 1. [télécommande-IR](https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR)
