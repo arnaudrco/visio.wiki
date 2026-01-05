@@ -14,6 +14,11 @@ Comment comprendre le fonctionnement des appareils ? L'école utilise l'apprenti
 
 <img width="259" height="194" alt="image" src="https://github.com/user-attachments/assets/3c3e5ea3-a1d1-4ae7-893d-3157ed6731f7" />
 
+## Apprendre en réparant 
+
+[résistance-Chauffante](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
+
+
 ## des projets pour comprendre le fonctionnement
 
 pour les dernières pages écrites lire en fin d'article une rubrique pour comprendre chacune des composantes
