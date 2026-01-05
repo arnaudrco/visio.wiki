@@ -18,6 +18,7 @@ Comment comprendre le fonctionnement des appareils ? L'école utilise l'apprenti
 
 [résistance-Chauffante](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
 
+[électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
 
 ## des projets pour comprendre le fonctionnement
 
