@@ -16,6 +16,8 @@ Comment comprendre le fonctionnement des appareils ? L'école utilise l'apprenti
 
 ## Apprendre en réparant 
 
+https://www.repaircafe-orsay.org/reparer-une-cafetiere-filtre/
+
 [résistance-Chauffante](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
 
 [électroménager](https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager)
