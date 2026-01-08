@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Ateliers 2026 au SIOM
+
+Inscrivez-vous !
+
+https://framadate.org/bbfnP51QdSzRf2Lu
+
+<img width="615" height="132" alt="image" src="https://github.com/user-attachments/assets/25fea506-9350-472c-991b-9381c1f5a492" />
+
+
 Prévision d'activités 
 
 Animation Repair Café Centrale Supelec à refaire pour 2026
