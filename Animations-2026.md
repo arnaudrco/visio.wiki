@@ -5,7 +5,7 @@
 
 jeudi 15 janvier 2026
 
-message de Laurent "une prof de collège qui anime un club au collège mondetour des Ulis. C'est une prof de physique, et que j'ai revu à centrale supelec lors de notre passage. Elle m'a demandé, et je me suis proposé de passer faire un tour un jeudi dans leur club pour animer des activités et également présenter nos activités de repair café. "
+message de Laurent "une professeure de collège anime un club au collège mondetour des Ulis et a demandé, et je me suis proposé de passer faire un tour un jeudi dans leur club pour animer des activités et également présenter nos activités de repair café. "
 
 # Ateliers 2026 au SIOM
 
