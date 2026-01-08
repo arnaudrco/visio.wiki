@@ -2,6 +2,10 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Réparer pour donner
+
+Marie-Laure était choqué par les objets jetés chaque année par les étudiants de nos grandes écoles en partant en fin d'année. Nous avons réparé le mixer qui avait été abandonné.  
+
 # Comprendre l'obsolescence
 
 ## comprendre les objets connectés
