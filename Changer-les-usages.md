@@ -6,6 +6,9 @@
 
 Marie-Laure était choqué par les objets jetés chaque année par les étudiants de nos grandes écoles en partant en fin d'année. Nous avons réparé ensemble le mixer qui avait été abandonné. Je constate que c'est la même chose sur le plateau Paris Saclay chaque année : des ustensiles de cuisine et des appareils pratiquement neufs sont jetés. Même un appareil en panne peut être réparé.
 
+<img width="599" height="368" alt="image" src="https://github.com/user-attachments/assets/f99051bd-c07a-4a5c-9701-16757e6ac5c6" />
+
+
 # Comprendre l'obsolescence
 
 ## comprendre les objets connectés
