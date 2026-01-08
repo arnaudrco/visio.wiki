@@ -1,7 +1,9 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
 
-# Animation collège Mondétour des Ulis jeudi 15 janvier 2026
+# Animation collège Mondétour des Ulis 
+
+jeudi 15 janvier 2026
 
 message de Laurent "une prof de collège qui anime un club au collège mondetour des Ulis. C'est une prof de physique, et que j'ai revu à centrale supelec lors de notre passage. Elle m'a demandé, et je me suis proposé de passer faire un tour un jeudi dans leur club pour animer des activités et également présenter nos activités de repair café. "
 
