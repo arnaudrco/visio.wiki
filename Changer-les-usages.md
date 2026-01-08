@@ -4,7 +4,7 @@
 
 # Réparer pour donner
 
-Marie-Laure était choqué par les objets jetés chaque année par les étudiants de nos grandes écoles en partant en fin d'année. Nous avons réparé le mixer qui avait été abandonné.  
+Marie-Laure était choqué par les objets jetés chaque année par les étudiants de nos grandes écoles en partant en fin d'année. Nous avons réparé ensemble le mixer qui avait été abandonné. Je constate que c'est la même chose sur le plateau Paris Saclay chaque année : des ustensiles de cuisine et des appareils pratiquement neufs sont jetés. Même un appareil en panne peut être réparé.
 
 # Comprendre l'obsolescence
 
