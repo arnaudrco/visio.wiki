@@ -7,12 +7,12 @@
 
 message de Laurent "une professeure de collège anime un club au collège mondetour des Ulis et a demandé, et je me suis proposé de passer faire un tour  jeudi 15 janvier 2026 dans leur club pour animer des activités et également présenter nos activités de repair café. "
 
-# formations à Paris
+# [formations à Paris](https://rcp5.ouvaton.org/formation-calendrier)
 
-https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration
+[wiki réparation](https://github.com/arnaudrco/visio/wiki/wiki-de-la-r%C3%A9paration)
 
-N'hésitez pas à vous inscrire à l'avance aux prochaines formations qui
-vous intéressent : https://rcp5.ouvaton.org/formation-calendrier
+
+N'hésitez pas à vous inscrire à l'avance aux prochaines formations qui vous intéressent : 
 * 18 janvier ordinateurs (hardware)
 * 25 janvier micro-ondes
 * 1er février bases tension courant
