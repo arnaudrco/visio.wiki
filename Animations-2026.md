@@ -3,7 +3,7 @@
 
 # Animation collège Mondétour des Ulis 
 
-
+<img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/ce55e185-2446-46e9-ac48-cb9a223328e2" />
 
 message de Laurent "une professeure de collège anime un club au collège mondetour des Ulis et a demandé, et je me suis proposé de passer faire un tour  jeudi 15 janvier 2026 dans leur club pour animer des activités et également présenter nos activités de repair café. "
 
