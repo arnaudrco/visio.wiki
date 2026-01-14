@@ -37,6 +37,8 @@ Animation Repair Café Centrale Supelec à refaire pour 2026
 
 La MJC organise la journée potager jardin le 22 avril 2026
 
+## [racommodage](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+
 Animations enfants et écodélégués de Blaise Pascal. Nous prévoyons des animations pour les écodélégués de Blaise Pascal :
 
 - 14 janvier 2026
