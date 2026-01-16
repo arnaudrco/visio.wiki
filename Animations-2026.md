@@ -37,14 +37,6 @@ Animation Repair Café Centrale Supelec à refaire pour 2026
 
 La MJC organise la journée potager jardin le 22 avril 2026
 
-## [racommodage](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-
-Animations enfants et écodélégués de Blaise Pascal. Nous prévoyons des animations pour les écodélégués de Blaise Pascal :
-
-- 14 janvier 2026
-- 11 février
-- 11 mars
-- 15 avril
 
 # Inscrivez-vous !
 
@@ -99,7 +91,16 @@ En projet : collaboration avec [Fab Lab](https://github.com/arnaudrco/exemples/w
 
 # Actions Ecodélégués Lycée Orsay et Muses mercredi 14h
 
-[actions Ecodélégués au Lycée Orsay et aux Muses](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+## [actions Ecodélégués au Lycée Orsay et aux Muses](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+
+## [racommodage](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+
+Animations enfants et écodélégués de Blaise Pascal :
+
+- 14 janvier 2026
+- 11 février
+- 11 mars
+- 15 avril
 
 # Animation d'ateliers 
 
