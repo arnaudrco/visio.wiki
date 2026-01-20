@@ -4,6 +4,22 @@
 
 L'association parent d’élève LIPEG du guichet de l’école primaire  a contacté le Repair café pour proposer une animation pour sensibiliser sur la réparation des objets . 
 
+quand ? avril mai juin 2026 ; créneau 
+
+qui ? cp au cm2 avec les parents
+
+* reparation ( objets)
+* recyclage textile 
+* jardinage ( solaire )
+* ludomath ( robot )
+
+où ? a l'école le soir 18h30 à 21h 
+
+Note de Corinne : Si on peut réparer les textiles, je serais partante pour leur apprendre à réparer trous et tâches par tissus appliqué et technique sashiko (coudre au plus simple, point dessus dessous pour créer des motifs ou des dessins en lignes pointillées). Il suffit de chutes de tissus d'une aiguille et du fil.
+
+<img width="593" height="616" alt="image" src="https://github.com/user-attachments/assets/f1a8e893-5675-460c-af6e-43c61dc4f331" />
+
+
 # Animation collège Mondétour des Ulis 
 
 <img width="300" height="168" alt="image" src="https://github.com/user-attachments/assets/ce55e185-2446-46e9-ac48-cb9a223328e2" />
