@@ -4,11 +4,11 @@
 
 L'association parent d’élève LIPEG du guichet de l’école primaire  a contacté le Repair café pour proposer une animation pour sensibiliser sur la réparation des objets . 
 
-quand ? avril mai juin 2026 ; créneau 
+quand ? avril mai juin 2026 ; créneaux à définir avec Karen
 
 qui ? cp au cm2 avec les parents
 
-* reparation ( objets)
+* Réparations ( objets)
 * recyclage textile 
 * jardinage ( solaire )
 * ludomath ( robot )
