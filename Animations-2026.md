@@ -22,6 +22,7 @@ Note de Corinne : Si on peut réparer les textiles, je serais partante pour leur
 Pour les CP on peut proposer du tawashi (tissage d'éponges recyclables avec de vieux collants). On a trois métiers (planche en bois avec un carré de clous pour tisser 🙂 ). Les petits adorent tisser.
 
 <img width="148" height="142" alt="image" src="https://github.com/user-attachments/assets/ffa6b70a-de76-4ce1-8d5f-bf5c45f8ef82" />
+<img width="142" height="142" alt="image" src="https://github.com/user-attachments/assets/acfedc53-15f1-4fb2-bb78-b76c274edef5" />
 
 
 # Animation collège Mondétour des Ulis 
