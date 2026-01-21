@@ -11,7 +11,7 @@ qui ? cp au cm2 avec les parents
 * Réparations ( objets)
 * recyclage textile 
 * jardinage ( solaire )
-* ludomath ( robot )
+* [ludomath](https://github.com/arnaudrco/visio/wiki/LUDOMAT) ( robot )
 
 où ? a l'école le soir 18h30 à 21h 
 
