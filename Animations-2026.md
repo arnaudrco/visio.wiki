@@ -2,9 +2,9 @@
 
 # [Atelier recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
 
-samedi après midi à programmer 
-liste des personnes intéressées 
-commander les pièces détachées ( RegenPile )
+* samedi après midi à programmer 
+* liste des personnes intéressées 
+* commander les pièces détachées ( RegenPile )
 
 # Animation école primaire du Guichet
 
