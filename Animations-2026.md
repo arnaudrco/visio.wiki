@@ -23,6 +23,16 @@ qui ? cp au cm2 avec les parents
 
 où ? a l'école le soir 18h30 à 21h 
 
+## Réparations d'objets
+
+* montrer aux enfants que l'on peut ne pas jeter 
+* faire des petits groupes
+* montrer que l'on peut réparer facilement du bois, du métal ou du plastique
+* on peut jouer avec un multimètre avec un appareil à piles
+* les enfants peuvent apporter des jouets ou des petits objets
+
+## recyclage textile 
+
 Note de Corinne : Si on peut réparer les textiles, je serais partante pour leur apprendre à réparer trous et tâches par tissus appliqué et technique sashiko (coudre au plus simple, point dessus dessous pour créer des motifs ou des dessins en lignes pointillées). Il suffit de chutes de tissus d'une aiguille et du fil.
 
 <img width="593" height="616" alt="image" src="https://github.com/user-attachments/assets/f1a8e893-5675-460c-af6e-43c61dc4f331" />
