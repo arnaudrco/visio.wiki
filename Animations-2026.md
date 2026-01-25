@@ -35,7 +35,7 @@ où ? a l'école le soir 18h30 à 21h
 
 Note de Corinne : Si on peut réparer les textiles, je serais partante pour leur apprendre à réparer trous et tâches par tissus appliqué et technique sashiko (coudre au plus simple, point dessus dessous pour créer des motifs ou des dessins en lignes pointillées). Il suffit de chutes de tissus d'une aiguille et du fil.
 
-<img width="593" height="616" alt="image" src="https://github.com/user-attachments/assets/f1a8e893-5675-460c-af6e-43c61dc4f331" />
+<img width="241" height="255" alt="image" src="https://github.com/user-attachments/assets/5cdf49d9-41cc-4b4e-ad06-6336ee8a70a3" />
 
 Pour les CP on peut proposer du tawashi (tissage d'éponges recyclables avec de vieux collants). On a trois métiers (planche en bois avec un carré de clous pour tisser 🙂 ). Les petits adorent tisser.
 
