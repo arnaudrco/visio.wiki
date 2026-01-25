@@ -4,9 +4,13 @@
 
 # [Atelier recyclage](https://github.com/arnaudrco/exemples/wiki/Recyclage)
 
-* samedi après midi à programmer 
-* liste des personnes intéressées 
-* commander les pièces détachées ( RegenPile )
+Les pièces n'existent plus pour certains objets ; nous trouvons quand même trouver une solution économique en recyclant : refaire un éclairage avec des batteries recyclées, recharger des piles alcalines ; récupérer des enceintes de PC pour en faire des radios connectées ... 
+
+* mercredi ou samedi après midi à programmer 
+* liste des personnes intéressées ( Christine )
+* commander les pièces détachées ( fait )
+
+https://www.repaircafe-orsay.org/recyclage-aux-muses/
 
 # Animation école primaire du Guichet
 
