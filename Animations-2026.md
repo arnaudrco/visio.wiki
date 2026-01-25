@@ -42,6 +42,9 @@ Pour les CP on peut proposer du tawashi (tissage d'éponges recyclables avec de 
 <img width="148" height="142" alt="image" src="https://github.com/user-attachments/assets/ffa6b70a-de76-4ce1-8d5f-bf5c45f8ef82" />
 <img width="142" height="142" alt="image" src="https://github.com/user-attachments/assets/acfedc53-15f1-4fb2-bb78-b76c274edef5" />
 
+métier à tisser pour tricotin à monter soi-même
+
+<img width="333" height="307" alt="image" src="https://github.com/user-attachments/assets/1edf4ba6-4f9f-4a78-ad23-57a9af450f99" />
 
 # Animation collège Mondétour des Ulis 
 
