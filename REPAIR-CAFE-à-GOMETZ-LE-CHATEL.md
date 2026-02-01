@@ -9,10 +9,23 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers: 
-* samedi 31 janvier 2026 
 * samedi 21 et 28 février   
 * samedi 21 et 28 mars   
 
+# samedi 31 janvier 
+![IMG_20260131_110625](https://github.com/user-attachments/assets/f77e60f6-7bbc-4fc1-9cb5-197bb5b6ee5c)
+The Team: Basile , Benoît, Christine, Corinne (du Filatateam), Gilles D & E, Laurent, Pierre
+Visiteuses.eurs: Ariane, Christine C, Elisabeth, Emmanuel, Eduardo, Georges, Joao, Karine, Loïc
+Les objets :  
+*  Sous marin jaune = OK (reste à remplacer batterie) 
+*  Machine à coudre = OK  
+*  Install Linux sur Mac = en cours  
+*  Platine vinyle = en cours  
+*  Chaise au pied cassé = en test... 
+*  Aspirateur sur batterie = ok  
+*  Machine à coudre Filatati = en cours  
+*  Machine à café  
+*  Console de jeu Switch = en cours  
 # samedi 24 janvier 2026  
 ![rcg24jan26](https://github.com/user-attachments/assets/5da7284f-5f6a-4fe4-b326-e1753b2a5427)
 The Team: Basile , Benoît, Christine, Gilles D & E, Hoang-Mai, Laurent   
