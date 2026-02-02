@@ -14,8 +14,8 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 
 # samedi 31 janvier 
 ![IMG_20260131_110625](https://github.com/user-attachments/assets/f77e60f6-7bbc-4fc1-9cb5-197bb5b6ee5c)
-The Team: Basile , Benoît, Christine, Corinne (du Filatateam), Gilles D & E, Laurent, Pierre
-Visiteuses.eurs: Ariane, Christine C, Elisabeth, Emmanuel, Eduardo, Georges, Joao, Karine, Loïc
+The Team: Basile , Benoît, Christine, Corinne (du Filatateam), Gilles D & E, Laurent, Pierre    
+Visiteuses.eurs: Ariane, Christine C, Elisabeth, Emmanuel, Eduardo, Georges, Joao, Karine, Loïc    
 Les objets :  
 *  Sous marin jaune = OK (reste à remplacer batterie) 
 *  Machine à coudre = OK  
