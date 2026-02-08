@@ -6,8 +6,7 @@ Animation réalisée à Centrale lundi 8 décembre 2025 pour des enfants de coll
 
 # Vélo
 
-<img width="481" height="529" alt="image" src="https://github.com/user-attachments/assets/df6247f4-0bfb-45ff-a7e5-f66ce1453f99" />
-
+<img width="481" height="529" alt="image" src="https://github.com/user-attachments/assets/23a66866-3fc5-44e0-83b4-b35b62232424" />
 
 # Imagerie thermique
 
