@@ -2,6 +2,14 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Changer de logiciel
+
+Windows 11 met fin au support des vieux pilotes d'imprimantes. Michel commente : "J'ai l'impression que depuis quelques temps, Microsoft fait tout pour que les gens se rendent compte à quel point ils se font flouer par Microsoft. Sûrement que quelques uns quitteront Windows"
+
+<img width="664" height="505" alt="image" src="https://github.com/user-attachments/assets/86c02219-0841-4f62-85cd-faf0868e8fb0" />
+
+https://www.clubic.com/actualite-599533-windows-11-met-fin-au-support-des-vieux-pilotes-d-imprimantes-la-votre-est-elle-concernee.html
+
 # Réparer pour donner
 
 Marie-Laure était choqué par les objets jetés chaque année par les étudiants de nos grandes écoles en partant en fin d'année. Nous avons réparé ensemble le mixer qui avait été abandonné. Je constate que c'est la même chose sur le plateau Paris Saclay chaque année : des ustensiles de cuisine et des appareils pratiquement neufs sont jetés. Même un appareil en panne peut être réparé.
