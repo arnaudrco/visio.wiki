@@ -4,7 +4,7 @@
 
 # Changer de logiciel
 
-Windows 11 met fin au support des vieux pilotes d'imprimantes. Michel commente : "J'ai l'impression que depuis quelques temps, Microsoft fait tout pour que les gens se rendent compte à quel point ils se font flouer par Microsoft. Sûrement que quelques uns quitteront Windows"
+Windows 11 met fin au support des vieux pilotes d'imprimantes. Michel commente : "J'ai l'impression que depuis quelques temps, Microsoft fait tout pour que les gens se rendent compte à quel point ils se font flouer par Microsoft. Sûrement que quelques uns quitteront Windows". Le Repair Café Orsay vous aide à changer de logiciel 
 
 <img width="664" height="505" alt="image" src="https://github.com/user-attachments/assets/86c02219-0841-4f62-85cd-faf0868e8fb0" />
 
