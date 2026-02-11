@@ -37,6 +37,18 @@ Whattsapp : Nicolas ou Arnaud
 
 Avec Jean Pierre nous avons monté un répéteur pour avoir la WIFI à la permanence de Palaiseau
 
+<img width="689" height="605" alt="image" src="https://github.com/user-attachments/assets/d97b920b-7494-4a65-bb3f-d50c9d5225a9" />
+
+[mode d'emploi](https://github.com/arnaudrco/exemples/blob/main/Aide%20M%C3%A9moire%20PC%20Ed6.pdf) du répéteur WIFI monté dans un cube LEGO pour SNL Palaiseau [ICI](https://github.com/arnaudrco/exemples/blob/main/Aide%20M%C3%A9moire%20PC%20Ed6.pdf)
+
+## installation d'une imprimante 
+
+<img width="896" height="687" alt="image" src="https://github.com/user-attachments/assets/440b4f63-ca9c-425e-9dec-79a4b1e92aed" />
+
+
+
+
+
 ## dons de matériel
 
 L'association HAIDF d'Orly a des PC (7 ou 8) tour à donner. Qui serait intéressé ? Il s'agit de PC tournant sur des anciennes versions de  Windows (XP, Win8...) , prévues pour des simulateurs de vol, que l'on peut mettre à niveau ; le président de HAIDF en a apporté un tout équipé stocké à SNL Orsay 75 rue de Paris
