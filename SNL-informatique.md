@@ -8,12 +8,23 @@ SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévo
 
 <img width="812" height="647" alt="image" src="https://github.com/user-attachments/assets/d3e15ab6-bea0-4ecb-bdd1-9b69b484fdb3" />
 
+# logiciels et matériels
 
-# formation
-# logiciel
-# matériel
+## installation de matériels
 
 <img width="488" height="540" alt="image" src="https://github.com/user-attachments/assets/4c96bb64-93a3-409f-878e-6ce7d1376c3c" />
+
+## installation d'un accès WIFI
+
+Avec Jean Pierre nous avons monté un répéteur pour avoir la WIFI à la permanence de Palaiseau
+
+# formation
+
+<img width="1057" height="599" alt="image" src="https://github.com/user-attachments/assets/360434fd-51ed-438b-81a9-c05e4d935bdf" />
+
+Le don de matériel ne marche pas sans un accompagnement : il faut savoir à qui la machine est destinée ; Mika, une jeune réfugiée, était aux Muses la salle de l'association à Orsay, pour qu'on lui apprenne à utiliser un ordinateur : le plus difficile a été d'expliquer comment l'utiliser , pas de passer un PC sous Linux, et maintenant tout le parc SNL passe sous Linux.
+
+
 
 # Comparatif Signal / WhatsApp
 
