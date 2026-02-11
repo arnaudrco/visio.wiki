@@ -2,11 +2,22 @@
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5a7fb453-5c92-4d20-9068-5ab063d67e10" />
 
-
 SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévoles ou permanente lors du Café Bricoleurs du 10 février 2026
 
-
 <img width="812" height="647" alt="image" src="https://github.com/user-attachments/assets/d3e15ab6-bea0-4ecb-bdd1-9b69b484fdb3" />
+
+
+# guide pratique de migration 
+
+## sondage
+
+Jean Yves propose de faire un sondage avant pour savoir combien de personnes sont récalcitrantes à utiliser whatsapp et combien sont prêtes à migrer vers signal
+
+la migration peut être faite sur la base du volontariat ; nous pouvons commencer par des groupes thématiques
+
+## administration
+
+Nicolas administre le groupe "général". Pour chaque groupe plusieurs administrateurs invitent les nouveaux membres à venir dans le groupe pour les inscrire
 
 # logiciels et matériels
 
@@ -122,6 +133,5 @@ Ce document présente les différences principales entre WhatsApp et Signal afin
 Signal offre un niveau de confidentialité, d’indépendance et de transparence nettement supérieur à WhatsApp, tout en restant simple à utiliser.
 La migration représente un choix cohérent pour sécuriser les échanges internes et s’inscrire dans une démarche respectueuse des données personnelles.
 
----
 
-guide pratique de migration pas-à-pas.
+
