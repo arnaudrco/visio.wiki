@@ -37,6 +37,10 @@ Whattsapp : Nicolas ou Arnaud
 
 Avec Jean Pierre nous avons monté un répéteur pour avoir la WIFI à la permanence de Palaiseau
 
+## dons de matériel
+
+L'association HAIDF d'Orly a des PC (7 ou 8) tour à donner. Qui serait intéressé ? Il s'agit de PC tournant sur des anciennes versions de  Windows (XP, Win8...) , prévues pour des simulateurs de vol, que l'on peut mettre à niveau ; le président de HAIDF en a apporté un tout équipé stocké à SNL Orsay 75 rue de Paris
+
 # formation
 
 <img width="1057" height="599" alt="image" src="https://github.com/user-attachments/assets/360434fd-51ed-438b-81a9-c05e4d935bdf" />
