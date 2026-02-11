@@ -23,7 +23,7 @@ Nicolas administre le groupe "général". Pour chaque groupe plusieurs administr
 
 par mel : arnaud@repaircafe-orsay.org 
 
-tel ou SMS : 07 82 60 65 27
+SMS : zero sept huit deux soixante soixante cinq vingt sept
 
 Whattsapp : Nicolas ou Arnaud
 
