@@ -2,7 +2,7 @@
 
 <img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/5a7fb453-5c92-4d20-9068-5ab063d67e10" />
 
-SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévoles ou permanente lors du Café Bricoleurs du 10 février 2026
+SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévoles ou permanentes lors du Café Bricoleurs du 10 février 2026
 
 <img width="812" height="647" alt="image" src="https://github.com/user-attachments/assets/d3e15ab6-bea0-4ecb-bdd1-9b69b484fdb3" />
 
