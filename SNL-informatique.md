@@ -1,0 +1,113 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
+
+SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévoles ou permanente lors du Café Bricoleurs du 10 février 2026
+
+
+<img width="812" height="647" alt="image" src="https://github.com/user-attachments/assets/d3e15ab6-bea0-4ecb-bdd1-9b69b484fdb3" />
+
+
+# formation
+# logiciel
+# matériel
+
+<img width="488" height="540" alt="image" src="https://github.com/user-attachments/assets/4c96bb64-93a3-409f-878e-6ce7d1376c3c" />
+
+# Comparatif Signal / WhatsApp
+
+*Projet : Migration des fils SNL Essonne vers Signal*
+
+## 1. Objectif
+
+Ce document présente les différences principales entre WhatsApp et Signal afin d’évaluer l’intérêt d’une migration des échanges SNL Essonne vers Signal.
+
+---
+
+## 2. Résumé rapide
+
+| Critère              | Signal                       | WhatsApp                      |
+| -------------------- | ---------------------------- | ----------------------------- |
+| Confidentialité      | Très élevée                  | Moyenne                       |
+| Collecte de données  | Minimale                     | Importante (Meta)             |
+| Chiffrement          | De bout en bout, open source | De bout en bout, propriétaire |
+| Publicité / tracking | Aucun                        | Métadonnées exploitées        |
+| Indépendance         | Fondation à but non lucratif | Meta (Facebook)               |
+| Simplicité d’usage   | Très proche de WhatsApp      | Référence actuelle            |
+| Groupes              | Oui                          | Oui                           |
+| Sauvegardes          | Chiffrées                    | Souvent non chiffrées (cloud) |
+
+---
+
+## 3. Confidentialité et protection des données
+
+*Signal*
+
+* Chiffrement de bout en bout par défaut sur tous les messages, appels et groupes.
+* Très peu de métadonnées conservées (Signal ne sait pratiquement rien des utilisateurs).
+* Code source ouvert et auditable publiquement.
+* Pas de publicité, pas de tracking.
+* Fondation indépendante, sans objectif commercial.
+
+*WhatsApp*
+
+* Chiffrement de bout en bout également (basé sur le protocole Signal).
+* Collecte de nombreuses métadonnées (contacts, fréquence, interactions, appareil…).
+* Appartient à Meta (Facebook), dont le modèle économique repose sur la donnée.
+* Sauvegardes cloud souvent non chiffrées (Google Drive / iCloud).
+* Code non ouvert.
+
+*Conclusion : Signal offre une confidentialité nettement supérieure.*
+
+---
+
+## 4. Simplicité et adoption
+
+* Signal fonctionne presque exactement comme WhatsApp.
+* Interface simple, groupes, pièces jointes, appels audio/vidéo, messages vocaux.
+* Migration facile : installation rapide, import des contacts automatique.
+* Seule contrainte : convaincre les membres d’installer une nouvelle application.
+
+---
+
+## 5. Aspects éthiques et stratégiques
+
+*Signal*
+
+* Organisation à but non lucratif.
+* Pas d’exploitation commerciale des données.
+* Outil recommandé par de nombreuses ONG, journalistes et organismes publics.
+* Aligné avec des valeurs de respect de la vie privée et de souveraineté numérique.
+
+*WhatsApp*
+
+* Dépendance à un acteur privé dominant.
+* Exploitation indirecte des données.
+* Risque futur d’intégration accrue avec l’écosystème Meta.
+
+---
+
+## 6. Risques et limites de Signal
+
+* Adoption plus faible que WhatsApp.
+* Certaines personnes peuvent être réticentes au changement.
+* Nécessite une phase de transition (double usage temporaire possible).
+
+---
+
+## 7. Proposition de migration
+
+1. Créer les groupes SNL Essonne sur Signal.
+2. Inviter progressivement tous les membres.
+3. Maintenir WhatsApp pendant une courte période de transition.
+4. Basculer totalement une fois la majorité présente.
+5. Communiquer sur les raisons : confidentialité, indépendance, cohérence éthique.
+
+---
+
+## 8. Conclusion
+
+Signal offre un niveau de confidentialité, d’indépendance et de transparence nettement supérieur à WhatsApp, tout en restant simple à utiliser.
+La migration représente un choix cohérent pour sécuriser les échanges internes et s’inscrire dans une démarche respectueuse des données personnelles.
+
+---
+
+guide pratique de migration pas-à-pas.
