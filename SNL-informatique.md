@@ -41,11 +41,14 @@ Avec Jean Pierre nous avons monté un répéteur pour avoir la WIFI à la perman
 
 [mode d'emploi](https://github.com/arnaudrco/exemples/blob/main/Aide%20M%C3%A9moire%20PC%20Ed6.pdf) du répéteur WIFI monté dans un cube LEGO pour SNL Palaiseau [ICI](https://github.com/arnaudrco/exemples/blob/main/Aide%20M%C3%A9moire%20PC%20Ed6.pdf)
 
+message de JP SNL Orsay "Je vous envoie la dernière version du mémo d'aide. Il ne devrait plus trop évoluer à présent. Il est  exploitable, il intègre une procédure et les retours d’expérience des séances précédentes. Cependant si vous avez des remarques , on peut toujours le modifier/compléter. J'ai laissé une copie imprimée avec le PC dans le sac (derrière le frigo).
+
+Par ailleurs on a mis en place, avec l'aide d'Arnaud (du GLS Orsay), un réseau Wifi snl-visiteur qui fonctionne. Le wifi s'appelle SNL-VISITEURS-2 (code d'accès dans le mémo : le même que SNL-Visiteurs). Il se matérialise sous la forme d'un petit montage Lego-maison branché sur la multiprise de l'imprimante et que l'on doit laisser brancher en permanence (voir photos ci-après).
+Il a déjà beaucoup servi ce matin (..) "
+
 ## installation d'une imprimante 
 
 <img width="896" height="687" alt="image" src="https://github.com/user-attachments/assets/440b4f63-ca9c-425e-9dec-79a4b1e92aed" />
-
-
 
 
 
