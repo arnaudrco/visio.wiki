@@ -19,6 +19,14 @@ la migration peut être faite sur la base du volontariat ; nous pouvons commence
 
 Nicolas administre le groupe "général". Pour chaque groupe plusieurs administrateurs invitent les nouveaux membres à venir dans le groupe pour les inscrire
 
+## inscription
+
+par mel : arnaud@repaircafe-orsay.org 
+
+tel ou SMS : 07 82 60 65 27
+
+Whattsapp : Nicolas ou Arnaud
+
 # logiciels et matériels
 
 ## installation de matériels
