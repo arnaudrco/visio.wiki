@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# journée vélo trottinette 
+
+De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes !
+
+<img width="176" height="195" alt="image" src="https://github.com/user-attachments/assets/74f2197b-13f0-4a1a-bade-b01199282b97" />
+
+Salle des Muses le samedi 11 avril 2026 10H-17H
+
 # Ressourcerie
 
 durant les vacances de février, les Repair Café ne s'arrêteront pas mais déménageront au SIOM à Saclay les samedis 28 février et 7 mars de 10h à 12h30. Venez nombreux :-)
