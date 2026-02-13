@@ -6,6 +6,17 @@ SNL Essonne a créé un groupe "informatique" pour les personnes de SNL bénévo
 
 <img width="812" height="647" alt="image" src="https://github.com/user-attachments/assets/d3e15ab6-bea0-4ecb-bdd1-9b69b484fdb3" />
 
+# dons
+
+## dons de PC fixes
+
+L'association HAIDF d'Orly a des PC (7 ou 8) tour à donner. Qui serait intéressé ? Il s'agit de PC tournant sur des anciennes versions de  Windows (XP, Win8...) , prévues pour des simulateurs de vol, que l'on peut mettre à niveau ; le président de HAIDF en a apporté un tout équipé stocké à SNL Orsay 75 rue de Paris
+
+<img width="278" height="193" alt="image" src="https://github.com/user-attachments/assets/eb0f2223-444e-4865-97b8-84460d32a1ad" />
+
+## dons de PC portables
+
+Nous n'avons pas la place de stocker ; beaucoup de bénévoles proposent de donner du matériel qui reste chez eux en attendant ; ne pas hésiter à demander des PC au Repair Café Orsay
 
 # guide pratique de migration 
 
@@ -52,9 +63,6 @@ Il a déjà beaucoup servi ce matin (..) "
 
 
 
-## dons de matériel
-
-L'association HAIDF d'Orly a des PC (7 ou 8) tour à donner. Qui serait intéressé ? Il s'agit de PC tournant sur des anciennes versions de  Windows (XP, Win8...) , prévues pour des simulateurs de vol, que l'on peut mettre à niveau ; le président de HAIDF en a apporté un tout équipé stocké à SNL Orsay 75 rue de Paris
 
 # formation
 
