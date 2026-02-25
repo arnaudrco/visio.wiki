@@ -9,9 +9,24 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers: 
-* samedi 21 et 28 février   
+* samedi 28 février   
 * samedi 21 et 28 mars   
 
+# samedi 21 février
+![IMG_20260221_104928](https://github.com/user-attachments/assets/e7658222-61be-41aa-974d-7b7bee50bcbc)
+
+The Team: Benoît, Christine, Corinne (Filatati), Erna (Fil..), Gilles D & E, Jacques, Laurence (Fil..), Laurent, Marie Claude, Pierre  
+Visiteuses.eurs: Christian, Christine C, Laurence, Maud, Jean Pierre, Marjorie, Maurice, Michel (RC Gif)  
+Les objets : 
+* Sous marin jaune = OK 
+* Machine à coudre = OK  
+* Aspirateur = en cours 
+* Kärcher = OK  
+* Machine à café = OK 
+* autre Machine à café = HS 
+* four Micro - ondes = OK 
+* Bouilloire = OK 
+* proto tablier de protection individuel = premier essayage 
 # samedi 31 janvier 
 ![IMG_20260131_110625](https://github.com/user-attachments/assets/f77e60f6-7bbc-4fc1-9cb5-197bb5b6ee5c)
 The Team: Basile , Benoît, Christine, Corinne (du Filatateam), Gilles D & E, Laurent, Pierre    
