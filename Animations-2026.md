@@ -6,7 +6,7 @@ De plus en plus de personnes utilisent des trottinettes : cette année, nous ré
 
 <img width="540" height="780" alt="image" src="https://github.com/user-attachments/assets/8d127c7d-f12a-4798-a405-cccae54e90c4" />
 
-Salle des Muses le samedi 11 avril 2026 10H-17H
+Salle des Muses le samedi 11 avril 2026 
 
 # Ressourcerie
 
