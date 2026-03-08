@@ -4,7 +4,7 @@
 
 De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes !
 
-<img width="176" height="195" alt="image" src="https://github.com/user-attachments/assets/74f2197b-13f0-4a1a-bade-b01199282b97" />
+<img width="540" height="780" alt="image" src="https://github.com/user-attachments/assets/8d127c7d-f12a-4798-a405-cccae54e90c4" />
 
 Salle des Muses le samedi 11 avril 2026 10H-17H
 
