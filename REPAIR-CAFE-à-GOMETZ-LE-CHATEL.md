@@ -10,7 +10,8 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 
 ### Prochains ateliers:   
 * samedi 21 et 28 mars  
-* samedi avril 
+* samedi 18 et 25 avril 
+* samedi 23 et 30 mai
 
 # samedi 28 février
 ![IMG_20260228_110438](https://github.com/user-attachments/assets/7298da34-6bf1-46ec-a515-fd9aa3a1eb09)
