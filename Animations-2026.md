@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Repair café jeudi 6 avril 2026  
+
+Nous serons chez Fischer Instrumentation Electronique aux Ulis
+
+<img width="700" height="543" alt="image" src="https://github.com/user-attachments/assets/bd76cea7-317f-47cc-9729-f0a4f18b2137" />
+
 # journée vélo trottinette 
 
 De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes !
