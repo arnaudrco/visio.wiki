@@ -8,7 +8,7 @@ Nous serons chez Fischer Instrumentation Electronique aux Ulis
 
 # journée vélo trottinette 
 
-De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes !
+De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes en partenariat avec MDB !
 
 <img width="540" height="780" alt="image" src="https://github.com/user-attachments/assets/8d127c7d-f12a-4798-a405-cccae54e90c4" />
 
