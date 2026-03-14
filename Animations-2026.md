@@ -6,6 +6,14 @@ Nous serons chez Fischer Instrumentation Electronique aux Ulis
 
 <img width="700" height="543" alt="image" src="https://github.com/user-attachments/assets/bd76cea7-317f-47cc-9729-f0a4f18b2137" />
 
+Commentaire d'Arnaud B. " j’ai pris le relais  de ce projet étant moi-même sur Courtaboeuf
+L’objectif est au sein des entreprise de sensibiliser les gens à réparer / faire réparer plus que de jeter et de faire connaitre les Repair café. A ce jour il y a trois objets . J’ai demandé à ce que nous ayons la liste dés réparations à faire avant notre venue dans la semaine de Pâques comme nous l’avons à Audiberti. Enfin je leur ai conseillé de  prévoir des créneaux de 30 minutes par objet
+Je sais déjà qu’il y aura un téléviseur LCD
+Ce sera une séance de deux heures de 12:00 à 14:00
+Il serait bien que comme défini dans le projet initiale nous sommes 3- 4 réparateurs
+Nous aurons deux tables à notre disposition  et des chaises 
+dans leur atelier
+
 # journée vélo trottinette 
 
 De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes en partenariat avec MDB !
