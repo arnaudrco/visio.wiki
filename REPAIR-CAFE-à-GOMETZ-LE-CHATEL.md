@@ -8,11 +8,25 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 12:30 les samedis.  
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
+### samedi 28 mars ACADEMIE du Repair Café  
+(Formation mais pas de réparation)  
 ### Prochains ateliers:   
-* samedi 21 et 28 mars  
 * samedi 18 et 25 avril 
 * samedi 23 et 30 mai
+# samedi 21 mars
+![IMG_20260321_105133](https://github.com/user-attachments/assets/4b05add7-23bc-431b-a85d-1ecc97d29302)
 
+The Team: Basile, Benoit, Christine, Claire, Gilles x 2, Hoang Mai, Laurent, Marie Claude, Pierre   
+Visiteuses.eurs: Alexandre, Anissa, Djibril, Stéphane, Marjorie   
+Les objets : 
+* Friteuse à huile = pas vu le problème  
+* Robot mixeur = OK  
+* Machine à café (1) = faire cycle de nettoyage  
+* Machine à café (2) = ok  
+* Machine à café (3) = à revoir  
+* Machine à café (4)  = ?  
+* Sèche serviettes = à revoir  
+Et ensuite AG avec picnic  
 # samedi 28 février
 ![IMG_20260228_110438](https://github.com/user-attachments/assets/7298da34-6bf1-46ec-a515-fd9aa3a1eb09)
 
