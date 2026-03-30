@@ -2,6 +2,17 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Sécurité routière
+
+<img width="489" height="277" alt="image" src="https://github.com/user-attachments/assets/f7a2754b-f4d2-4969-8737-710eb71aef85" />
+
+
+## la norme de vision directe (DVS) 
+
+"La norme de vision directe (DVS) est une législation appliquée par Transport for London (TfL) qui exige que les poids lourds de plus de 12 tonnes possèdent un permis de conduire dans le Grand Londres. Cette législation ne s'applique pas uniquement aux véhicules en provenance du Royaume-Uni. Vous devrez toujours obtenir un permis si vous arrivez à Londres en provenance de l'étranger. À partir d'octobre 2024, le DVS a été transformé en Progressive Safe System (PSS)."
+
+https://brigade-electronics.com/fr/direct-vision-standard/
+
 # Changer de logiciel
 
 Windows 11 met fin au support des vieux pilotes d'imprimantes. Michel commente : "J'ai l'impression que depuis quelques temps, Microsoft fait tout pour que les gens se rendent compte à quel point ils se font flouer par Microsoft. Sûrement que quelques uns quitteront Windows". Le Repair Café Orsay vous aide à changer de logiciel 
