@@ -37,6 +37,15 @@ De plus en plus de personnes utilisent des trottinettes : cette année, nous ré
 
 Salle des Muses le samedi 11 avril 2026 
 
+
+    valise aux Muses avec des fournitures vélos
+    nouveau pied d'atelier vélo aux Muses ( merci Manuel )
+    recyclage des piles ( et passage à des piles rechargeables )
+    sécurité routière ( avec maquette ANUMBY télémètre pour vélo ) 
+    formation à la réparation ( circuit hydraulique  )
+    réparation des batteries ( vélo / trottinette )
+
+
 # Ressourcerie
 
 durant les vacances de février, les Repair Café ne s'arrêteront pas mais déménageront au SIOM à Saclay les samedis 28 février et 7 mars de 10h à 12h30. Venez nombreux :-)
