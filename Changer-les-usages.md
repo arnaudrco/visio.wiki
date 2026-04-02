@@ -2,6 +2,14 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Lutter contre l'obsolescence
+
+Un téléviseur a des images avec des couleurs saturées ; c'est une marque ; j'ai contacté le SAV
+
+"Après vérification, effectivement, vous avez un téléviseur de sortie 2007, dont il n'y a pas de mise à jour disponible.Vous dites que vous avez déjà réinitialisé le téléviseur, le dernier recours est de contacter un technicien, mais je ne suis pas sûr que vous aurez des pièces pour ce téléviseur, car la disponibilité est 7 ans."
+
+Ne pas compter sur l'aide du constructeur après 7 ans ! Il faut garder les mises à jour, déverrouiller les protections, trouver les pièces détachées ; heureusement des sites d'occasion proposent des pièces !
+
 # Sécurité routière
 
 <img width="489" height="277" alt="image" src="https://github.com/user-attachments/assets/f7a2754b-f4d2-4969-8737-710eb71aef85" />
