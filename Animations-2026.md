@@ -14,6 +14,21 @@ Il serait bien que comme défini dans le projet initiale nous sommes 3- 4 répar
 Nous aurons deux tables à notre disposition  et des chaises 
 dans leur atelier
 
+## 12H
+Aspirateur Balais Dyson . N'aspire pas fait un drole de bruit
+Nespresso cafetière
+Il y a beaucoup d’eau qui coule quand on met en route la cafetière et que le café coule
+Ampli (matériel HiFi)
+Enceintes + caisson de basse Hercule (pour ordinateur) :
+Le caisson de basse ne fonctionne plus et une des deux enceintes (gauche) non plus
+## 13H
+Un mixeur-plongeur _ alimentation électrique à fixer et si possible
+Un grill-pain _ alimentation electrique ou pb sur resistance ( "quitte ou double....")
+Vélo - les freins sont bizarres, la poignée saccade
+Une television LED Samsung. S'allume si pas utlisé depuis longtemps mais ne s'allume pas si mis en veille avant un long moment. Peut etre probleme de condensateur. Je voudrai de l'aide pour identifier le composant defectueux
+## 13H30
+Fer à repasser vapeur
+
 # journée vélo trottinette 
 
 De plus en plus de personnes utilisent des trottinettes : cette année, nous réparerons vélos et trottinettes en partenariat avec MDB !
