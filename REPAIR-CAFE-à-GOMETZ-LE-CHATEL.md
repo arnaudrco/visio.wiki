@@ -12,7 +12,7 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 ### Prochains ateliers:   
 * samedi 18 et 25 avril 
 * samedi 23 et 30 mai
-### samedi 28 mars ACADEMIE du Repair Café  
+# samedi 28 mars ACADEMIE du Repair Café  
 (Formation mais pas de réparation) 
 # samedi 21 mars
 ![IMG_20260321_105133](https://github.com/user-attachments/assets/4b05add7-23bc-431b-a85d-1ecc97d29302)
