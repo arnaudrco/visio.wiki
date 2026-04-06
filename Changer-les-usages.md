@@ -18,6 +18,10 @@ Ne pas compter sur l'aide du constructeur après 7 ans ! Il faut garder les mise
 
 <img width="596" height="322" alt="image" src="https://github.com/user-attachments/assets/32f74dd9-d3e9-4538-b145-cc5bc39e7bc6" />
 
+Le projet vise à renforcer la sécurité des cyclistes par un éclairage avertisseur de proximité d’un véhicule qui doublerait un peu trop près.
+L’idée est de créer un signal lumineux qui avertit l’automobiliste qu’il est trop proche et donc dangereux pour le cycliste. Réalisation de Jean-Pierre à Bures
+
+[DOC](https://github.com/arnaudrco/visio/blob/main/T%C3%A9l%C3%A9m%C3%A8tre%20avertisseur%20pour%20v%C3%A9lo.docx)
 
 ## la norme de vision directe (DVS) 
 
