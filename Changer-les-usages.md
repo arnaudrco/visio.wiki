@@ -14,6 +14,10 @@ Ne pas compter sur l'aide du constructeur après 7 ans ! Il faut garder les mise
 
 <img width="489" height="277" alt="image" src="https://github.com/user-attachments/assets/f7a2754b-f4d2-4969-8737-710eb71aef85" />
 
+## Télémètre avertisseur pour vélo
+
+<img width="596" height="322" alt="image" src="https://github.com/user-attachments/assets/32f74dd9-d3e9-4538-b145-cc5bc39e7bc6" />
+
 
 ## la norme de vision directe (DVS) 
 
