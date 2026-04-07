@@ -41,9 +41,10 @@ Salle des Muses le samedi 11 avril 2026
     valise aux Muses avec des fournitures vélos
     nouveau pied d'atelier vélo aux Muses ( merci Manuel )
     recyclage des piles ( et passage à des piles rechargeables )
-    sécurité routière ( avec maquette ANUMBY télémètre pour vélo ) 
+    sécurité routière ( avec maquette télémètre pour vélo ) 
     formation à la réparation ( circuit hydraulique  )
     réparation des batteries ( vélo / trottinette )
+
 
 
 # Ressourcerie
