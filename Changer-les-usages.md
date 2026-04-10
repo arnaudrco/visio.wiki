@@ -2,9 +2,9 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
-# passer l’action
+# des solutions
 
-Conférence "Désir d'agir" du 9 avril 2026 de Stein Van Oosteren
+Conférence "Désir d'agir" du 9 avril 2026 de Stein Van Oosteren après son livre pourquoi pas le vélo
 
 <img width="358" height="491" alt="image" src="https://github.com/user-attachments/assets/be2d55b4-e999-4582-b6e4-48028b5f3fce" />
 
