@@ -12,7 +12,14 @@ Conférence "Désir d'agir" du 9 avril 2026 de Stein Van Oosteren après son liv
 
 <img width="358" height="491" alt="image" src="https://github.com/user-attachments/assets/be2d55b4-e999-4582-b6e4-48028b5f3fce" />
 
+Selon la loi de Brandolini, il faut dix fois plus d'énergie pour réfuter une information fausse que pour la produire. 
+
+<img width="348" height="383" alt="image" src="https://github.com/user-attachments/assets/4a6e31f9-0c75-4b6d-adf8-6d5fe1ac690f" />
+
+
 ##  [sécurité pour vélo](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo-s%C3%A9curit%C3%A9)
+
+Comment s'équiper soi même à peu de frais 
 
 # Lutter contre l'obsolescence
 
