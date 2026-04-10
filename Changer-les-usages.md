@@ -8,6 +8,11 @@ Conférence "Désir d'agir" du 9 avril 2026 de Stein Van Oosteren après son liv
 
 <img width="358" height="491" alt="image" src="https://github.com/user-attachments/assets/be2d55b4-e999-4582-b6e4-48028b5f3fce" />
 
+je suis rentré sans éclairage vélo de la MJC à cause d'un indélicat qui m'a mis en danger
+
+<img width="530" height="371" alt="image" src="https://github.com/user-attachments/assets/78bf856d-87a6-462c-9a69-d5f295249bd2" />
+
+ [sécurité](https://github.com/arnaudrco/exemples/wiki/V%C3%A9lo-s%C3%A9curit%C3%A9)
 
 # Lutter contre l'obsolescence
 
