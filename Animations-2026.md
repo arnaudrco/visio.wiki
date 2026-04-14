@@ -6,6 +6,14 @@ Atelier de 14h-17h salle des Muses
  
 Comme il y a des accompagnateurs pour les scouts, nous ferons des binômes de 2 enfants, avec un accompagnateur, et des « trinômes » par réparateur. Les enfants apporteront des objets
 
+*montrer aux enfants que l'on peut ne pas jeter 
+* faire des petits groupes
+* montrer que l'on peut réparer facilement du bois, du métal ou du plastique
+* on peut jouer avec un multimètre avec un appareil à piles
+* les enfants peuvent apporter des jouets ou des petits objets
+
+
+
 # Repair café jeudi 6 avril 2026 chez Fischer
 
 Nous serons chez Fischer Instrumentation Electronique aux Ulis
