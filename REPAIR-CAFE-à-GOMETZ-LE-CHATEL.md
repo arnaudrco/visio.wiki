@@ -10,8 +10,22 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 
  
 ### Prochains ateliers:   
-* samedi 18 et 25 avril 
+* samedi 25 avril 
 * samedi 23 et 30 mai
+# samedi 18 avril 2026  
+<img width="1183" height="887" alt="IMG_20260418_113927" src="https://github.com/user-attachments/assets/8de060b3-d481-42cc-bd6a-fcfd5239afb5" />
+
+The Team: Basile, Benoit, Christine, Corinne, Gilles E, Jacques, Laurent, Pierre   
+Visiteuses.eurs: Alexis, Cécile, Chantal, Jordan  
+Les objets :  
+* Machine à coudre = OK  
+* Tablier prototype = phase II  
+* Tondeuse à gazon électrique = OK  
+* Machine à café (1) = à confirmer  
+* Machine à café (2) = pas réparée  
+* ordinateur = OK 
+* vapoteuse = OK 
+Avec musique d'ambiance au piano (Cécile puis Jordan)  
 # samedi 28 mars ACADEMIE du Repair Café  
 (Formation mais pas de réparation) 
 # samedi 21 mars
