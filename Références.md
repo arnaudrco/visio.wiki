@@ -266,8 +266,6 @@ Arnaud : référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017
 
 # Sponsors
 
-![image](https://github.com/arnaudrco/visio/assets/90700891/f9731d15-de0d-45ad-8a9e-82c98af28698)
-
 Liste des [Sponsors](https://github.com/arnaudrco/visio/wiki/Organigramme#sponsors)
 
 # [academie-du-recyclage](https://academie-du-recyclage.fr/Ressources-Connaissances)
