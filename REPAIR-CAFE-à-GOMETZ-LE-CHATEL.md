@@ -8,16 +8,16 @@ Marre de JETER des objets réparables? Vous souhaitez REPARER un objet abîmé o
 Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mairie de 09:30 à 12:30 les samedis.  
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
- 
 ### Prochains ateliers:   
 
 * samedi 23 et 30 mai 
 * samedi 20 et 27 juin 
 
-# samedi 25 avril 2026
+# samedi 25 avril 2026  
 <img width="591" height="444" alt="IMG-20260418-WA0000" src="https://github.com/user-attachments/assets/46c2941c-061c-48f9-986e-413c81ea988d" />   
-(Vue de l'équipe presque au complet, manquent juste Claire, Gilles D, Hoang Mai)   
-The Team: Benoit, Gilles x 2, Jacques, Laurent, Pierre   
+
+_**(Vue de l'équipe presque au complet, manquent juste Claire, Gilles D, Hoang Mai)**_   
+The Team: Benoit, Gilles x 2, Jacques, Laurent, Pierre  
 Visiteuses.eurs: Alexiane, Alexis, Dahn, Frédéric, Mathieu, Yana  
 Les objets:  
 * Grille pain = OK  
@@ -26,7 +26,7 @@ Les objets:
 * Machine à café (2) = ok, en tests   
 * Yaourtière = en ré-ingénierie  
 # samedi 18 avril    
-![IMG_20260418_113927](https://github.com/user-attachments/assets/8de060b3-d481-42cc-bd6a-fcfd5239afb5)
+<img width="591" height="444" alt="IMG_20260418_113927" src="https://github.com/user-attachments/assets/8de060b3-d481-42cc-bd6a-fcfd5239afb5" /> 
 
 The Team: Basile, Benoit, Christine, Corinne, Gilles E, Jacques, Laurent, Pierre   
 Visiteuses.eurs: Alexis, Cécile, Chantal, Jordan  
@@ -42,7 +42,7 @@ Avec musique d'ambiance au piano (Cécile puis Jordan)
 # samedi 28 mars ACADEMIE du Repair Café  
 (Formation mais pas de réparation) 
 # samedi 21 mars
-![IMG_20260321_105133](https://github.com/user-attachments/assets/4b05add7-23bc-431b-a85d-1ecc97d29302)
+<img width="591" height="444" alt="IMG_20260321_105133" src ="https://github.com/user-attachments/assets/4b05add7-23bc-431b-a85d-1ecc97d29302" />
 
 The Team: Basile, Benoit, Christine, Claire, Gilles x 2, Hoang Mai, Laurent, Marie Claude, Pierre   
 Visiteuses.eurs: Alexandre, Anissa, Djibril, Stéphane, Marjorie   
