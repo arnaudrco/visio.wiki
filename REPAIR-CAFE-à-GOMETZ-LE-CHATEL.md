@@ -10,9 +10,22 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 
  
 ### Prochains ateliers:   
-* samedi 25 avril 
-* samedi 23 et 30 mai
-# samedi 18 avril 2026  
+
+* samedi 23 et 30 mai 
+* samedi 20 et 27 juin 
+
+# samedi 25 avril 2026
+<img width="591" height="444" alt="IMG-20260418-WA0000" src="https://github.com/user-attachments/assets/46c2941c-061c-48f9-986e-413c81ea988d" />   
+(Vue de l'équipe presque au complet, manquent juste Claire, Gilles D, Hoang Mai)   
+The Team: Benoit, Gilles x 2, Jacques, Laurent, Pierre   
+Visiteuses.eurs: Alexiane, Alexis, Dahn, Frédéric, Mathieu, Yana  
+Les objets:  
+* Grille pain = OK  
+* Smartphone = ok, en tests  
+* Machine à café (1) = ok  
+* Machine à café (2) = ok, en tests   
+* Yaourtière = en ré-ingénierie  
+# samedi 18 avril    
 ![IMG_20260418_113927](https://github.com/user-attachments/assets/8de060b3-d481-42cc-bd6a-fcfd5239afb5)
 
 The Team: Basile, Benoit, Christine, Corinne, Gilles E, Jacques, Laurent, Pierre   
