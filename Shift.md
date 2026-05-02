@@ -80,6 +80,32 @@ L'art de persuader consiste autant en celui d'agréer qu'en celui de convaincre.
 
 Blaise Pascal
 
+# Références
+
+https://www.youtube.com/watch?v=_wKZN4xahY4
+
+<img width="607" height="437" alt="image" src="https://github.com/user-attachments/assets/d66a628e-b58b-4d60-9cf1-6febc291027a" />
+
+intervention de Jean-Marc Jancovici et des travaux du The Shift Project sur la transition énergétique.
+
+J’ai sélectionné, monté et réorganisé les passages les plus marquants pour en extraire les idées essentielles et les rendre accessibles rapidement.
+
+👉 L’objectif est de comprendre pourquoi notre système énergétique est à la fois performant… et extrêmement fragile, et pourquoi la transition doit être lancée immédiatement.
+
+💡 Points clés abordés :
+Dépendance massive aux énergies fossiles
+Fragilité du système moderne (électricité, pétrole, gaz)
+Décroissance déjà en cours en Europe
+Transition subie vs transition organisée
+Sobriété, électrification, industrie, agriculture
+Les 20 chantiers prioritaires pour agir
+
+💡 Mon travail de transformation :
+Sélection des passages clés
+Montage et découpage
+Réorganisation pour plus de clarté
+Vulgarisation des concepts
+
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
