@@ -1,5 +1,20 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Actions Ecodélégués Lycée Orsay et Muses mercredi 14h
+
+## [actions Ecodélégués au Lycée Orsay et aux Muses](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+
+## [racommodage](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
+
+Animations enfants et écodélégués de Blaise Pascal :
+
+- 14 janvier 2026
+- 11 février
+- 11 mars
+- 15 avril
+- 13 mai
+- 10 juin
+
 # Atelier scout samedi 13 Juin 2026 
 
 Atelier de 14h-17h salle des Muses
@@ -203,18 +218,6 @@ En projet : collaboration avec [Fab Lab](https://github.com/arnaudrco/exemples/w
 
 <img width="254" height="342" alt="image" src="https://github.com/user-attachments/assets/9b657712-4e55-4660-acc9-2efcfda06519" />
 
-# Actions Ecodélégués Lycée Orsay et Muses mercredi 14h
-
-## [actions Ecodélégués au Lycée Orsay et aux Muses](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
-
-## [racommodage](https://github.com/arnaudrco/exemples/wiki/Atelier-Textile)
-
-Animations enfants et écodélégués de Blaise Pascal :
-
-- 14 janvier 2026
-- 11 février
-- 11 mars
-- 15 avril
 
 # Animation d'ateliers 
 
