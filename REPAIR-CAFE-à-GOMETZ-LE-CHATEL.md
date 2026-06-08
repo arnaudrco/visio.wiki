@@ -9,17 +9,38 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-
-* samedi 23 et 30 mai 
 * samedi 20 et 27 juin 
 
-# samedi 25 avril 2026  
+# samedi 30 mai 2026 
+<img width="596" height="449" alt="IMG-20260530-WA0017" src="https://github.com/user-attachments/assets/df8aafe2-66ec-443e-ae78-53fedbd1912c" /> 
+  
+_** Léger hors - sujet: non on ne répare pas les barquettes en salle Devos! **_  
+the Team: Basile, Christine, Corinne, Gilles x 2, Laurent  
+Visiteuses.eurs: Chantal, Nicolas, Jean pierre, Paul et Jules  
+Les objets:     
+* Bouillotte électrique = HS (indémontable)   
+* Débroussailleuse thermique = à revoir  
+* Machines à café (1 et 2) = nettoyées, à détartrer (OK)  
+* Vapoteuse = ok  
+* Débroussailleuse électrique = à revoir 
+* poste de radio à lampes = en test     
+# samedi 23 mai 
+<img width="345" height="460" alt="IMG-20260523-WA0006-EDIT" src="https://github.com/user-attachments/assets/c32cfe8e-826a-4dba-a0d8-f930947aabbd" />  
+
+the Team: Benoit, Christine, Gilles D, Laurent, Pierre  
+Visiteuses.eurs: Chantal,...  
+Les objets: 
+* toneuse à gazon = OK  
+* Mixer = ok  
+* Diable (roue) = en cours  
+* Tronçonneuse = ok  
+# samedi 25 avril 
 <img width="591" height="444" alt="IMG-20260418-WA0000" src="https://github.com/user-attachments/assets/46c2941c-061c-48f9-986e-413c81ea988d" />   
 
 _**(Vue de l'équipe presque au complet, manquent juste Claire, Gilles D, Hoang Mai)**_   
 The Team: Benoit, Gilles x 2, Jacques, Laurent, Pierre  
 Visiteuses.eurs: Alexiane, Alexis, Dahn, Frédéric, Mathieu, Yana  
-Les objets:  
+Les objets: 
 * Grille pain = OK  
 * Smartphone = ok, en tests  
 * Machine à café (1) = ok  
