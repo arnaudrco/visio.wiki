@@ -14,7 +14,7 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 # samedi 30 mai 2026 
 <img width="596" height="449" alt="IMG-20260530-WA0017" src="https://github.com/user-attachments/assets/df8aafe2-66ec-443e-ae78-53fedbd1912c" /> 
   
-_** Léger hors - sujet: non on ne répare pas les barquettes en salle Devos! **_  
+_** Léger hors - sujet: non!, on ne répare pas les barquettes en salle Devos! **_  
 the Team: Basile, Christine, Corinne, Gilles x 2, Laurent  
 Visiteuses.eurs: Chantal, Nicolas, Jean pierre, Paul et Jules  
 Les objets:     
@@ -30,7 +30,7 @@ Les objets:
 the Team: Benoit, Christine, Gilles D, Laurent, Pierre  
 Visiteuses.eurs: Chantal,...  
 Les objets: 
-* toneuse à gazon = OK  
+* tondeuse à gazon = OK  
 * Mixer = ok  
 * Diable (roue) = en cours  
 * Tronçonneuse = ok  
