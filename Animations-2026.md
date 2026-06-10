@@ -5,6 +5,8 @@
 
 Jeudi 25 juin 2026 entre 12 et 14h.
 
+<img width="624" height="233" alt="image" src="https://github.com/user-attachments/assets/51c901c2-4572-4ca1-8f3b-211d7dd586fb" />
+
 Accès livraison/Entrée Est
 
 Hameau du Roussigny/Grande rue D24 91470 Limours
