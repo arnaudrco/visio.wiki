@@ -6,7 +6,7 @@
 
 nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
 
-Le repair café d'Orsay nous semble particulièrement en phase avec cet événement
+Le repair café d'Orsay nous semble particulièrement en phase avec cet événement []
 
 # Prévisions Été 2026
 
