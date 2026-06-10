@@ -1,5 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Campus Vallée le 24 septembre 2026
+
+<img width="989" height="447" alt="image" src="https://github.com/user-attachments/assets/12d74c92-65a5-4e5e-ae92-63eb3a074b9e" />
+
+nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
+
+Le repair café d'Orsay nous semble particulièrement en phase avec cet événement
+
 # Prévisions Été 2026
 
 https://beta.framadate.org/polls/77a08b6aeec61aa732c6
