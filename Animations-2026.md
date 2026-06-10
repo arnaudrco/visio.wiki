@@ -3,7 +3,7 @@
 
 # forum du développement durable
 
-Jeudi 25 juin 2026 entre 12 et 14h.
+Jeudi 25 juin 2026 entre 12 et 14h à la conciergerie THALES
 
 <img width="624" height="233" alt="image" src="https://github.com/user-attachments/assets/51c901c2-4572-4ca1-8f3b-211d7dd586fb" />
 
