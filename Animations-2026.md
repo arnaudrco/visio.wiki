@@ -2,11 +2,9 @@
 
 # Orsay MJC 11 juillet 2026 
 
-Participation sous le soleil exactement à l'atelier libre court création 
+Participation sous le soleil exactement à l'atelier libre court création après midi
 
-<img width="1200" height="1200" alt="image" src="https://github.com/user-attachments/assets/34ee733a-bcfa-4248-bc9a-6a89db02359c" />
-
-
+<img width="353" height="373" alt="image" src="https://github.com/user-attachments/assets/fbf996e7-d876-4c70-9e7d-3ef4d255f041" />
 
 # forum du développement durable
 
