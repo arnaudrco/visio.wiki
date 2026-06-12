@@ -12,9 +12,9 @@ Des résultats concrets
 
 Projets pour 2024 
 
-# 27 novembre 2024 de 14h00 à 17h00 Participation au SERD
+# Participation au SERD (Orly)
 
-ateliers à l'occasion de SERD, à la maison des Projets et du Développement Durable de la ville d'Orly
+27 novembre 2024 de 14h00 à 17h00 , ateliers à l'occasion de SERD, à la maison des Projets et du Développement Durable de la ville d'Orly
 
 ![image](https://github.com/user-attachments/assets/ad94cb8d-b77b-4872-9686-e32eefe70a18)
 
