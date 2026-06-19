@@ -2,6 +2,12 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Ne jetez pas votre station météo
+
+“Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais.”.
+
+https://www.repaircafe-orsay.org/impression-3d-2/
+
 # Faites du vélo
 
 je suis rentré sans éclairage vélo de la MJC à cause d'un indélicat qui m'a mis en danger
