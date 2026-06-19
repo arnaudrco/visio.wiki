@@ -10,7 +10,7 @@ https://www.repaircafe-orsay.org/impression-3d-2/
 
 # Faites du vélo
 
-je suis rentré sans éclairage vélo de la MJC à cause d'un indélicat qui m'a mis en danger
+je suis rentré sans éclairage vélo de la MJC à cause d'un indélicat qui m'a mis en danger ; mais la conférence valait bien cela
 
 <img width="530" height="371" alt="image" src="https://github.com/user-attachments/assets/78bf856d-87a6-462c-9a69-d5f295249bd2" />
 
