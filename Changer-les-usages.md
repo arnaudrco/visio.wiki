@@ -4,7 +4,7 @@
 
 # ne pas jeter les récepteurs FM
 
-arrêt de la FM pour passer au DAB+
+arrêt de la FM pour passer au DAB+ ; une webradio montée sur un rapberry pour sauver un recepteur FM !
 
 <img width="678" height="374" alt="image" src="https://github.com/user-attachments/assets/478d13f0-05bf-4b24-aca7-165dfb382c83" />
 
