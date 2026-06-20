@@ -12,6 +12,10 @@ pas facile de réécrire le code mais un collègue m'a trouvé une autre sation 
 
 https://www.repaircafe-orsay.org/impression-3d-2/
 
+Un projet a été monté : venez nous aider à réparer 
+
+https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo
+
 # Faites du vélo
 
 je suis rentré sans éclairage vélo de la MJC à cause d'un indélicat qui m'a mis en danger ; mais la conférence valait bien cela
