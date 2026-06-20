@@ -6,6 +6,10 @@
 
 “Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais.”.
 
+<img width="514" height="659" alt="image" src="https://github.com/user-attachments/assets/48aa3128-a5c5-40c8-a450-e1f3d9f0e378" />
+
+pas facile de réécrire le code mais un collègue m'a trouvé une autre sation et pour dialoguer avec l'émeteur j'ai trouvé la méthode 
+
 https://www.repaircafe-orsay.org/impression-3d-2/
 
 # Faites du vélo
