@@ -9,9 +9,26 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-* samedi 20 et 27 juin 
+* samedi 27 juin 2026
+* samedi 19 et 26 septembre 
+* samedi 17 et 31 octobre 
 
-# samedi 30 mai 2026 
+# samedi 20 juin  
+<img width="520" height="399" alt="HPIM3117" src="https://github.com/user-attachments/assets/b94a1fef-24a3-4d68-9382-d219e1d8c33a" />  
+
+_** Léger hors - sujet: les hautes crêtes Est du massif de Belledonne  **_   
+the Team: Basile, Benoit, Christine, Gilles x 2, Laurent  
+Visiteuses.eurs: Ariane, Colette, Djeneba, Nicolas, Sedrina, Sophie    
+Les objets:     
+* Plaque de cuisson = à revoir   
+* Cuit-vapeur = ok
+* Ventilateur = ok
+* Robot ménager Kenwood = ok
+* Grille pain = ok 
+* Lecteur CD / DVD = ok 
+* ventilateur à télécommande = à revoir 
+
+# samedi 30 mai  
 <img width="596" height="449" alt="IMG-20260530-WA0017" src="https://github.com/user-attachments/assets/df8aafe2-66ec-443e-ae78-53fedbd1912c" /> 
   
 _** Léger hors - sujet: non!, on ne répare pas les barquettes en salle Devos! **_  
