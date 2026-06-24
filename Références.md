@@ -20,6 +20,12 @@ https://jancovici.com/recension-de-lectures/societes/ou-est-le-sens/
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a6a8028a-974d-4dbb-a628-1712b7ae140a)
 
+## Agir localement
+
+Faire village : en jouant à l'apprenti sorcier, en asséchant les zones marécageuses, en canalisant les cours d'eau, en voulant modeler la nature selon ses désirs ? Non, en trouvant à l’échelle locale une méthode pour faire revenir l'eau !
+
+
+<img width="195" height="279" alt="image" src="https://github.com/user-attachments/assets/6245018f-5d76-43d4-8bee-7ab01cfd335a" />
 
 # Références en réparation
 
