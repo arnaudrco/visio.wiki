@@ -16,7 +16,7 @@ Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiqu
 # samedi 20 juin  
 <img width="520" height="399" alt="HPIM3117" src="https://github.com/user-attachments/assets/b94a1fef-24a3-4d68-9382-d219e1d8c33a" />  
 
-_** Léger hors - sujet: les hautes crêtes Est du massif de Belledonne  **_   
+_** Léger hors - sujet: les 7 lacs d'altitude cachés à 2100m dans le massif de Belledonne  **_   
 the Team: Basile, Benoit, Christine, Gilles x 2, Laurent  
 Visiteuses.eurs: Ariane, Colette, Djeneba, Nicolas, Sedrina, Sophie    
 Les objets:     
