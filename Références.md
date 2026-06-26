@@ -8,7 +8,7 @@ Voici ce qu'écrivait George Sand à propos de la canicule de 1870 :
 
 Une grande fatigue, le travail en retard, un effort désespéré pour reprendre ma tâche au milieu d’un été que je n’ai jamais vu, que je ne croyais pas possible dans nos climats tempérés : des journées où le thermomètre à l’ombre montait à 45 degrés, plus un brin d’herbe, plus une fleur au 1er juillet, les arbres jaunis perdant leurs feuilles, la terre fendue s’ouvrant comme pour nous ensevelir, l’effroi de manquer d’eau d’un jour à l’autre, l’effroi des maladies et de la misère pour tout ce pauvre monde découragé de demander à la terre ce qu’elle refusait obstinément à son travail, la consternation de sa fauchaison à peu près nulle, la consternation de sa moisson misérable, terrible sous cette chaleur d’Afrique qui prenait un aspect de fin du monde ! Et puis des fléaux que la science croyait avoir conjurés et devant lesquels elle se déclare impuissante, des varioles foudroyantes, horribles, l’incendie des bois environnants élevant ses fanaux sinistres autour de l’horizon, des loups effarés venant se réfugier le soir dans nos maisons ! Et puis des orages furieux brisant tout, et la grêle meurtrière achevant l’œuvre de la sécheresse !
 
-                      George Sand ( 1804 - 1876 )
+        George Sand ( 1804 - 1876 ) " Le Journal d'un voyageur pendant la guerre " 15 septembre 1870
 
 # [changer les usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#motivation-et-pulsions)
 
