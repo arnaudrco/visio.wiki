@@ -1,5 +1,15 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog  
 
+# Chaleur
+
+<img width="516" height="468" alt="image" src="https://github.com/user-attachments/assets/5a0212c1-5d5b-4a79-a0ca-8580d73dfeed" />
+
+Voici ce qu'écrivait George Sand à propos de la canicule de 1870 :
+
+Une grande fatigue, le travail en retard, un effort désespéré pour reprendre ma tâche au milieu d’un été que je n’ai jamais vu, que je ne croyais pas possible dans nos climats tempérés : des journées où le thermomètre à l’ombre montait à 45 degrés, plus un brin d’herbe, plus une fleur au 1er juillet, les arbres jaunis perdant leurs feuilles, la terre fendue s’ouvrant comme pour nous ensevelir, l’effroi de manquer d’eau d’un jour à l’autre, l’effroi des maladies et de la misère pour tout ce pauvre monde découragé de demander à la terre ce qu’elle refusait obstinément à son travail, la consternation de sa fauchaison à peu près nulle, la consternation de sa moisson misérable, terrible sous cette chaleur d’Afrique qui prenait un aspect de fin du monde ! Et puis des fléaux que la science croyait avoir conjurés et devant lesquels elle se déclare impuissante, des varioles foudroyantes, horribles, l’incendie des bois environnants élevant ses fanaux sinistres autour de l’horizon, des loups effarés venant se réfugier le soir dans nos maisons ! Et puis des orages furieux brisant tout, et la grêle meurtrière achevant l’œuvre de la sécheresse !
+
+                      George Sand ( 1804 - 1876 )
+
 # [changer les usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#motivation-et-pulsions)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/a372bf3a-7ef5-4b63-9bc0-a5b06b209e5e)
