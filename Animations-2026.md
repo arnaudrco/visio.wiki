@@ -13,9 +13,9 @@ Participation sous le soleil exactement à l'atelier libre court création aprè
 
 <img width="353" height="373" alt="image" src="https://github.com/user-attachments/assets/fbf996e7-d876-4c70-9e7d-3ef4d255f041" />
 
-# forum du développement durable
+# forum du développement durable 2 juillet 2026
 
-Jeudi 25 juin 2026 entre 12 et 14h à la conciergerie THALES
+Jeudi 25 juin 2026 entre 12 et 14h à la conciergerie THALES reporté au 2 juillet 2026
 
 <img width="624" height="233" alt="image" src="https://github.com/user-attachments/assets/51c901c2-4572-4ca1-8f3b-211d7dd586fb" />
 
