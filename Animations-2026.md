@@ -1,5 +1,12 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Communauté d’agglomération Paris-Saclay (CPS)
+
+programme local de prévention des déchets ménagers et assimilés (PLPDMA) pour les 8 communes pour lesquelles elle détient la compétence de collecte des déchets (Chilly-Mazarin, Épinay-sur-Orge, Marcoussis, Massy, Nozay, Saulx-les-Chartreux, Verrières-le-Buisson et Wissous).Ce programme d’actions d’une durée de 6 ans a pour objectif de fixer un programme d’actions afin de réduire la production de déchets sur le territoire
+
+<img width="492" height="628" alt="image" src="https://github.com/user-attachments/assets/abc5eeb8-2d61-4da3-b6ff-b867832293f9" />
+
+
 # Orsay MJC 11 juillet 2026 
 
 Participation sous le soleil exactement à l'atelier libre court création après midi
