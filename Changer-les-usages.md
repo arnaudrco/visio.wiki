@@ -2,6 +2,13 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# IFO
+
+Pendant le journal le petit q : IFO ou "il faut faire" ou "yaka faut qu'on" ; même dans une association de bénévoles "c'est possible et pas si compliqué" !
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d19467b4-720a-4f44-928c-3094914c6f4a" />
+
+
 # ne pas jeter les récepteurs FM
 
 arrêt de la FM pour passer au DAB+ ; une webradio montée sur un rapberry pour sauver un recepteur FM !
