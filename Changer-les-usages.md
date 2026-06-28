@@ -6,8 +6,7 @@
 
 Pendant le journal le petit q Yann Barthès critique "IFO" ou "il faut" ou "yaka faut qu'on" ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre la fait !
 
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d19467b4-720a-4f44-928c-3094914c6f4a" />
-
+<img width="270" height="314" alt="image" src="https://github.com/user-attachments/assets/08d7e9f1-f7dc-42ed-ac96-bc3901a75871" />
 
 # ne pas jeter les récepteurs FM
 
