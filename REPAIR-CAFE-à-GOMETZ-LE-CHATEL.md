@@ -9,9 +9,23 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-* samedi 27 juin 2026
-* samedi 19 et 26 septembre 
+* samedi 19 et 26 septembre 2026
 * samedi 17 et 31 octobre 
+
+# samedi 27 juin 
+<img width="507" height="455" alt="IMG_20260627_131948" src="https://github.com/user-attachments/assets/174d1f3b-a05b-4bee-a582-8f844d109915" />
+
+_** L'équipe quasi complète (8/11) en phase de récupération d'énergie **_  
+the Team: Basile, Benoit, Christine, Corinne, Gilles x 2, Hoang-Mai, Laurent, Pierre   
+Visiteuses.eurs: Colette, Djénéba, Mathieu, Corinne, Léo   
+Les objets:  
+* Climatiseur portable = diagnostic ok, envoyé chez un frigoriste pour remplacement gaz  
+* Petit ventilateur = ok  
+* Fer à vapeur = ok  
+* Ventilateur de table = ok  
+* TV (entrée HDMI) = ok  
+* sonnette vidéo = à revoir  
+* Ventilateur à télécommande = simplifié et ok  
 
 # samedi 20 juin  
 <img width="520" height="399" alt="HPIM3117" src="https://github.com/user-attachments/assets/b94a1fef-24a3-4d68-9382-d219e1d8c33a" />  
@@ -45,7 +59,7 @@ Les objets:
 <img width="345" height="460" alt="IMG-20260523-WA0006-EDIT" src="https://github.com/user-attachments/assets/c32cfe8e-826a-4dba-a0d8-f930947aabbd" />  
 
 the Team: Benoit, Christine, Gilles D, Laurent, Pierre  
-Visiteuses.eurs: Chantal,...  
+Visiteuses.eurs: Chantal, Ariane, ...  
 Les objets: 
 * tondeuse à gazon = OK  
 * Mixer = ok  
