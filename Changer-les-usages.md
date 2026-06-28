@@ -4,7 +4,7 @@
 
 # IFO
 
-Pendant le journal le petit q : IFO ou "il faut faire" ou "yaka faut qu'on" ; même dans une association de bénévoles "c'est possible et pas si compliqué" !
+Pendant le journal le petit q : IFO ou "il faut" ou "yaka faut qu'on" ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre la fait !
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/d19467b4-720a-4f44-928c-3094914c6f4a" />
 
