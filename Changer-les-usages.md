@@ -4,7 +4,7 @@
 
 # le syndrome "IFO"
 
-Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " y'a qu'à, faut qu'on " ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre l'a fait !
+Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " y'a qu'à, faut qu'on " ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre l'a fait ! Donnez l'exemple !
 
 <img width="270" height="314" alt="image" src="https://github.com/user-attachments/assets/08d7e9f1-f7dc-42ed-ac96-bc3901a75871" />
 
