@@ -8,7 +8,7 @@ Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " 
 
 <img width="270" height="314" alt="image" src="https://github.com/user-attachments/assets/08d7e9f1-f7dc-42ed-ac96-bc3901a75871" />
 
-Cette catégorie d'individus est insupportable mais, hélas, fort répandue. En général, le "y'a qu'à, faut qu'on" cherche à se défausser sur les autres ou à se faire valoir à leur détriment. La parade consiste à le renvoyer dans ses buts, avec plus ou moins de fermeté et de netteté. Attention cependant, ses idées peuvent être bonnes !
+"Cette catégorie d'individus est insupportable mais, hélas, fort répandue. En général, le "y'a qu'à, faut qu'on" cherche à se défausser sur les autres ou à se faire valoir à leur détriment. La parade consiste à le renvoyer dans ses buts, avec plus ou moins de fermeté et de netteté. Attention cependant, ses idées peuvent être bonnes !"
 
 https://www.lexpress.fr/economie/emploi/management/travailler-avec-un-y-a-qu-a-faut-qu-on_1526497.html?cmp_redirect=true
 
