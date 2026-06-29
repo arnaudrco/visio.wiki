@@ -2,9 +2,9 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
-# IFO
+# le syndrome "IFO"
 
-Pendant le journal le petit q Yann Barthès critique "IFO" ou "il faut" ou "yaka faut qu'on" ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre l'a fait !
+Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " y'a qu'à, faut qu'on " ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre l'a fait !
 
 <img width="270" height="314" alt="image" src="https://github.com/user-attachments/assets/08d7e9f1-f7dc-42ed-ac96-bc3901a75871" />
 
