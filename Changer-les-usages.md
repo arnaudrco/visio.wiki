@@ -20,6 +20,28 @@ arrêt de la FM pour passer au DAB+ ; une webradio montée sur un rapberry pour 
 
 https://www.framboise314.fr/le-raspberry-pi-comme-emetteur-fm-experimental/
 
+L'antenne est à brancher sur GPIO04
+
+<img width="563" height="576" alt="image" src="https://github.com/user-attachments/assets/428dc2fd-979e-4127-bf33-f3ed219807f4" />
+
+
+cd /home/pi
+sudo apt-get install ffmpeg sox oggfwd
+sudo apt-get install lame libsox-fmt-mp3
+sudo apt-get install libsndfile1-dev
+sudo apt-get install git
+git clone https://github.com/ChristopheJacquet/PiFmRds.git
+cd PiFmRds/src
+make clean
+make
+
+lancer l'émission avec 
+
+    sudo ./pi_fm_rds
+
+
+
+
 # Ne jetez pas votre station météo
 
 “Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais.”.
