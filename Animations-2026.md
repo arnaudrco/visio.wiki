@@ -1,19 +1,19 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# Écolieu de Grivery
-
-<img width="690" height="346" alt="image" src="https://github.com/user-attachments/assets/0f18ffaa-4cd1-4bca-b03f-1fffe750b385" />
-
-Rencontre Réseau AMI TE vendredi 3 juillet 2026 à Gometz
-
-<img width="694" height="604" alt="image" src="https://github.com/user-attachments/assets/a8684cb7-f64b-410d-95cd-d4d5cd569723" />
-
 
 # Communauté d’agglomération Paris-Saclay (CPS)
 
 programme local de prévention des déchets ménagers et assimilés (PLPDMA) pour les 8 communes pour lesquelles elle détient la compétence de collecte des déchets (Chilly-Mazarin, Épinay-sur-Orge, Marcoussis, Massy, Nozay, Saulx-les-Chartreux, Verrières-le-Buisson et Wissous).Ce programme d’actions d’une durée de 6 ans a pour objectif de fixer un programme d’actions afin de réduire la production de déchets sur le territoire
 
 <img width="492" height="628" alt="image" src="https://github.com/user-attachments/assets/abc5eeb8-2d61-4da3-b6ff-b867832293f9" />
+
+## Écolieu de Grivery
+
+<img width="690" height="346" alt="image" src="https://github.com/user-attachments/assets/0f18ffaa-4cd1-4bca-b03f-1fffe750b385" />
+
+Rencontre Réseau AMI TE vendredi 3 juillet 2026 à Gometz
+
+<img width="694" height="604" alt="image" src="https://github.com/user-attachments/assets/a8684cb7-f64b-410d-95cd-d4d5cd569723" />
 
 
 # Orsay MJC 11 juillet 2026 
