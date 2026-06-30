@@ -26,14 +26,14 @@ L'antenne est à brancher sur GPIO04
 
 
     cd /home/pi
-sudo apt-get install ffmpeg sox oggfwd
-sudo apt-get install lame libsox-fmt-mp3
-sudo apt-get install libsndfile1-dev
-sudo apt-get install git
-git clone https://github.com/ChristopheJacquet/PiFmRds.git
-cd PiFmRds/src
-make clean
-make
+    sudo apt-get install ffmpeg sox oggfwd
+    sudo apt-get install lame libsox-fmt-mp3
+    sudo apt-get install libsndfile1-dev
+    sudo apt-get install git
+    git clone https://github.com/ChristopheJacquet/PiFmRds.git
+    cd PiFmRds/src
+    make clean
+    make
 
 lancer l'émission avec 
 
