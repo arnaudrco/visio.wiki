@@ -9,6 +9,8 @@ programme local de prévention des déchets ménagers et assimilés (PLPDMA) pou
 
 ## Écolieu de Grivery
 
+https://gometzlechatel.fr/en/as/196419/293321/ecolieu-de-grivery#lieu
+
 <img width="690" height="346" alt="image" src="https://github.com/user-attachments/assets/0f18ffaa-4cd1-4bca-b03f-1fffe750b385" />
 
 Rencontre Réseau AMI TE vendredi 3 juillet 2026 à Gometz
