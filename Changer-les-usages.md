@@ -12,35 +12,9 @@ Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " 
 
 https://www.lexpress.fr/economie/emploi/management/travailler-avec-un-y-a-qu-a-faut-qu-on_1526497.html?cmp_redirect=true
 
-# ne pas jeter les récepteurs FM
+# ne pas jeter les [récepteurs FM](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM)
 
-arrêt de la FM pour passer au DAB+ ; une webradio montée sur un rapberry pour sauver un recepteur FM !
-
-<img width="678" height="374" alt="image" src="https://github.com/user-attachments/assets/478d13f0-05bf-4b24-aca7-165dfb382c83" />
-
-https://www.framboise314.fr/le-raspberry-pi-comme-emetteur-fm-experimental/
-
-L'antenne est à brancher sur GPIO04
-
-<img width="563" height="576" alt="image" src="https://github.com/user-attachments/assets/428dc2fd-979e-4127-bf33-f3ed219807f4" />
-
-
-    cd /home/pi
-    sudo apt-get install ffmpeg sox oggfwd
-    sudo apt-get install lame libsox-fmt-mp3
-    sudo apt-get install libsndfile1-dev
-    sudo apt-get install git
-    git clone https://github.com/ChristopheJacquet/PiFmRds.git
-    cd PiFmRds/src
-    make clean
-    make
-
-lancer l'émission avec 
-
-    sudo ./pi_fm_rds
-
-
-
+https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM
 
 # Ne jetez pas votre station météo
 
