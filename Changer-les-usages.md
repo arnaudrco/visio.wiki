@@ -25,7 +25,7 @@ L'antenne est à brancher sur GPIO04
 <img width="563" height="576" alt="image" src="https://github.com/user-attachments/assets/428dc2fd-979e-4127-bf33-f3ed219807f4" />
 
 
-cd /home/pi
+    cd /home/pi
 sudo apt-get install ffmpeg sox oggfwd
 sudo apt-get install lame libsox-fmt-mp3
 sudo apt-get install libsndfile1-dev
