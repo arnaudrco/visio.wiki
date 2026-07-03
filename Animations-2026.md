@@ -17,6 +17,10 @@ Rencontre Réseau AMI TE vendredi 3 juillet 2026 à Gometz
 
 <img width="694" height="604" alt="image" src="https://github.com/user-attachments/assets/a8684cb7-f64b-410d-95cd-d4d5cd569723" />
 
+Visite du batiment
+
+<img width="1180" height="689" alt="image" src="https://github.com/user-attachments/assets/c5e57fe4-cc85-4b87-970c-5692441bbf50" />
+
 
 # Orsay MJC 11 juillet 2026 
 
