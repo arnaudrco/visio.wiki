@@ -9,6 +9,10 @@ programme local de prévention des déchets ménagers et assimilés (PLPDMA) pou
 
 ## Écolieu de Grivery
 
+La serre 
+
+<img width="428" height="486" alt="image" src="https://github.com/user-attachments/assets/00dcbf6e-9499-477b-86d4-01d4ec00926c" />
+
 https://gometzlechatel.fr/en/as/196419/293321/ecolieu-de-grivery#lieu
 
 <img width="690" height="346" alt="image" src="https://github.com/user-attachments/assets/0f18ffaa-4cd1-4bca-b03f-1fffe750b385" />
