@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Journée des associations Dimanche 6 septembre 2026
+
+DEROULEMENT DE LA JOURNEE DES ASSOCIATIONS
+Installation des exposants de 10h à 11h
+Ouverture au public de 11h à 17h
+Rangement à 17h
+Aucun véhicule ne sera autorisé à circuler dans l’enceinte du gymnase
+Prévoir un matériel léger et facilement transportable
+Patinettes, vélos et motos sont interdits sur site
+Matérialisation d’un parking pour les deux roues à l’extérieur du site
+
+
 
 # Communauté d’agglomération Paris-Saclay (CPS)
 
