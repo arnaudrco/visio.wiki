@@ -2,6 +2,8 @@
 
 # Journée des associations Dimanche 6 septembre 2026
 
+<img width="706" height="270" alt="image" src="https://github.com/user-attachments/assets/39152020-85f4-4594-9c78-0bd92d8631e9" />
+
 DEROULEMENT DE LA JOURNEE DES ASSOCIATIONS
 Installation des exposants de 10h à 11h
 Ouverture au public de 11h à 17h
