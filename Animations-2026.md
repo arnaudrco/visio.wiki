@@ -4,6 +4,9 @@
 
 le SIOM organise son vide-grenier le dimanche 11 octobre. Projet atelier de réparation, idéalement de 9h à 12h. 
 
+<img width="1414" height="2000" alt="image" src="https://github.com/user-attachments/assets/beb9c3d4-65ff-4a14-bf8d-e16be97a61b1" />
+
+
 # hôpital de Saclay 22 septembre 2026
 
 <img width="667" height="417" alt="image" src="https://github.com/user-attachments/assets/ad9d3c6f-eabd-4366-937b-2e6c7fd67f95" />
