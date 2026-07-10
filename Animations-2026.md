@@ -27,13 +27,15 @@ Patinettes, vélos et motos sont interdits sur site
 Matérialisation d’un parking pour les deux roues à l’extérieur du site
 
 
-# Campus Vallée le 24 septembre 2026
+# Événement de rentrée solidaire au Campus le 24 septembre 2026
 
 <img width="989" height="447" alt="image" src="https://github.com/user-attachments/assets/12d74c92-65a5-4e5e-ae92-63eb3a074b9e" />
 
-nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
+participation du Repair Café Orsay à l'événement solidaire de rentrée du 24 septembre 2026
 
-Le repair café d'Orsay nous semble particulièrement en phase avec cet événement []
+Événement de rentrée solidaire avec Emmanuelle Fevre, Chargée d'accompagnement social des étudiants à la DVEEC
+
+nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
 
 # Communauté d’agglomération Paris-Saclay (CPS)
 
