@@ -2,10 +2,9 @@
 
 # Ressourcerie SIOM dimanche 11 octobre 2026
 
-le SIOM organise son vide-grenier le dimanche 11 octobre. Projet atelier de réparation, idéalement de 9h à 12h. 
-
-<img width="1414" height="2000" alt="image" src="https://github.com/user-attachments/assets/beb9c3d4-65ff-4a14-bf8d-e16be97a61b1" />
-
+le SIOM organise son vide-grenier le dimanche 11 octobre. Projet atelier de réparation, idéalement de 9h à 12h.
+ 
+<img width="357" height="403" alt="image" src="https://github.com/user-attachments/assets/49b1a46a-6c35-4596-ab62-572e3eab6289" />
 
 # hôpital de Saclay 22 septembre 2026
 
