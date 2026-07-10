@@ -27,7 +27,7 @@ Patinettes, vélos et motos sont interdits sur site
 Matérialisation d’un parking pour les deux roues à l’extérieur du site
 
 
-# Événement de rentrée solidaire au Campus le 24 septembre 2026
+# Rentrée solidaire au Campus le 24 septembre 2026
 
 <img width="989" height="447" alt="image" src="https://github.com/user-attachments/assets/12d74c92-65a5-4e5e-ae92-63eb3a074b9e" />
 
