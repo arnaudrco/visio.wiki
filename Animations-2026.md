@@ -27,6 +27,13 @@ Patinettes, vélos et motos sont interdits sur site
 Matérialisation d’un parking pour les deux roues à l’extérieur du site
 
 
+# Campus Vallée le 24 septembre 2026
+
+<img width="989" height="447" alt="image" src="https://github.com/user-attachments/assets/12d74c92-65a5-4e5e-ae92-63eb3a074b9e" />
+
+nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
+
+Le repair café d'Orsay nous semble particulièrement en phase avec cet événement []
 
 # Communauté d’agglomération Paris-Saclay (CPS)
 
@@ -69,13 +76,6 @@ Accès livraison/Entrée Est
 
 Hameau du Roussigny/Grande rue D24 91470 Limours
 
-# Campus Vallée le 24 septembre 2026
-
-<img width="989" height="447" alt="image" src="https://github.com/user-attachments/assets/12d74c92-65a5-4e5e-ae92-63eb3a074b9e" />
-
-nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
-
-Le repair café d'Orsay nous semble particulièrement en phase avec cet événement []
 
 # Prévisions Été 2026
 
