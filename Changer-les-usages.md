@@ -14,6 +14,8 @@ https://www.lexpress.fr/economie/emploi/management/travailler-avec-un-y-a-qu-a-f
 
 # Résister contre l'obsolescence
 
+D’après SoftCorner : « L’obsolescence programmée produit chaque année de 20 à 50 millions de tonnes de déchets dans le monde qui seront enfouis pour une grande partie dans les pays du sud, avec des répercussions sociales et environnementales désastreuses ».
+
 On vous oblige à changer de téléphone ? A prendre une photo de face et de profil pour vous connecter à votre opérateur ? A changer de récepteur radio ? Résister contre l'obsolescence n'est pas simple, mais nous avons des solutions
 
 ## ne pas jeter les [récepteurs FM](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM)
