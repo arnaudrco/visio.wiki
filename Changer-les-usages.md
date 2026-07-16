@@ -12,11 +12,15 @@ Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " 
 
 https://www.lexpress.fr/economie/emploi/management/travailler-avec-un-y-a-qu-a-faut-qu-on_1526497.html?cmp_redirect=true
 
-# ne pas jeter les [récepteurs FM](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM)
+# Résister contre l'obsolescence
+
+On vous oblige à changer de téléphone ? A prendre une photo de face et de profil pour vous connecter à votre opérateur ? A changer de récepteur radio ? Résister contre l'obsolescence n'est pas simple, mais nous avons des solutions
+
+## ne pas jeter les [récepteurs FM](https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM)
 
 https://github.com/anumby-source/jouets/wiki/Raspberry-Pi-FM
 
-# Ne jetez pas votre station météo
+## Ne jetez pas votre station météo
 
 “Les stations « Star Météo » de La Crosse Technology n’afficheront plus jamais les prévisions de de Météo-France, a confirmé le 1er juin 2026 l’entreprise américaine. Les particuliers lésés n’ont plus qu’à se tourner vers un nouvel appareil… à leurs propres frais.”.
 
