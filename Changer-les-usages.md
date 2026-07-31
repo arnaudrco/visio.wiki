@@ -2,6 +2,20 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# Je répare
+
+Le site "je repare" devrait s'appeler je fais réparer ; a qui je pourrais demander de faire une réponse ? les réparations sont faites par des réparateurs avec une prime Difficile de trouver un point de contact. Dans les clauses légales et conformément aux dispositions de l’article 6 III-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, jerepare.fr informe l’Utilisateur des éléments suivants :
+
+Éditeurs du site jerepare.fr
+
+Le site jerepare.fr est édité par les sociétés :
+
+* Ecologic, 
+* ecosystem, 
+* Ecomaison,
+* Refashion,
+
+
 # le syndrome "IFO"
 
 Pendant le journal "le petit q" Yann Barthès critique "IFO" ou "il faut" ou  " y'a qu'à, faut qu'on " ; même dans une association de bénévoles : proposer de faire plutot que de dire "il faut" ou "c'est possible et pas si compliqué"  une fois qu'un autre l'a fait ! Donnez l'exemple !
