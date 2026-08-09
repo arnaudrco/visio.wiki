@@ -6,6 +6,8 @@
 
 France TV diffuse une série "Nous les Européens". Un épisode concerne UK. Londres, marquée par des attaques au couteau de plus en plus de jeunes, a mis en place un plan de prévention .. en occupant les jeunes. Les résultats sont extraordinaires
 
+https://www.france.tv/france-2/nous-les-europeens/7651748-attaques-au-couteau-le-royaume-uni-a-l-epreuve.html
+
 <img width="483" height="424" alt="image" src="https://github.com/user-attachments/assets/1cb9d576-ed54-4b4c-bf78-dfc06ea80399" />
 
 Repair Café Orsay ouvert en juillet
