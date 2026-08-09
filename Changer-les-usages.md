@@ -2,6 +2,17 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# réseau participatif LORA
+
+Il est possible de construire son propre réseau sans utiliser les géants du web. "À Rennes, on teste une carte thermique en quasi temps réel, pour traquer ses îlots de chaleur. L'outil utilisé, baptisé Urba-Clim, se sert de capteurs connectés et satellites pour aider les villes à mieux respirer l'été". C'est possible avec LORA
+
+https://www.clubic.com/actualite-624526-il-existe-une-carte-francaise-urba-clim-qui-suit-en-quasi-temps-reel-les-ilots-de-chaleur-en-partie-depuis-l-espace.html
+
+<img width="599" height="445" alt="image" src="https://github.com/user-attachments/assets/ba519a46-ad10-45b9-bfc4-aea746804c0a" />
+
+https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique#r%C3%A9seau-lora-urbain
+
+
 # Proposer des activités toute l'année
 
 France TV diffuse une série "Nous les Européens". Un épisode concerne UK. Londres, marquée par des attaques au couteau de plus en plus de jeunes, a mis en place un plan de prévention .. en occupant les jeunes. Les résultats sont extraordinaires
