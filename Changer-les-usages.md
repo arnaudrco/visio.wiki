@@ -4,11 +4,13 @@
 
 # réseau participatif LORA
 
-Il est possible de construire son propre réseau sans utiliser les géants du web. "À Rennes, on teste une carte thermique en quasi temps réel, pour traquer ses îlots de chaleur. L'outil utilisé, baptisé Urba-Clim, se sert de capteurs connectés et satellites pour aider les villes à mieux respirer l'été". C'est possible avec LORA
+Il est possible de construire son propre réseau sans utiliser les géants du web. "À Rennes, on teste une carte thermique en quasi temps réel, pour traquer ses îlots de chaleur. L'outil utilisé, baptisé Urba-Clim, se sert de capteurs connectés et satellites pour aider les villes à mieux respirer l'été".
 
 https://www.clubic.com/actualite-624526-il-existe-une-carte-francaise-urba-clim-qui-suit-en-quasi-temps-reel-les-ilots-de-chaleur-en-partie-depuis-l-espace.html
 
 <img width="599" height="445" alt="image" src="https://github.com/user-attachments/assets/ba519a46-ad10-45b9-bfc4-aea746804c0a" />
+
+C'est possible avec [LORA](https://github.com/arnaudrco/exemples/wiki/LORA)
 
 https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique#r%C3%A9seau-lora-urbain
 
