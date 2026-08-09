@@ -10,7 +10,7 @@ https://www.france.tv/france-2/nous-les-europeens/7651748-attaques-au-couteau-le
 
 <img width="483" height="424" alt="image" src="https://github.com/user-attachments/assets/1cb9d576-ed54-4b4c-bf78-dfc06ea80399" />
 
-Repair Café Orsay ouvert en juillet
+[Repair Café Orsay ouvert en juillet](https://github.com/arnaudrco/visio/wiki/Animations-2026#repair-caf%C3%A9-orsay-ouvert-en-juillet-2026)
 
 # Je répare
 
