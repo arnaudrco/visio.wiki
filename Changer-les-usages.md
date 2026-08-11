@@ -40,6 +40,11 @@ https://www.france.tv/france-2/nous-les-europeens/7651748-attaques-au-couteau-le
 
 [Repair Café Orsay ouvert en juillet](https://github.com/arnaudrco/visio/wiki/Animations-2026#repair-caf%C3%A9-orsay-ouvert-en-juillet-2026)
 
+Centre d'accueil à Orléans
+
+<img width="492" height="372" alt="image" src="https://github.com/user-attachments/assets/2f3b040e-9b73-4ce5-9dae-1c84f002d7f9" />
+
+
 # Je répare
 
 Le site "je repare" devrait s'appeler je fais réparer ; a qui je pourrais demander de faire une réponse ? les réparations sont faites par des réparateurs avec une prime Difficile de trouver un point de contact. Dans les clauses légales et conformément aux dispositions de l’article 6 III-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l’économie numérique, jerepare.fr informe l’Utilisateur des éléments suivants :
