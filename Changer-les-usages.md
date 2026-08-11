@@ -6,6 +6,7 @@
 
 <img width="457" height="355" alt="image" src="https://github.com/user-attachments/assets/caaa5f7c-2383-4753-b913-32dbad9a06d1" />
 
+Extrait d'un article de la “Süddeutsche Zeitung”. Comme en France, des records historiques de températures ont été battus en Allemagne durant l’épisode caniculaire de la fin du mois de juin. 
 
 # [réseau participatif LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique#r%C3%A9seau-lora-urbain)
 
