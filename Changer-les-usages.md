@@ -2,6 +2,11 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# agir pour le climat
+
+<img width="457" height="355" alt="image" src="https://github.com/user-attachments/assets/caaa5f7c-2383-4753-b913-32dbad9a06d1" />
+
+
 # [réseau participatif LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique#r%C3%A9seau-lora-urbain)
 
 Il est possible de construire son propre réseau sans utiliser les géants du web. "À Rennes, on teste une carte thermique en quasi temps réel, pour traquer ses îlots de chaleur. L'outil utilisé, baptisé Urba-Clim, se sert de capteurs connectés et satellites pour aider les villes à mieux respirer l'été".
