@@ -2,6 +2,13 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# taxer les canettes
+
+Jeter des canettes en bordure des champs présente un danger mortel pour les vaches laitières. Lors de la fauche, les machines agricoles broient les canettes d'aluminium en minuscules lamelles tranchantes comme des lames de rasoir. Mélangés au foin ou à l'ensilage, ces fragments métalliques invisibles sont ingérés par les animaux et perforent leurs organes
+
+<img width="525" height="433" alt="image" src="https://github.com/user-attachments/assets/90261728-c580-4133-8ef8-a2a1207b92a8" />
+
+
 # agir pour le climat
 
 <img width="457" height="355" alt="image" src="https://github.com/user-attachments/assets/caaa5f7c-2383-4753-b913-32dbad9a06d1" />
