@@ -2,11 +2,13 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
-# taxer les canettes
+# consigne sur les canettes
 
-Jeter des canettes en bordure des champs présente un danger mortel pour les vaches laitières. Lors de la fauche, les machines agricoles broient les canettes d'aluminium en minuscules lamelles tranchantes comme des lames de rasoir. Mélangés au foin ou à l'ensilage, ces fragments métalliques invisibles sont ingérés par les animaux et perforent leurs organes
+"Jeter des canettes en bordure des champs présente un danger mortel pour les vaches laitières. Lors de la fauche, les machines agricoles broient les canettes d'aluminium en minuscules lamelles tranchantes comme des lames de rasoir. Mélangés au foin ou à l'ensilage, ces fragments métalliques invisibles sont ingérés par les animaux et perforent leur [reticulum](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum)"
 
 <img width="525" height="433" alt="image" src="https://github.com/user-attachments/assets/90261728-c580-4133-8ef8-a2a1207b92a8" />
+
+J'ai été impressionné par le reportage ; depuis je ramasser les canettes en famille ; avec uns consigne de 15 cts je suis virtuellement riche !  Grâce à un système de consigne bien établi et appliqué uniformément dans toute l’Allemagne, le taux de retour des bouteilles réutilisables et à usage unique s’élèverait aujourd’hui autour de 90%.
 
 
 # agir pour le climat
