@@ -8,7 +8,7 @@
 
 <img width="525" height="433" alt="image" src="https://github.com/user-attachments/assets/90261728-c580-4133-8ef8-a2a1207b92a8" />
 
-J'ai été impressionné par le reportage ; depuis je ramasser les canettes en famille ; avec uns consigne de 15 cts je suis virtuellement riche !  Grâce à un système de consigne bien établi et appliqué uniformément dans toute l’Allemagne, le taux de retour des bouteilles réutilisables et à usage unique s’élèverait aujourd’hui autour de 90%.
+J'ai été impressionné par le reportage ; depuis je ramasse les canettes en famille ; avec uns consigne de 15 cts je suis virtuellement riche !  Grâce à un système de consigne en Allemagne, le taux de retour des bouteilles réutilisables et à usage unique s’élève aujourd’hui autour de 90%.
 
 
 # agir pour le climat
