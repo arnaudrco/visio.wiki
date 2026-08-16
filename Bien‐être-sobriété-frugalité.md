@@ -2,7 +2,7 @@
 
 # ni trop, ni trop peu
 
-Lagom est fréquemment utilisé parmi les Suédois pour désigner une quantité ou une qualité qui est ni trop, ni trop peu
+Lagom est fréquemment utilisé par les Suédois pour désigner une quantité ou une qualité qui est ni trop, ni trop peu
 
 <img width="250" height="125" alt="image" src="https://github.com/user-attachments/assets/215c9971-0c22-440e-b226-af2b06d32f8f" />
 
