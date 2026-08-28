@@ -4,6 +4,12 @@
 
 <img width="456" height="319" alt="image" src="https://github.com/user-attachments/assets/60f78bbd-318b-47b3-8df0-457bddde4c27" />
 
+Ressourcerie SIOM dimanche 11 octobre 2026 de 10h00 à 12h30
+
+le SIOM organise son vide-grenier le dimanche 11 octobre. Projet atelier de réparation
+ 
+<img width="357" height="403" alt="image" src="https://github.com/user-attachments/assets/49b1a46a-6c35-4596-ab62-572e3eab6289" />
+
 Le  Vide-grenier du SIOM nous donne la possibilité de faire de la publicité pour les ateliers Repair Café vers un public large qui n'en a peut-être pas encore entendu parler
 
 # Repair Café Orsay ouvert en juillet 2026
@@ -12,11 +18,6 @@ Le  Vide-grenier du SIOM nous donne la possibilité de faire de la publicité po
 
 Proposer des activités toute l'année
 
-# Ressourcerie SIOM dimanche 11 octobre 2026
-
-le SIOM organise son vide-grenier le dimanche 11 octobre. Projet atelier de réparation, idéalement de 9h à 12h.
- 
-<img width="357" height="403" alt="image" src="https://github.com/user-attachments/assets/49b1a46a-6c35-4596-ab62-572e3eab6289" />
 
 # hôpital de Saclay 22 septembre 2026
 
