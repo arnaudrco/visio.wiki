@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# Rapport moral AG 2026
+
+Le Repair Café Orsay est un élan de solidarité, de générosité et quelques miracles. Tous les adhérents n'ont pu venir mais ils ont envoyé des procurations. Le quorum est atteint. Nous avons appris la triste nouvelle pour le fils de Gilles : merci pour tous les témoignages de condoléances.
+
+Merci aux bénévoles pour leur générosité et le temps passé dans les ateliers et les nombreuses animations. Cette générosité n'est pas à sens unique et nos placards regorgent de dons, de cadeaux et de pâtisseries. Merci également pour toutes les réparations miraculeuses de télévisions par exemple, et notre montée en compétence dans des domaines pointus. L'esprit repair café est contagieux : bravo à Didier et toute son équipe pour le nouveau repair café lancé à Palaiseau.
+
+Nous avons aussi des points d'amélioration : réparer mieux, attirer les étudiants, gérer les animations à l'avance pour lisser les pics, former les nouveaux bénévoles, réussir les rangements dans nos placards limités, compenser la fermeture des Muses pendant l'été...
+
+Une grande réussite
+
+Participer à un Repair Café présente, comme nous l’avons vu ensemble, de nombreux avantages sur trois plans essentiels : tout d’abord, dans 80% des cas, l’objet apporté est réparé, ce qui permet d’allonger sa durée de vie. Ensuite, les participants ont l’opportunité d’apprendre à réparer eux-mêmes, développant ainsi de nouvelles compétences tout en gagnant en autonomie. Enfin, et non des moindres, cet engagement contribue activement et positivement au respect de notre planète, en réduisant les déchets et en favorisant une consommation plus responsable.
+
 # Charte des bénévoles
 
 LES ROLES DES BENEVOLES
