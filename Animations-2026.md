@@ -46,6 +46,9 @@ Matérialisation d’un parking pour les deux roues à l’extérieur du site
 
 participation du Repair Café Orsay à l'événement solidaire de rentrée du 24 septembre 2026
 
+<img width="753" height="336" alt="image" src="https://github.com/user-attachments/assets/da42264c-a4ef-46fe-846d-4380b460784b" />
+
+
 Événement de rentrée solidaire avec Emmanuelle Fevre, Chargée d'accompagnement social des étudiants à la DVEEC
 
 nous organisons un événement de rentrée solidaire le 24 septembre 2026 sur le Campus Vallée, lors duquel nous redistribuerons des dons collectés aux étudiants nouvellement arrivés, souvent peu équipés à leur arrivée. Cet événement réunira également des stands partenaires, des ateliers thématiques et des animations autour du réemploi et de la solidarité.
