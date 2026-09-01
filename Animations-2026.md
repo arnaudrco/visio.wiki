@@ -30,6 +30,10 @@ l'hôpital de Saclay organise une journée du développement durable le 22 septe
 
 <img width="706" height="270" alt="image" src="https://github.com/user-attachments/assets/39152020-85f4-4594-9c78-0bd92d8631e9" />
 
+11h à 17h
+
+<img width="742" height="408" alt="image" src="https://github.com/user-attachments/assets/855de4f1-de27-4042-aeda-7cad6d690a55" />
+
 DEROULEMENT DE LA JOURNEE DES ASSOCIATIONS
 Installation des exposants de 10h à 11h
 Ouverture au public de 11h à 17h
