@@ -1,48 +1,4 @@
-<!DOCTYPE html>
-<html>
-<head>
-	
-	<title></title>
-	<meta name="generator" content="LibreOffice 24.2.7.2 (Linux)"/>
-	<style type="text/css">
-		@page { size: 21cm 29.7cm; margin: 2cm }
-		th p { color: #000000; line-height: 108%; text-align: center; orphans: 0; widows: 0; margin-bottom: 0.28cm; direction: ltr; background: transparent }
-		th p.western { font-family: "Calibri", serif; font-size: 11pt; so-language: fr-FR; font-weight: bold }
-		th p.cjk { font-family: "Calibri"; font-size: 11pt; so-language: en-US; font-weight: bold }
-		th p.ctl { font-family: ; font-size: 11pt; so-language: ar-SA; font-weight: bold }
-		td p { color: #000000; line-height: 108%; text-align: left; orphans: 0; widows: 0; margin-bottom: 0.28cm; direction: ltr; background: transparent }
-		td p.western { font-family: "Calibri", serif; font-size: 11pt; so-language: fr-FR }
-		td p.cjk { font-family: "Calibri"; font-size: 11pt; so-language: en-US }
-		td p.ctl { font-family: ; font-size: 11pt; so-language: ar-SA }
-		p { color: #000000; line-height: 115%; text-align: left; orphans: 2; widows: 2; margin-bottom: 0.25cm; direction: ltr; background: transparent }
-		p.western { font-family: "Calibri", serif; font-size: 11pt; so-language: fr-FR }
-		p.cjk { font-family: "Calibri"; font-size: 11pt; so-language: en-US }
-		p.ctl { font-family: ; font-size: 11pt; so-language: ar-SA }
-		a:link { color: #000080; text-decoration: underline }
-		strong { font-weight: bold }
-		em { font-style: italic }
-	</style>
-</head>
-<body lang="fr-FR" text="#000000" link="#000080" vlink="#800000" dir="ltr"><p class="western" style="line-height: 108%; margin-bottom: 0.28cm">
-<br/>
-<br/>
 
-</p>
-<p class="western" style="margin-bottom: 0cm"><b>périmètres de
-coopération de la souveraineté numérique française</b></p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><img src="file:///tmp/lu21251619l8m7.tmp/lu21251619laaf_tmp_859fd0d3.png" name="Image1" align="left" width="605" height="391" border="0"/>
-<br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
 <p class="western"><strong> Exp</strong><strong>a</strong><strong>nsion
 de la souveraineté numérique nationale :</strong></p>
 <ul>
@@ -244,7 +200,7 @@ nos données&nbsp;!</font></font></font></p>
 
 </p>
 </body>
-</html> périmètres de coopération de la souveraineté numérique française
+</html>�périmètres de coopération de la souveraineté numérique française
 
 
 
