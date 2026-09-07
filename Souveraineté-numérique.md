@@ -1,4 +1,8 @@
 
+
+
+<img width="988" height="639" alt="image" src="https://github.com/user-attachments/assets/aeef58f6-a44e-48e3-8210-40e1fabe60c7" />
+
 <p class="western"><strong> Exp</strong><strong>a</strong><strong>nsion
 de la souveraineté numérique nationale :</strong></p>
 <ul>
