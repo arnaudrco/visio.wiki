@@ -134,57 +134,6 @@ Ce qui est global se négocie à l'ONU/OCDE | Taxation des GAFAM, IA Act au nive
 <p class="western" style="margin-bottom: 0cm"><br/>
 
 </p>
-<p class="western" style="margin-bottom: 0cm"><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">La
-Russie mène-t-elle une «</font></font></font><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt"><b>guerre
-hybride»</b></font></font></font><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">
-en Europe ? Cette expression a été utilisée à plusieurs reprises
-par des dirigeants européens pour qualifier les incidents de ces
-dernières semaines. <br/>
-<br/>
-Les incursions de drones se sont
-multipliées dans différents pays d’Europe : en Bulgarie le 8
-août, sur des aéroports allemands quelques jours plus tard, en
-Lettonie dans la nuit du 12 au 13 août, </font></font></font><a href="https://redirection.b2b.infopro-digital.com/lnk/AMYAAKVGS4sAAc6k1VwAA_Cpm1QAAYKKV6MAAAAAADBGiwBqmDcSbHj-u9Q6RsC9bIk_dupHOAAMCy8/5/VNF7CL9jrbIY-1gpErxlRg/aHR0cHM6Ly9yZWRpci5vd25wYWdlLmZyL25ld3NsZXR0ZXIvMWVlZmRmNDE5ZWEzNGMzOTk5NWIxN2Y3MGNhZjBjZGEvZXlKeklqb2lZVFpsWlRJMU1EY2lMQ0oxSWpvaVpUZ3hZemMwTVRCbFl6UmtOamN3WmprMk9UWTNZV014TVdFek56WXpOR1lpTENKMWN5STZabUZzYzJVc0luVnlJam9pYUhSMGNITTZMeTkzZDNjdWRYTnBibVZ1YjNWMlpXeHNaUzVqYjIwdllXVnlieTF6Y0dGMGFXRnNMMkZsY205dVlYVjBhWEYxWlM5a2NtOXVaWE12ZFc1bExXZDFaWEp5WlMxb2VXSnlhV1JsTFhGMWFTMXphVzUwWlc1emFXWnBaUzFsYmkxbGRYSnZjR1V0WW5WallYSmxjM1F0WkdWMGNuVnBkQzExYmkxa2NtOXVaUzF1WVhaaGJDMXdjbVZ6TFdSbExYTnZiaTF3Y205cVpYUXRaMkY2YVdWeUxXVnVMVzFsY2kxdWIybHlaUzQxUTBFMlFWUkpSRVZPUVVGS1IwVlpSbFJRUTFwYVRVNVpSUzVvZEcxc1AzVjBiVjl6YjNWeVkyVTlibVYzYzJ4bGRIUmxjaVoxZEcxZmJXVmthWFZ0UFdWdFlXbHNKblYwYlY5allXMXdZV2xuYmoxcGJtWnZYMlZqYnkxbmRXVnljbVVtWlcxaGFXdzlNalU1TmpJd05TWmZaVzExUFdVNFlUaGtaVFkxTkRRek5tWXpOMlE1WkdFMll6TmhZV1UyWkdReU5UQXlaV0V4TlRRd1lUTTJOamd5WXpJeFlqRXpZMkU1TjJGbU1UUmxOMkl6Wm1JbWMzSmpYMlZ0WVdsc1gzTmxibVJmWkdGMFpUMHlNREkyTFRBNUxUQXlKblZ6WlhKZmFXUmZibXc5TWpVNU5qSXdOU1pwWkdKa1pEMHhNRFU0T1RFd05TWmZiM0JsUFdWNVNtNWtWMnhyU1dwdmFWcFVaM2haZW1Nd1RWUkNiRmw2VW10T2FtTjNXbXByTWs5VVdUTlpWMDE0VFZkRmVrNTZXWHBPUjFscFpsRWxNMFFsTTBRaUxDSm5Jam9pTkRjMk16UXdJaXdpY0NJNklqVWlmUT09" target="_blank"><font color="#555555"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt"><u>en
-mer Noire près de la Roumanie le 21 août</u></font></font></font></a><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">...
-Ce mercredi 2 septembre, la cheffe de la diplomatie européenne Kaja
-Kallas a qualifié l'incident impliquant un drone chargé d'explosifs
-début août à l'aéroport allemand de Leipzig, d'«acte de
-terrorisme soutenu par un Etat». Bruxelles va convoquer le chargé
-d'affaires russe à Bruxelles pour protester contre cette attaque.&nbsp;
-<br/>
-<br/>
-Les différents pays européens, conscients de la menace,
-veulent renforcer leur arsenal anti-drones. </font></font></font><a href="https://redirection.b2b.infopro-digital.com/lnk/AMYAAKVGS4sAAc6k1VwAA_Cpm1QAAYKKV6MAAAAAADBGiwBqmDcSbHj-u9Q6RsC9bIk_dupHOAAMCy8/6/8wW17EvKbvbhSMb-iPIiSw/aHR0cHM6Ly9yZWRpci5vd25wYWdlLmZyL25ld3NsZXR0ZXIvMWVlZmRmNDE5ZWEzNGMzOTk5NWIxN2Y3MGNhZjBjZGEvZXlKeklqb2laall3TUdSaE1HVWlMQ0oxSWpvaVpUZ3hZemMwTVRCbFl6UmtOamN3WmprMk9UWTNZV014TVdFek56WXpOR1lpTENKMWN5STZabUZzYzJVc0luVnlJam9pYUhSMGNITTZMeTkzZDNjdWRYTnBibVZ1YjNWMlpXeHNaUzVqYjIwdmFXNWtkWE4wY21sbExXUmhibk10YkdVdGJXOXVaR1V2WVd4c1pXMWhaMjVsTDJaaFkyVXRZUzExYm1VdFozVmxjbkpsTFdoNVluSnBaR1V0Y1hWdmRHbGthV1Z1Ym1VdGJHRnNiR1Z0WVdkdVpTMTJZUzF5Wlc1bWIzSmpaWEl0YzJWekxXTmhjR0ZqYVhSbGN5MWhiblJwTFdSeWIyNWxjeTVRUmpWUU5GTklSelZXUTFaU1FrcEVOa3hXV0ZGUFZFOUROQzVvZEcxc1AzVjBiVjl6YjNWeVkyVTlibVYzYzJ4bGRIUmxjaVoxZEcxZmJXVmthWFZ0UFdWdFlXbHNKblYwYlY5allXMXdZV2xuYmoxcGJtWnZYMlZqYnkxbmRXVnljbVVtWlcxaGFXdzlNalU1TmpJd05TWmZaVzExUFdVNFlUaGtaVFkxTkRRek5tWXpOMlE1WkdFMll6TmhZV1UyWkdReU5UQXlaV0V4TlRRd1lUTTJOamd5WXpJeFlqRXpZMkU1TjJGbU1UUmxOMkl6Wm1JbWMzSmpYMlZ0WVdsc1gzTmxibVJmWkdGMFpUMHlNREkyTFRBNUxUQXlKblZ6WlhKZmFXUmZibXc5TWpVNU5qSXdOU1pwWkdKa1pEMHhNRFU0T1RFd05TWmZiM0JsUFdWNVNtNWtWMnhyU1dwdmFWcFVaM2haZW1Nd1RWUkNiRmw2VW10T2FtTjNXbXByTWs5VVdUTlpWMDE0VFZkRmVrNTZXWHBPUjFscFpsRWxNMFFsTTBRaUxDSm5Jam9pTkRjMk16UXdJaXdpY0NJNklqWWlmUT09" target="_blank"><font color="#555555"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt"><u>Le
-gouvernement allemand y travaille déjà.</u></font></font></font></a><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">
-«Nous ne sommes pas en guerre, mais nous sommes la cible quotidienne
-d’une guerre hybride», a commenté mi-août Alexander Dobrind, le
-ministre de l'Intérieur. «L’espionnage, le sabotage, les
-cyberattaques ou les opérations secrètes menées par des puissances
-étrangères visant à déstabiliser l’Allemagne ou à lui infliger
-des dommages directs sont une réalité constante.» <br/>
-<br/>
-Les
-industriels de la défense du continent ont de multiples solutions
-anti-drones à proposer aux Etats, en matière de détection,
-neutralisation ou destruction de drones. Reste maintenant à leur
-passer commande : la plupart des pays européens prévoient de
-préserver voire de fortement augmenter leurs budgets dédiés à la
-défense dans les prochaines années. </font></font></font>
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><b><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">ANNEXE
-III</font></font></font></b></p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">De
-l’importance de nos données. </font></font></font>
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
 <p class="western" style="margin-bottom: 0cm"><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">Dans
 &quot;Je suis Romane Monnier&quot; de Delphine de Vigan, Thomas, un
 quinquagénaire solitaire, entre en possession du smartphone d'une
