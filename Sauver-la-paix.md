@@ -18,8 +18,7 @@ J'ai été marqué par les récits de mes grands parents sur l'exode provoqué p
 
 Un négociateur du GIGN intervient suite à une prise d'otage dans une école maternelle. le forcené prétend être Elon Musk. Il raconte à sa fille Jeanne
 
-<img width="161" height="220" alt="image" src="https://github.com/user-attachments/assets/08177415-2082-4d2a-903c-90bdf54c6720" />
-
+<img width="340" height="492" alt="image" src="https://github.com/user-attachments/assets/a8d571d6-6542-48c8-9747-213ef57e0182" />
 Extrait : Je n'ai pas dit à Jeanne "n'aie pas peur", comme le répètent tous les parents, parce qu'au contraire la peur, quand on sait la reconnaître , fait des miracles. Elle rend prudent réactif. Elle permet l'assaut 
 
 # souveraineté et paix
