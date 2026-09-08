@@ -19,6 +19,7 @@ Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire s
 
 # Périmètre
 
+carte générée par IA 
 
 <img width="988" height="639" alt="image" src="https://github.com/user-attachments/assets/aeef58f6-a44e-48e3-8210-40e1fabe60c7" />
 
