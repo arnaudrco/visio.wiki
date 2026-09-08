@@ -3,12 +3,6 @@ j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de po
 
 <img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
 
-SOurce Des tapisseries de Matisse, Braque et Zao Wou-Ki exposées à Notre-Dame : 1947 Le Ciel de Matisse
-
-<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/512f1bf7-49b9-47fa-bb37-8f0a1f21eb7e" />
-
-
-https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao-wou-ki-exposees-a-notre-dame
 
 # comment résister à la peur ?
 
@@ -56,6 +50,12 @@ possibilités d'extension d'un facteur d'échelle pour une idée appliquée à p
 plus haut dans la topologie
 
 - analyse de risque pour chaque geste identifié
+
+<img width="356" height="392" alt="image" src="https://github.com/user-attachments/assets/173464fd-f200-4fed-9342-9cf9d3def6e8" />
+
+Des tapisseries de Matisse, Braque et Zao Wou-Ki exposées à Notre-Dame : 1947 Le Ciel de Matisse
+
+https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao-wou-ki-exposees-a-notre-dame
 
 
 # Liens
