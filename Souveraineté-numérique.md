@@ -2,9 +2,10 @@
 
 # Applications concrètes réalisables par chacun
 
-L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imaginons que tous les citoyens puissent le déployer sur leur téléphone. On ne peut plus leur couper l'internet. Pour LINKY, je relève ma consommation sans passer par une application
 
 il faut s'affranchir de toute centralisation pour basculer dans des systèmes totalement décentralisés : logiciels open sources avec licences libres, architectures fédérées en remplacement des architectures centralisées des plateformes omniprésentes sur internet. C'est d'avantage une question de vision politique que de technologie car nous disposons de tous les outils pour le faire. 
+
+L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imaginons que tous les citoyens puissent le déployer sur leur téléphone. On ne peut plus leur couper l'internet. 
 
 # De l’importance de nos données. 
 
