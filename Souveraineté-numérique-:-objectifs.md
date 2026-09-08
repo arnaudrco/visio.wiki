@@ -5,7 +5,7 @@
 <img width="492" height="362" alt="image" src="https://github.com/user-attachments/assets/0a7c4bec-8f72-45a4-9faf-1621130bc4c8" />
 
 
-Extrait  Cahiers de la sécurité et de la justice n55 Thierry Leblond
+Extrait  Cahiers de la sécurité et de la justice n°55 Thierry Leblond
 
 * capacité à « maîtriser l’ensemble des technologies,tant d’un point de vue économique que socialet politique», et de «se déterminer pour avoirsa propre trajectoire technologique» (BernardBenhamou, cité dans : Amaelle Guiton,«Souveraineté numérique : un modèle à inventer», Libération, 20 mai 2016). 
 * Pour Pierre Bellanger, elle correspond à «la maîtrise de notre présent et de notre destin tels qu’ilsse manifestent et s’orientent par l’usage destechnologies et des réseaux informatiques «, ce qui implique «l’extension de la République dans cette immatérialité informationnelle qu’est lecyberespace» et «l’expression sans entrave, sur lesréseaux numériques, de la volonté collective des citoyens» (La souveraineté numérique, Stock, 014). 
