@@ -48,3 +48,8 @@ possibilités d'extension d'un facteur d'échelle pour une idée appliquée à p
 plus haut dans la topologie
 
 - analyse de risque pour chaque geste identifié
+
+# Liens
+
+https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique
+
