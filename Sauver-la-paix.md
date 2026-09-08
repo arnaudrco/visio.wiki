@@ -19,6 +19,10 @@ les mécanismes psychologiques complexes de défense du cerveau conduisant à la
 
 J'ai été marqué par les récits de mes grands parents sur l'exode provoqué par la peur panique de l'arrivée des allemands en 1940. La panique a désorganisé la logistique française puis entrainé la débacle
 
+# souveraineté et paix
+
+Merci à Chris de Bures pour ses réflexions
+
 - le mot "souveraineté" contient en lui-même une contradiction avec les concepts de paix dans le sens
 qu'il implique qu'une communauté (pays, nation, groupe, etc...) souhaite s'isoler
 (en sortie et/ou en entrée) des autres communautés paires et donc il souhaite controler,
