@@ -60,7 +60,7 @@ plus haut dans la topologie
 
 # Liens
 
-. [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
-. [Souveraineté numérique](https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique)
+* [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
+* [Souveraineté numérique](https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique)
 
-https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique-:-objectifs
+* https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique-:-objectifs
