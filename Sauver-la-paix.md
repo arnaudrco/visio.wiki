@@ -1,0 +1,43 @@
+
+j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix" qu'un des participants nous a fait lire sur les conclusions à tirer des atrocités des dernières guerrres ; 
+
+# comment résiter à la peur ?
+
+les mécanismes psychologiques complexes de défense du cerveau conduisant à la peur ; la conclusion est qu'il vaut mieux susciter la crainte que céder à la peur ; la peur est mauvaise conseillère ; et on revient au vieil adage si tu veux la paix prépare la guerre
+
+<img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
+
+
+- le mot "souveraineté" contient en lui-même une contradiction avec les concepts de paix dans le sens
+qu'il implique qu'une communauté (pays, nation, groupe, etc...) souhaite s'isoler
+(en sortie et/ou en entrée) des autres communautés paires et donc il souhaite controler,
+la communication entre ces communautés paires (ce qui en soi crée potentiellement des conflits)
+
+- ce paradoxe est à confronter naturellement aux utopies d'un monde égalitaire, ou au moins en équilibre de devoirs ou de potentialités
+
+- on va aussi associer à ces objectif une deuxième définition concernant le concept de "liberté". Evidemment
+le conept de liberté n'est pas en soi définissable en absolu puisqu'il ne peut l'être qu'en terme d'un équilibre
+évolutif entre la liberté individuelle et la liberté collective. Ces deux espaces de définition
+n'étant pas totalement séparés par une frontière univoque (les paramêtres de ces deux espaces étant très
+souvent ambigûs)
+
+- ensuite on peut considérer les caractéristiques qui influent sur les communautés elles-même considérées :
+la situation topologique sociale, hiérarchique, géographique, historique d'une communauté (en partant d'une petite
+communauté géographique locale, jusqu'à un pays, un continent).
+Où se situe la place des communicaitions numériques dans cette topologie ?
+
+- nous allons aussi insérer les considérations énergétiques: par exemple en quoi un besoin d'équibre sociétal
+de la communication implique une dépense d'énergie ? et à l'inverse en quoi cette dépense d'énergie conditionne
+les mécanismes de contrôle sur les moyens d'échange eux-même) en terme de dépendances et/ou de pouvoir.
+
+- en quoi les moyens de communication (langage, mobilité, échanges matériels)
+influent sur les questions précédentes ou bien percolent à travers la topologie en réseau des communautés
+
+- quel choix d'acteurs va-t-on considérer pour mettre en place des solutions (si elles existent) pour offrir une perception des enjeux
+à tous les niveaux de la topologie
+
+- besoin d'identification d'exemples pratiques et concrets aux différentes échelles de la topologie des communautés. Exploration des
+possibilités d'extension d'un facteur d'échelle pour une idée appliquée à priori à une petite communauté vers un niveau
+plus haut dans la topologie
+
+- analyse de risque pour chaque geste identifié
