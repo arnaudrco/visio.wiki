@@ -250,6 +250,33 @@ Elle s'articule autour de 5 piliers :
 En une phrase : L'État veut passer d'un rôle de simple consommateur de tech américaine/chinoise à un rôle de producteur et de régulateur capable d'assurer autonomie stratégique, protection des données et compétitivité industrielle.
 Le dilemme permanent: comment être souverain tout en restant ouvert? Parce que 100% souverain = irréaliste (pas de foundry 2nm en France), donc la stratégie est dite "ouverte mais exigeante": coopérer, mais avec des garde-fous juridiques et techniques.
 
+# objectifs de la souveraineté numérique française
+
+La souveraineté numérique française, c'est la doctrine officielle depuis 2019-2020, accélérée avec France 2030. L'objectif : ne pas dépendre des US/Chine pour les briques critiques.
+Elle s'articule autour de 5 piliers :
+1. Souveraineté de l'infrastructure
+    • Cloud de confiance : label SecNumCloud (ANSSI) + doctrine Cloud au Centre. L'État et les OIV/OSE doivent héberger leurs données sensibles chez des acteurs français/européens immunisés contre les lois extraterritoriales (type Cloud Act US).
+    • Acteurs poussés: OVHcloud, Scaleway, S3NS (Thales + Google), Bleu (Capgemini + Orange + Microsoft).
+    • Réseaux : fibre, 5G/6G avec Nokia/Ericsson plutôt que Huawei, et constellations comme IRIS².
+2. Souveraineté des données
+    • Garder les données de santé (Health Data Hub), fiscales, d'identité sur le territoire UE.
+    • Projet Gaia-X et DOC pour créer des standards d'interopérabilité européens, pas un hyperscaler unique.
+    • Régulation via RGPD, DMA, DSA au niveau UE.
+3. Souveraineté technologique et industrielle
+    • Produire les briques manquantes: semi-conducteurs (STMicroelectronics, plan France 2030 à 5,5 Mds€), batteries, quantique, IA.
+    • Soutenir des champions: Mistral AI pour les LLM, Dassault Systèmes, Atos/Eviden pour le supercalcul, Lovable/Doctolib.
+    • Open Source comme levier: administration encouragée à utiliser et contribuer à l'open source.
+4. Souveraineté réglementaire et défensive
+    • ANSSI comme autorité de cybersécurité. Objectif: protéger OIV, administrations, hôpitaux des cyberattaques.
+    • Lutter contre l'ingérence informationnelle et la dépendance aux plateformes étrangères (loi SREN).
+    • Capacité de réguler et d'auditer les algorithmes des GAFAM.
+5. Souveraineté par les compétences et l'usage
+    • Former 400k experts cyber/IA/data d'ici 2030.
+    • Inclusion numérique et services publics en ligne (FranceConnect, Mon Espace Santé).
+    • Vision "numérique choisi" : pas d'autarcie, mais capacité à choisir, à négocier et à avoir une alternative crédible européenne.
+En une phrase : L'État veut passer d'un rôle de simple consommateur de tech américaine/chinoise à un rôle de producteur et de régulateur capable d'assurer autonomie stratégique, protection des données et compétitivité industrielle.
+Le dilemme permanent: comment être souverain tout en restant ouvert? Parce que 100% souverain = irréaliste (pas de foundry 2nm en France), donc la stratégie est dite "ouverte mais exigeante": coopérer, mais avec des garde-fous juridiques et techniques.
+
 ANNEXE II
 
 Guerre numérique / guerre hybride
