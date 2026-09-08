@@ -2,6 +2,15 @@
 
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
+# souveraineté numérique
+
+<img width="1080" height="671" alt="image" src="https://github.com/user-attachments/assets/3158960c-ceac-459b-bfab-cef53ee952f8" />
+
+
+protéger ses données
+
+https://github.com/arnaudrco/visio/wiki/Sauver-la-paix
+
 # consigne sur les canettes
 
 "Jeter des canettes en bordure des champs présente un danger mortel pour les vaches laitières. Lors de la fauche, les machines agricoles broient les canettes d'aluminium en minuscules lamelles tranchantes comme des lames de rasoir. Mélangés au foin ou à l'ensilage, ces fragments métalliques invisibles sont ingérés par les animaux et perforent leur [reticulum](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum)"
