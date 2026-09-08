@@ -1,7 +1,5 @@
 
 
-
-
 # Applications concrètes réalisables par chacun
 
 L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imaginons que tous les citoyens puissent le déployer sur leur téléphone. On ne peut plus leur couper l'internet. Pour LINKY, je relève ma consommation sans passer par une application
@@ -9,11 +7,11 @@ Pour LoRa / Linky, c'est exactement ça:  une puce LoRa SX1276 (américaine Semt
 
 il faut s'affranchir de toute centralisation pour basculer dans des systèmes totalement décentralisés : logiciels open sources avec licences libres, architectures fédérées en remplacement des architectures centralisées des plateformes omniprésentes sur internet. C'est d'avantage une question de vision politique que de technologie car nous disposons de tous les outils pour le faire. 
 
+# De l’importance de nos données. 
 
-https://www.anumby.org/realisation-dun-reseau-lora-frugal/
-https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-BlueTooth https://github.com/arnaudrco/CROUS-micro-python/wiki/LINKY
+Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire solitaire, entre en possession du smartphone d'une jeune femme de 29 ans, Romane Monnier qui disparaît. Un téléphone peut raconter une vie : gardons nos données !
 
-
+# Périmètre
 
 
 <img width="988" height="639" alt="image" src="https://github.com/user-attachments/assets/aeef58f6-a44e-48e3-8210-40e1fabe60c7" />
@@ -278,16 +276,6 @@ Elle s'articule autour de 5 piliers :
 En une phrase : L'État veut passer d'un rôle de simple consommateur de tech américaine/chinoise à un rôle de producteur et de régulateur capable d'assurer autonomie stratégique, protection des données et compétitivité industrielle.
 Le dilemme permanent: comment être souverain tout en restant ouvert? Parce que 100% souverain = irréaliste (pas de foundry 2nm en France), donc la stratégie est dite "ouverte mais exigeante": coopérer, mais avec des garde-fous juridiques et techniques.
 
-ANNEXE II
-
-Guerre numérique / guerre hybride
-
-
-Économie de guerre 
-mercredi 02 septembre 2026 
-
-
-
 
 
  
@@ -295,8 +283,3 @@ mercredi 02 septembre 2026
 
 
 
-
-
-De l’importance de nos données. 
-
-Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire solitaire, entre en possession du smartphone d'une jeune femme de 29 ans, Romane Monnier qui disparaît. Un téléphone peut raconter une vie : gardons nos données !
