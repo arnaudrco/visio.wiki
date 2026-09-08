@@ -153,24 +153,6 @@ Ce qui est global se négocie à l'ONU/OCDE | Taxation des GAFAM, IA Act au nive
 <p class="western" style="margin-bottom: 0cm"><br/>
 
 </p>
-<p class="western" style="margin-bottom: 0cm"><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">Dans
-&quot;Je suis Romane Monnier&quot; de Delphine de Vigan, Thomas, un
-quinquagénaire solitaire, entre en possession du smartphone d'une
-jeune femme de 29 ans, Romane Monnier qui disparaît. </font></font></font><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">U</font></font></font><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">n
-téléphone peut raconter une vie : </font></font></font><font color="#55575d"><font face="Arial, sans-serif"><font size="3" style="font-size: 11pt">gardons
-nos données&nbsp;!</font></font></font></p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
 </body>
 </html>�périmètres de coopération de la souveraineté numérique française
 
