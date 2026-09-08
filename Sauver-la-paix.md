@@ -53,6 +53,10 @@ plus haut dans la topologie
 
 <img width="356" height="392" alt="image" src="https://github.com/user-attachments/assets/173464fd-f200-4fed-9342-9cf9d3def6e8" />
 
+# références
+
+Le Traité de polémologie : sociologie des guerres par le sociologue Gaston Bouthoul en 1970, Les guerres, éléments de polémologie (1951)
+
 Des tapisseries de Matisse, Braque et Zao Wou-Ki exposées à Notre-Dame : 1947 Le Ciel de Matisse
 
 https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao-wou-ki-exposees-a-notre-dame
