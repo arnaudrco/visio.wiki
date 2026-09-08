@@ -12,6 +12,8 @@ Extrait  Cahiers de la sécurité et de la justice n55 Thierry Leblond
 
 # objectifs de la souveraineté numérique française
 
+réponse IA
+
 La souveraineté numérique française, c'est la doctrine officielle depuis 2019-2020, accélérée avec France 2030. L'objectif : ne pas dépendre des US/Chine pour les briques critiques.
 Elle s'articule autour de 5 piliers :
 1. Souveraineté de l'infrastructure
