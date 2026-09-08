@@ -38,3 +38,10 @@ Elle s'articule autour de 5 piliers :
     • Vision "numérique choisi" : pas d'autarcie, mais capacité à choisir, à négocier et à avoir une alternative crédible européenne.
 En une phrase : L'État veut passer d'un rôle de simple consommateur de tech américaine/chinoise à un rôle de producteur et de régulateur capable d'assurer autonomie stratégique, protection des données et compétitivité industrielle.
 Le dilemme permanent: comment être souverain tout en restant ouvert? Parce que 100% souverain = irréaliste (pas de foundry 2nm en France), donc la stratégie est dite "ouverte mais exigeante": coopérer, mais avec des garde-fous juridiques et techniques.
+
+
+# Liens
+
+https://github.com/arnaudrco/visio/wiki/Sauver-la-paix
+https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique
+https://github.com/arnaudrco/visio/wiki/Souverainet%C3%A9-num%C3%A9rique-:-objectifs
