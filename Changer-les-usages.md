@@ -4,12 +4,14 @@
 
 # souveraineté numérique
 
+Le numérique envahit notre quotidien . L'apparition du smartphone en 2010 marque le déclin selon l'enquete pisa ; le classement de l'éducation en France recule 
+
 <img width="1080" height="671" alt="image" src="https://github.com/user-attachments/assets/3158960c-ceac-459b-bfab-cef53ee952f8" />
 
+Comment se protéger ?
 
-protéger ses données
+[Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
 
-https://github.com/arnaudrco/visio/wiki/Sauver-la-paix
 
 # consigne sur les canettes
 
