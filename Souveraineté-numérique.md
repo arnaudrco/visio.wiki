@@ -7,6 +7,12 @@ il faut s'affranchir de toute centralisation pour basculer dans des systèmes to
 
 L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imaginons que tous les citoyens puissent le déployer sur leur téléphone. On ne peut plus leur couper l'internet. 
 
+
+* https://www.anumby.org/realisation-dun-reseau-lora-frugal/
+* https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-BlueTooth 
+* https://github.com/arnaudrco/CROUS-micro-python/wiki/LINKY
+
+
 # De l’importance de nos données. 
 
 Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire solitaire, entre en possession du smartphone d'une jeune femme de 29 ans, Romane Monnier qui disparaît. Un téléphone peut raconter une vie : gardons nos données !
