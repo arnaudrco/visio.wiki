@@ -17,6 +17,9 @@ L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imagin
 
 Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire solitaire, entre en possession du smartphone d'une jeune femme de 29 ans, Romane Monnier qui disparaît. Un téléphone peut raconter une vie : gardons nos données !
 
+<img width="220" height="322" alt="image" src="https://github.com/user-attachments/assets/f04f4f8c-38ab-434b-902c-7acb94c833fd" />
+
+
 # Périmètre
 
 carte générée par IA 
