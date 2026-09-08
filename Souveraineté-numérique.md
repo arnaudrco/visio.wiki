@@ -1,9 +1,8 @@
-
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
 # Applications concrètes réalisables par chacun
 
 L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imaginons que tous les citoyens puissent le déployer sur leur téléphone. On ne peut plus leur couper l'internet. Pour LINKY, je relève ma consommation sans passer par une application
-Pour LoRa / Linky, c'est exactement ça:  une puce LoRa SX1276 (américaine Semtech),  sur un module RA-01SC, avec un firmware MeshCore open-source audité en France/Europe, et je fais transiter des données TIC sans passer par AWS. C'est la souveraineté pragmatique.
 
 il faut s'affranchir de toute centralisation pour basculer dans des systèmes totalement décentralisés : logiciels open sources avec licences libres, architectures fédérées en remplacement des architectures centralisées des plateformes omniprésentes sur internet. C'est d'avantage une question de vision politique que de technologie car nous disposons de tous les outils pour le faire. 
 
