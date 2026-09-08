@@ -1,11 +1,18 @@
 
-j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix" qu'un des participants nous a fait lire sur les conclusions à tirer des atrocités des dernières guerrres ; 
+j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix"  sur les conclusions à tirer des atrocités des dernières guerrres 
+
+<img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
+
+SOurce Des tapisseries de Matisse, Braque et Zao Wou-Ki exposées à Notre-Dame : 1947 Le Ciel de Matisse
+
+<img width="1600" height="999" alt="image" src="https://github.com/user-attachments/assets/512f1bf7-49b9-47fa-bb37-8f0a1f21eb7e" />
+
+
+https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao-wou-ki-exposees-a-notre-dame
 
 # comment résiter à la peur ?
 
 les mécanismes psychologiques complexes de défense du cerveau conduisant à la peur ; la conclusion est qu'il vaut mieux susciter la crainte que céder à la peur ; la peur est mauvaise conseillère ; et on revient au vieil adage si tu veux la paix prépare la guerre
-
-<img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
 
 
 - le mot "souveraineté" contient en lui-même une contradiction avec les concepts de paix dans le sens
