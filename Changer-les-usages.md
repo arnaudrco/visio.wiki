@@ -12,6 +12,7 @@ Comment se protéger ?
 
 [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
 
+<img width="358" height="408" alt="image" src="https://github.com/user-attachments/assets/f79b4bc3-ad72-4153-bbe3-b6079d12bca2" />
 
 # consigne sur les canettes
 
