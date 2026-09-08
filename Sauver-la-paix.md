@@ -14,6 +14,10 @@ https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao
 
 les mécanismes psychologiques complexes de défense du cerveau conduisant à la peur ; la conclusion est qu'il vaut mieux susciter la crainte que céder à la peur ; la peur est mauvaise conseillère ; et on revient au vieil adage si tu veux la paix prépare la guerre
 
+<img width="331" height="285" alt="image" src="https://github.com/user-attachments/assets/60eda4d3-0a43-40ed-bc6d-d3657338db7e" />
+
+
+J'ai été marqué par les récits de mes grands parents sur l'exode provoqué par la peur panique de l'arrivée des allemands en 1940. La panique a désorganisé la logistique française puis entrainé la débacle
 
 - le mot "souveraineté" contient en lui-même une contradiction avec les concepts de paix dans le sens
 qu'il implique qu'une communauté (pays, nation, groupe, etc...) souhaite s'isoler
