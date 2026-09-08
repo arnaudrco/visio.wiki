@@ -10,7 +10,7 @@ SOurce Des tapisseries de Matisse, Braque et Zao Wou-Ki exposées à Notre-Dame 
 
 https://www.arts-in-the-city.com/249296-des-tapisseries-de-matisse-braque-et-zao-wou-ki-exposees-a-notre-dame
 
-# comment résiter à la peur ?
+# comment résister à la peur ?
 
 les mécanismes psychologiques complexes de défense du cerveau conduisant à la peur ; la conclusion est qu'il vaut mieux susciter la crainte que céder à la peur ; la peur est mauvaise conseillère ; et on revient au vieil adage si tu veux la paix prépare la guerre
 
@@ -21,7 +21,7 @@ J'ai été marqué par les récits de mes grands parents sur l'exode provoqué p
 
 # souveraineté et paix
 
-Merci à Chris de Bures pour ses réflexions
+Merci à Chris de Gif sur Yvette pour ses réflexions
 
 - le mot "souveraineté" contient en lui-même une contradiction avec les concepts de paix dans le sens
 qu'il implique qu'une communauté (pays, nation, groupe, etc...) souhaite s'isoler
