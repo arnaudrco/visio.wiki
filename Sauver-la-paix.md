@@ -14,6 +14,13 @@ les mécanismes psychologiques complexes de défense du cerveau conduisant à la
 
 J'ai été marqué par les récits de mes grands parents sur l'exode provoqué par la peur panique de l'arrivée des allemands en 1940. La panique a désorganisé la logistique française puis entrainé la débacle
 
+# savoir utiliser sa peur
+
+<img width="161" height="220" alt="image" src="https://github.com/user-attachments/assets/08177415-2082-4d2a-903c-90bdf54c6720" />
+
+
+Extrait : Je n'ai pas dit à [ma fille] Jeanne "n'aie pas peur" , comme le répètent tous les parents, parce que au contraire la peur quand on sait la erconnairre  fait des miracles . Elle end priduet réactif . Elle permet l'assaut 
+
 # souveraineté et paix
 
 Merci à Chris de Gif sur Yvette pour ses réflexions
