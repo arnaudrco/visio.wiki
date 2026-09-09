@@ -4,12 +4,13 @@ Quels sont les moyens, périmètre et objectifs de la Souveraineté numérique p
 
 * être résilien, 
 * avoir les bons réflexes pour le numérique
-* protéger de nos données privées
+* protéger nos données privées
 
 Ce qui dépend du système
  
 * politique générale française 
 * favoriser les accords européen
+* cahnger de logiciel
 
 [changer nos usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages) 
 
