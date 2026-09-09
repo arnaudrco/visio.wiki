@@ -5,7 +5,9 @@
 # Coopérer
 
 Le réchauffement climatique illustre parfaitement le dilemme du prisonnier, un concept de la théorie des jeux où l'intérêt individuel de chaque acteur pousse à une action rationnelle mais collectivement désastreuse. 
-Le principe appliqué au climat
+
+<img width="325" height="454" alt="image" src="https://github.com/user-attachments/assets/705dbffb-4878-40ce-b5e8-075d98c45b0b" />
+
 
 * Coopérer (Réduire les émissions) : Si tous les États jouent le jeu et réduisent leurs émissions de gaz à effet de serre, le climat est préservé sur le long terme pour le bénéfice de l'humanité. 
 
