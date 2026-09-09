@@ -8,12 +8,13 @@ Le réchauffement climatique illustre parfaitement le dilemme du prisonnier, un 
 
 <img width="325" height="454" alt="image" src="https://github.com/user-attachments/assets/705dbffb-4878-40ce-b5e8-075d98c45b0b" />
 
-
 * Coopérer (Réduire les émissions) : Si tous les États jouent le jeu et réduisent leurs émissions de gaz à effet de serre, le climat est préservé sur le long terme pour le bénéfice de l'humanité. 
 
 * Trahir (Ne rien faire / Polluer) : Pour un État ou une entreprise, il est tentant de ne pas faire d'efforts financiers pour verdir sa production afin de préserver sa compétitivité à court terme, tout en profitant des efforts des autres ou en polluant sans contrainte. 
 
 * Le piège : Si chaque pays choisit l'option égoïste par peur que les autres ne fassent rien, tout le monde se retrouve dans la pire situation : une inaction globale et une aggravation de la crise climatique. 
+
+En théorie des jeux, la solution à ce piège repose sur la coopération institutionnalisée
 
 # Le climat et le repair café Orsay
 
