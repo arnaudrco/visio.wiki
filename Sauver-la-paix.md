@@ -16,6 +16,7 @@ j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de po
 
 <img width="400" height="375" alt="image" src="https://github.com/user-attachments/assets/dcff5d1d-e4d9-4408-9f0d-22df4d92409d" />
 
+source : Asterix chez les Normands  
 
 # comment résister à la peur ?
 
