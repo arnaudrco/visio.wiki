@@ -2,6 +2,17 @@
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
+# Coopérer
+
+Le réchauffement climatique illustre parfaitement le dilemme du prisonnier, un concept de la théorie des jeux où l'intérêt individuel de chaque acteur pousse à une action rationnelle mais collectivement désastreuse. 
+Le principe appliqué au climat
+
+* Coopérer (Réduire les émissions) : Si tous les États jouent le jeu et réduisent leurs émissions de gaz à effet de serre, le climat est préservé sur le long terme pour le bénéfice de l'humanité. 
+
+* Trahir (Ne rien faire / Polluer) : Pour un État ou une entreprise, il est tentant de ne pas faire d'efforts financiers pour verdir sa production afin de préserver sa compétitivité à court terme, tout en profitant des efforts des autres ou en polluant sans contrainte. 
+
+* Le piège : Si chaque pays choisit l'option égoïste par peur que les autres ne fassent rien, tout le monde se retrouve dans la pire situation : une inaction globale et une aggravation de la crise climatique. 
+
 # Le climat et le repair café Orsay
 
 Avis personnel : Par rapport à d'autres associations, le repair café Orsay est une structure ouverte, qui met à disposition ses résultats ( dépot github ) et se positionne pour agir localement. Le repair café Orsay n'a pas une action sur le système ou les organismes politiques, mais sur les objets, avec souvent un travail manuel. Il est sur un créneau bien défini : nous nous amusons à réparer et à discuter convivialement. Les personnes qui viennent nous voir ne le font pas toujours pour l'écologie ( voir [fidélisation](https://github.com/arnaudrco/visio/wiki/Assurance-Qualit%C3%A9#mesure-de-la-fid%C3%A9lisation) ) mais cela ne nous empêche pas de participer à [Mobilisation Transition écologique ](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay) de Paris Saclay et à comprendre ensemble l'[environnement](https://github.com/arnaudrco/visio/wiki/Changer-les-usages) 
