@@ -2,9 +2,16 @@
 
 Quels sont les moyens, périmètre et objectifs de la Souveraineté numérique pour sauvez la paix ? Vaste question pour une étude d'un comité de rédaction (IESF). Que faire ?
 
-* être résilient
-* protection de la DATA 
-* politique générale française : favoriser les accords 
+* être résilien, 
+* avoir les bons réflexes pour le numérique
+* protéger de nos données privées
+
+Ce qui dépend du système
+ 
+* politique générale française 
+* favoriser les accords européen
+
+[changer nos usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages) 
 
 j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix"  sur les conclusions à tirer des atrocités des dernières guerres 
 
