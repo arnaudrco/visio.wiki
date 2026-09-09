@@ -14,7 +14,7 @@ Le réchauffement climatique illustre parfaitement le dilemme du prisonnier, un 
 
 * Le piège : Si chaque pays choisit l'option égoïste par peur que les autres ne fassent rien, tout le monde se retrouve dans la pire situation : une inaction globale et une aggravation de la crise climatique. 
 
-En théorie des jeux, la solution à ce piège repose sur la coopération institutionnalisée
+la solution à ce piège : une coopération institutionnalisée
 
 # Le climat et le repair café Orsay
 
