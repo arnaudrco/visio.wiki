@@ -12,7 +12,7 @@ j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de po
 
 # Eco anxiété
 
-50 % des français en souffrent
+50 % des français en souffrent. Près de 70 % des jeunes de 16 à 25 ans se disent « très » ou « extrêmement » inquiets face au changement climatique selon une étude de référence publiée dans The Lancet Planetary Health (2026) ; la peur est aussi une réaction saine qui fait réagir. Utilisons cette énergie pour agir !
 
 <img width="400" height="375" alt="image" src="https://github.com/user-attachments/assets/dcff5d1d-e4d9-4408-9f0d-22df4d92409d" />
 
