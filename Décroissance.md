@@ -28,14 +28,11 @@ Sébastien Bohler
 
 Lire le [cerveau](https://www.orthophoniste-sophro.fr/cerveau-pousse-vers-labime-papier-revue-de-france-culture-n31-sebastien-bohler-interroge-olivia-gesbert/) 
 
-# S'adapter ou non
+# S'adapter 
 
-<img width="241" height="209" alt="image" src="https://github.com/user-attachments/assets/498a93e3-5f63-4333-aa59-2ecba3ac1fc0" />
-
-A lire dans [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT#sadapter-ou-non)
+ [climat](https://github.com/arnaudrco/visio/wiki/CLIMAT#sadapter-ou-non)
 
 # Le bonheur
-
 
 
 Rousseau a longtemps cherché à mesurer le bonheur. 
