@@ -12,7 +12,7 @@ Comment se protéger ?
 
 <img width="358" height="408" alt="image" src="https://github.com/user-attachments/assets/f79b4bc3-ad72-4153-bbe3-b6079d12bca2" />
 
-La frugalité numérique donne par contre d'excellent résultats : Les enfants sans écran ont un QI de 4,25 points supérieur à ceux passant plus de deux heures par jour devant les écrans.
+La frugalité numérique donne d'excellents résultats : Les enfants sans écran ont un QI de 4,25 points supérieur à ceux passant plus de deux heures par jour devant les écrans.
 
 <img width="343" height="390" alt="image" src="https://github.com/user-attachments/assets/9e24b140-7151-4cb5-8f42-5ff850e6d908" />
 
