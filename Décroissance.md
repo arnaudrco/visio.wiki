@@ -26,7 +26,7 @@ A lire : Sébastien Bohler
     "Le bug humain"
     "ou est le sens" le stratum guide nos envies et le monde
 
-Lire le [cerveau](https://www.orthophoniste-sophro.fr/cerveau-pousse-vers-labime-papier-revue-de-france-culture-n31-sebastien-bohler-interroge-olivia-gesbert/) 
+Source le [cerveau](https://www.orthophoniste-sophro.fr/cerveau-pousse-vers-labime-papier-revue-de-france-culture-n31-sebastien-bohler-interroge-olivia-gesbert/) 
 
 # S'adapter 
 
