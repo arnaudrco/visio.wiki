@@ -260,6 +260,7 @@ source interview France Info https://www.youtube.com/watch?v=3ovtPg8htFE
 
 Merci à Chris de Gif pour sa compilation
 
+* [Changer nos usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
 * [références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
 * [Transmission-des-savoirs](https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs)
