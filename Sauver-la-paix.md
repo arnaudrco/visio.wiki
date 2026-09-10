@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) organigramme et communication  [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki)micro-python [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog ateliers numériques 
 
+
+
 Quels sont les moyens, périmètre et objectifs de la Souveraineté numérique pour sauvez la paix ? Vaste question pour une étude d'un comité de rédaction (IESF). Que faire ?
 
 * être résilien, 
@@ -17,6 +19,15 @@ Ce qui dépend du système
 j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix"  sur les conclusions à tirer des atrocités des dernières guerres 
 
 <img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
+
+# Sun Tzu
+
+Il n'existe pas d'exemple d'un nation qui aurait tiré profit d'une guerre longue
+
+La guerre est semblable au feu, lorsqu'elle se prolonge elle met en péril ceux qui l'on provoquée.
+
+<img width="114" height="111" alt="image" src="https://github.com/user-attachments/assets/ee87f0bc-0c9f-4215-9877-909514ff654a" />
+
 
 # Eco anxiété
 
