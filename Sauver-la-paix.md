@@ -11,10 +11,11 @@ Quels sont les moyens, périmètre et objectifs de la Souveraineté numérique p
 Ce qui dépend du système
  
 * politique générale française 
-* favoriser les accords européen
-* cahnger de logiciel
+* favoriser les accords européens
+* changer de logiciel
 
 [changer nos usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages) 
+[coopérer](https://github.com/arnaudrco/visio/wiki/CLIMAT#coop%C3%A9rer)
 
 j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de polémologie et plans de paix"  sur les conclusions à tirer des atrocités des dernières guerres 
 
