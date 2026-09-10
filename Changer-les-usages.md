@@ -4,9 +4,15 @@
 
 # souveraineté numérique
 
-Le numérique envahit notre quotidien . L'apparition du smartphone en 2010 marque le déclin selon l'enquete pisa ; le classement de l'éducation en France recule 
+Le numérique envahit notre quotidien . L'apparition du smartphone en 2010 marque le déclin selon l’enquête pisa ; le classement de l'éducation en France recule . 
 
 <img width="1080" height="671" alt="image" src="https://github.com/user-attachments/assets/3158960c-ceac-459b-bfab-cef53ee952f8" />
+
+La frugalité numérique donne par contre d'excellent résultats : Les enfants passant plus de deux heures par jour devant les écrans ont un QI de 4,25 points inférieur aux autres
+
+<img width="343" height="390" alt="image" src="https://github.com/user-attachments/assets/9e24b140-7151-4cb5-8f42-5ff850e6d908" />
+
+source https://www.educavox.fr/accueil/debats/les-ecrans-un-reel-danger-pour-les-apprentissages-des-eleves
 
 Comment se protéger ?
 
