@@ -21,7 +21,7 @@ Le striatum façonne nos désirs, nos motivations profondes,  en fabriquant de l
 
 <img width="284" height="177" alt="image" src="https://github.com/user-attachments/assets/509e7608-a6ab-465f-83fa-1093542cde66" />
 
-Sébastien Bohler
+A lire : Sébastien Bohler
 
     "Le bug humain"
     "ou est le sens" le stratum guide nos envies et le monde
