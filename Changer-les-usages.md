@@ -10,8 +10,6 @@ Le numérique envahit notre quotidien . L'apparition du smartphone en 2010 marqu
 
 Comment se protéger ?
 
-[Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
-
 <img width="358" height="408" alt="image" src="https://github.com/user-attachments/assets/f79b4bc3-ad72-4153-bbe3-b6079d12bca2" />
 
 La frugalité numérique donne par contre d'excellent résultats : Les enfants sans écran ont un QI de 4,25 points supérieur à ceux passant plus de deux heures par jour devant les écrans.
@@ -563,6 +561,7 @@ On peut tout exiger du politique. À condition de ne pas l'obliger à consacrer 
 
 Pages connexes :
 
+1. [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
 1. [Fresque](https://github.com/arnaudrco/visio/wiki/Fresque)
 1. [Développements](https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements)
 1. [Status de l'association](https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf)
