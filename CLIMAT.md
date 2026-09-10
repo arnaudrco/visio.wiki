@@ -254,7 +254,11 @@ Livre de Jancovici sur le Shift Project
 
 Timothée Parrique Ralentir ou périr: L'économie de la [décroissance](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)(https://github.com/arnaudrco/visio/wiki/D%C3%A9croissance)
 
-Merci à Chris de Bures pour sa compilation
+<img width="915" height="637" alt="image" src="https://github.com/user-attachments/assets/b64706ab-19c6-4904-b47f-ed798168f6f6" />
+
+source interview France Info https://www.youtube.com/watch?v=3ovtPg8htFE
+
+Merci à Chris de Gif pour sa compilation
 
 * [références](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences)
 * [Animation jardin solaire 2023](https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires)
