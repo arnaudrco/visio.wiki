@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Le Repair Café participe à l'Espace solidaire du Festival d'accueil du 24 septembre 2026 de l'Université Paris Saclay
+
+<img width="450" height="362" alt="image" src="https://github.com/user-attachments/assets/f6460616-4aa2-48ba-80f6-7f053a14412a" />
+
+
 # Vide-grenier du SIOM 11 octobre 2026
 
 <img width="456" height="319" alt="image" src="https://github.com/user-attachments/assets/60f78bbd-318b-47b3-8df0-457bddde4c27" />
