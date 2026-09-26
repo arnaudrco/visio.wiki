@@ -2,6 +2,9 @@
 
 # anticiper les futures épidémies 
 
+<img width="595" height="383" alt="image" src="https://github.com/user-attachments/assets/74e31207-d564-4873-b6af-0f37e67ddaf9" />
+
+
 Source : Xavier Lescure ; la santé humaine est indissociable de celle des animaux et de l'environnement, et cette vision doit guider la recherche, la politique de santé publique et la coordination internationale ; la protection du vivant est indispensable pour se prémunir des futures crises sanitaires en intégrant la surveillance animale et environnementale 
 
 <img width="199" height="257" alt="image" src="https://github.com/user-attachments/assets/5b698b24-2f42-41a2-a5f9-7ad401c3d987" />
