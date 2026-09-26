@@ -2,6 +2,8 @@
 
 # anticiper les futures épidémies 
 
+75 % des végétaux ont besoin de pollinisation ; protégeons les [ruches](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#pi%C3%A8ge-pour-frelons-asiatiques) 
+
 Source INRAE.FR
 
 <img width="881" height="557" alt="image" src="https://github.com/user-attachments/assets/faf0b310-d2ac-401a-9d0c-746bbcba55f2" />
