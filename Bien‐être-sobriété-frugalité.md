@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) avec les ateliers et projets réalisés au repair café [festisol](https://github.com/arnaudrco/festisol/wiki) animations et projets réalisés pendant FESTISOL et à la MJC ; [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) une nouvelle passion réalisée à coup de marteau [visio](https://github.com/arnaudrco/visio/wiki) et communication ; [jouets](https://github.com/anumby-source/jouets/wiki) réparations, récréations mathématiques, création de nouveaux jouets [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) robot, intelligence artificielle ; [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) et micro-python ; [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) Blog Mots [clés](https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s)
 
+# Tirer les leçons des épidémies
+
+<img width="199" height="257" alt="image" src="https://github.com/user-attachments/assets/5b698b24-2f42-41a2-a5f9-7ad401c3d987" />
+
+https://www.lemonde.fr/sciences/article/2026/07/16/en-gerant-des-epidemies-de-facon-aussi-peu-democratique-on-degrade-le-systeme-les-lecons-de-l-infectiologue-xavier-lescure-apres-les-crises-du-hantavirus-et-d-ebola_6723805_1650684.html
+
 # ni trop, ni trop peu
 
 Lagom est fréquemment utilisé par les Suédois pour désigner une quantité ou une qualité qui est ni trop, ni trop peu
