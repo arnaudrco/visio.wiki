@@ -6,9 +6,9 @@
 
 Source INRAE.FR
 
-## prévenir les épidémies
-
 <img width="881" height="557" alt="image" src="https://github.com/user-attachments/assets/faf0b310-d2ac-401a-9d0c-746bbcba55f2" />
+
+## prévenir les épidémies
 
 Source : Xavier Lescure ; la santé humaine est indissociable de celle des animaux et de l'environnement, et cette vision doit guider la recherche, la politique de santé publique et la coordination internationale ; la protection du vivant est indispensable pour se prémunir des futures crises sanitaires en intégrant la surveillance animale et environnementale 
 
