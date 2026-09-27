@@ -9,8 +9,35 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-* samedi 19 et 26 septembre 2026
-* samedi 17 et 31 octobre 
+* samedi 17 et 31 octobre 2026
+* samedi 21 et 28 novembre 
+* samedi 19 et 26 décembre 
+
+# samedi 26 septembre 2026
+<img width="604" height="453" alt="IMG_20260919_165218" src="https://github.com/user-attachments/assets/993ca55f-b366-4d55-b589-5045390ba1ee" />
+
+_** Léger hors - sujet: la coupe Icare 2026 , avec la baleine bleue logo de l'année **_   
+the Team: Basile, Christine, Gilles x 2, Hoang-Mai, Laurent, Pierre  
+Visiteuses.eurs: Chantal, Françoise, Joaquin, Nicolas  
+Les objets:  
+* Radio FM = ok  
+* Téléphone fixe = pas de prise de test 
+* Machine à coudre (1) =ok  
+* Machine à coudre (2) = moteur à remplacer  
+* Débroussailleuse = après remplacement carbu, ok 
+# samedi 19 septembre  
+<img width="800" height="450" alt="19sep2026_04" src="https://github.com/user-attachments/assets/07aeb384-e650-47ef-96c7-483e9a80f8d7" />
+
+the Team: Basile, Christine, Corinne, Hoang Mai, Jacques, José H, Pierre  
+Visiteuses.eurs: Béatrice, Corinne, Clarisse, Françoise, Grivery, José, Laurent, Mélusine  
+Les objets:  
+* Imprimante (x 2) = ok  
+* Karcher = diagnostic ok, à nettoyer  
+* Centrale vapeur = diagnostic ok, électrovanne à changer  
+* Machine à relier = ok  
+* Robot cuisine = ok  
+* Lampe de chevet= ok  
+* Tensiomètre = HS  
 
 # samedi 27 juin 
 <img width="507" height="455" alt="IMG_20260627_131948" src="https://github.com/user-attachments/assets/174d1f3b-a05b-4bee-a582-8f844d109915" />
