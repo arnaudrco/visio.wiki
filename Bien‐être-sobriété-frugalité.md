@@ -6,7 +6,7 @@
 
 Source INRAE.FR
 
-## prévenir las épidémies
+## prévenir les épidémies
 
 <img width="881" height="557" alt="image" src="https://github.com/user-attachments/assets/faf0b310-d2ac-401a-9d0c-746bbcba55f2" />
 
