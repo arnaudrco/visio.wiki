@@ -35,5 +35,7 @@ Le Repair Café de Rueil
 # Liens
 
 * [2026](https://github.com/arnaudrco/visio/wiki/Animations-2026) 
-
+* [Eco-délegues](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s)
+* [Usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+* [Bien‐être sobriété et frugalité](https://github.com/arnaudrco/visio/wiki/Bien%E2%80%90%C3%AAtre-sobri%C3%A9t%C3%A9-frugalit%C3%A9)
 
