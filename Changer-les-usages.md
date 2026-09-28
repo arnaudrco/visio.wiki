@@ -1,5 +1,10 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+Non non rien a changé chantaient les Poppies ; avec nos actions, nous pouvons changer le monde
+
+<img width="355" height="379" alt="image" src="https://github.com/user-attachments/assets/b1c3210b-ded9-4400-8ce0-6054b14fb1d2" />
+
+
  "En 2015, les Repair Cafés ont réparé mondialement à peu près 200.000 objets. En faisant cela, on a évité approximativement 200.000 kilos d’émission CO2. Voilà ce que démontre le rapport annuel du Repair Café International"
 
 # souveraineté numérique
