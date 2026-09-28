@@ -8,9 +8,22 @@ pour cours élémentaire
 
 demandés pendant Campus par M Nicolas 
 
+
+
 # activités 
 
 Avec Anne Pruvost et les collégiens éco volontaires
+
+La compétence électronique et peut-être aussi soudure peut-être intéressante pour les aider
+
+Message reçu sur notre adresse Contact
+
+Bonjour,
+J'anime un club Développement Durable au collège et nous travaillons cette année sur les mobilités douces - le vélo surtout. Nous avons un défilé spectacle engagé en juin, afin de sensibiliser les parents et les élèves sur la décarbonation de nos mobilités et nous souhaitions fabriquer un "vélo - projo" (entre autre") ou tout autre objet détourné utilisant le vélo. Certains de nos élèves sont très motivés par l'électronique ou la mécanique. Nous aimerions travailler avec vous, si cela vous intéresse.
+Je passerai vous voir mercredi prochain. Par ailleurs, nous travaillons avec Christophe Richet qui est aussi bénévole chez vous et qui vient nous aider à relancer le potager du collège les jeudi midi.
+J'espère que nos collégiens éco volontaires pourront travailler avec vous.
+Bien cordialement,
+Anne Pruvost, professeur d\'espagnol et référente DD du collège.
 
 # Rayonnement 
 
