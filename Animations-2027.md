@@ -40,6 +40,12 @@ Le Repair Café de Courbevoie
 
 https://repaircafe-demaville.fr/
 
+# Semaine européenne du développement durable 2027
+
+<img width="543" height="305" alt="image" src="https://github.com/user-attachments/assets/366bb490-d9fc-4b5d-b8c7-f503cfd2c38d" />
+ 
+rencontre des RC sur le parvis de la Défense 
+
 # Liens
 
 * [2026](https://github.com/arnaudrco/visio/wiki/Animations-2026) 
