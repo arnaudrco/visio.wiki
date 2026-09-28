@@ -1,0 +1,9 @@
+
+
+Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
+
+# Rayonnement 
+
+Le Repair Café de Rueil
+
+<img width="813" height="755" alt="image" src="https://github.com/user-attachments/assets/d00cc852-cd87-4f94-89f5-7e5d8b996448" />
