@@ -8,7 +8,7 @@ C'était une demande de notre AG2026. En anticipant les calendriers nous serons 
 
 pour cours élémentaire
 
-demandés pendant Campus par M Nicolas 
+demandés pendant le Campus de rentrée du 24 septembre 2026 par M Nicolas 
 
 
 # Collège d'Orsay 
