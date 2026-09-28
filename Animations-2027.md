@@ -29,3 +29,9 @@ Anne Pruvost, professeur d\'espagnol et référente DD du collège.
 Le Repair Café de Rueil
 
 <img width="813" height="755" alt="image" src="https://github.com/user-attachments/assets/d00cc852-cd87-4f94-89f5-7e5d8b996448" />
+
+# Liens
+
+* [2026](https://github.com/arnaudrco/visio/wiki/Animations-2026) 
+
+
