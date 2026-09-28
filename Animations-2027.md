@@ -1,6 +1,8 @@
-
-
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
+
+Pas facile de participer à tous les projets ; nous cherchons à sensibiliser tous les publics à la réparation ; avec une attention particulières pour remonter le moral des jeunes ! 
+
+C'était une demande de notre AG2026. En anticipant les calendriers nous serons plus efficace pour préparer, trouver des volontaires et animer !
 
 # activités avec service jeunesse Orsay 
 
