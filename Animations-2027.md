@@ -28,6 +28,10 @@ Anne Pruvost, professeur d\'espagnol et référente DD du collège.
 
 # Rayonnement 
 
+<img width="981" height="337" alt="image" src="https://github.com/user-attachments/assets/de3c1698-0ba1-4fb2-8784-feb31200dfd2" />
+
+Suivi des réparations
+
 <img width="645" height="511" alt="image" src="https://github.com/user-attachments/assets/b83d6ff6-934f-4f29-9fc8-9dd4aa042955" />
 
 Le Repair Café de Courbevoie
