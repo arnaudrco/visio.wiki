@@ -86,7 +86,7 @@ ralentir ou périr mercredi 22 octobre 2025 à Paris Saclay
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/18a7b83f-0d37-4c24-aeef-895b00fde32b" />
 
-## ne faites plus d'études
+## Faites des études
 
 <img width="868" height="218" alt="image" src="https://github.com/user-attachments/assets/b7f59947-ca6e-40f1-9202-fbe3dd53e459" />
 
