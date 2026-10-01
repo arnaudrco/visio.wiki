@@ -2,7 +2,11 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/6c3d7d96-5ff9-4ac5-911c-82b24738ee91)
 
-# [2026](https://github.com/arnaudrco/visio/wiki/Animations-2026)
+# Participer
+
+animations [2027](https://github.com/arnaudrco/visio/wiki/Animations-2027)
+
+pour vous [inscrire](https://framadate.org/polls/b5d5df53bc549ba91645)
 
 Objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/main/Statuts%202025vf.pdf)
 
