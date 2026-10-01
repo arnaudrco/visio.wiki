@@ -2,6 +2,12 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 Pas facile de participer à tous les projets ; nous cherchons à sensibiliser tous les publics à la réparation ; avec une attention particulières pour remonter le moral des jeunes ! 
 
+# Sondage 2026-2027
+
+<img width="276" height="253" alt="image" src="https://github.com/user-attachments/assets/90803f95-ed06-42c4-901d-a2c8b47e2c4e" />
+
+lien pour s'inscrire https://framadate.org/polls/b5d5df53bc549ba91645
+
 C'était une demande de notre AG2026. En anticipant les calendriers nous serons plus efficace pour préparer, trouver des volontaires et animer !
 
 # activités avec service jeunesse Orsay 
