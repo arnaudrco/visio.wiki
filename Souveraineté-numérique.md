@@ -13,6 +13,17 @@ L'exemple le plus simple, c'est l'outil Bitchat utilisé en Inde ou LORA. Imagin
 * https://github.com/arnaudrco/CROUS-micro-python/wiki/LINKY
 
 
+# France 2030
+
+
+"A la veille de l’ouverture de VivaTech, le Premier ministre a annoncé 655 millions d’euros supplémentaires pour l’IA dans le cadre de France 2030. Derrière cette enveloppe destinée à soutenir les infrastructures, les entreprises et la recherche, le gouvernement assume désormais une préoccupation centrale : réduire la dépendance aux technologies américaines après s’être fait “couper le robinet” d’accès aux modèles d’Anthropic par la Maison Blanche."
+
+Souce : https://www.usine-digitale.fr/intelligence-artificielle/souverainete-numerique-alors-quanthropic-a-coupe-le-robinet-claude-fable-la-france-debloque-655-millions-deuros-pour-assurer-son-autonomie-dans-lintelligence-artificielle.YNUUJ7YGVBA23G3OTI5TH6GGZQ.html
+
+Pierre Haski a propos d'Anthropic ( Obs juin 2026 )
+
+<img width="110" height="151" alt="image" src="https://github.com/user-attachments/assets/7f144bd7-80b7-4c8c-bf4d-d81598124db2" />
+
 # De l’importance de nos données. 
 
 Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire solitaire, entre en possession du smartphone d'une jeune femme de 29 ans, Romane Monnier qui disparaît. Un téléphone peut raconter une vie : gardons nos données !
