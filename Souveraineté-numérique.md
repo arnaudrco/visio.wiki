@@ -171,3 +171,6 @@ Ce qui est global se négocie à l'ONU/OCDE | Taxation des GAFAM, IA Act au nive
 </body>
 </html>�périmètres de coopération de la souveraineté numérique française
 
+# Liens
+
+[IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
