@@ -38,6 +38,8 @@ j'étais dans le RER pour aller voir Notre Dame et je relisais le "traité de po
 
 <img width="389" height="495" alt="image" src="https://github.com/user-attachments/assets/d903df16-a3ac-4a50-95ed-f251003d4dd8" />
 
+Peut-on tout réparer ? le climat ? la paix ? Pour chaque réalisation et exemple concret réussi, j'ai l'habitude de faire des fiches 
+
 # Sun Tzu
 
 Il n'existe pas d'exemple d'un nation qui aurait tiré profit d'une guerre longue
