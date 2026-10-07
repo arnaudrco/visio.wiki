@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="488" height="411" alt="image" src="https://github.com/user-attachments/assets/1626435d-a85a-4c21-b289-8d08a5d6d32b" />
 
-L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions
+L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions : deux lapins peuvent vivre ensemble sans se faire la guerre 
 
 https://savoir-animal.fr/hierarchie-monde-animal-regard-ethologique/
 
