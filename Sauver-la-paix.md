@@ -1,5 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# L'exemple animal
+
+<img width="488" height="411" alt="image" src="https://github.com/user-attachments/assets/1626435d-a85a-4c21-b289-8d08a5d6d32b" />
+
+L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions
+
+https://savoir-animal.fr/hierarchie-monde-animal-regard-ethologique/
+
 # La haine et le pardon
 
 Mahatma Gandhi : "Les faibles ne peuvent jamais pardonner. Le pardon est l'attribut des forts"
