@@ -1,5 +1,11 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# La haine et le pardon
+
+Mahatma Gandhi : "Les faibles ne peuvent jamais pardonner. Le pardon est l'attribut des forts"
+
+Comment trouver la juste distance entre la haine et le pardon se demandait Cioran ?
+
 # Réparer la paix 
 
 Quels sont les moyens, périmètre et objectifs de la Souveraineté numérique pour réparer la paix ? Vaste question pour une étude d'un comité de rédaction (IESF). Que faire ?
