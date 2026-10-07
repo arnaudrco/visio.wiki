@@ -33,7 +33,8 @@ Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire s
 
 # Liens
 
-[IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
+* [Intelligence-artificielle](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
+* [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
 
 # Périmètre
 
@@ -157,10 +158,3 @@ cherche à peser sur les normes.</p>
 </ul>
 <p class="western" style="margin-bottom: 0cm">La logique derrière
 ces périmètres</p>
-
-Principe | Exemple concret
--- | --
-Ce qui est critique reste FR | Chiffrement, cyberdéfense OIV, identité numérique FranceConnect
-Ce qui est trop cher se fait à l'échelle UE | Une usine 2nm coûte 20 Mds€, impossible seul. Donc STMicro + 			GlobalFoundries à Crolles
-Ce qui est global se négocie à l'ONU/OCDE | Taxation des GAFAM, IA Act au niveau mondial
-
