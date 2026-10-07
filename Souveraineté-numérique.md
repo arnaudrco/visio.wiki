@@ -31,6 +31,10 @@ Dans "Je suis Romane Monnier" de Delphine de Vigan, Thomas, un quinquagénaire s
 <img width="220" height="322" alt="image" src="https://github.com/user-attachments/assets/f04f4f8c-38ab-434b-902c-7acb94c833fd" />
 
 
+# Liens
+
+[IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
+
 # Périmètre
 
 carte générée par IA 
@@ -160,17 +164,3 @@ Ce qui est critique reste FR | Chiffrement, cyberdéfense OIV, identité numéri
 Ce qui est trop cher se fait à l'échelle UE | Une usine 2nm coûte 20 Mds€, impossible seul. Donc STMicro + 			GlobalFoundries à Crolles
 Ce qui est global se négocie à l'ONU/OCDE | Taxation des GAFAM, IA Act au niveau mondial
 
-
-</center>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-<p class="western" style="margin-bottom: 0cm"><br/>
-
-</p>
-</body>
-</html>�périmètres de coopération de la souveraineté numérique française
-
-# Liens
-
-[IA](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
