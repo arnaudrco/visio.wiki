@@ -4,9 +4,13 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="488" height="411" alt="image" src="https://github.com/user-attachments/assets/1626435d-a85a-4c21-b289-8d08a5d6d32b" />
 
-L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions : deux lapins peuvent vivre ensemble sans se faire la guerre 
+L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions : après des séances de rapprochements progressifs, deux lapins peuvent vivre ensemble sans se faire la guerre 
+
+<img width="662" height="567" alt="image" src="https://github.com/user-attachments/assets/a1a90d9e-9fd0-4cde-b458-c0cf03e8c635" />
 
 https://savoir-animal.fr/hierarchie-monde-animal-regard-ethologique/
+
+La création de tiers lieu a réduit les attaques au couteaux à Londres lire [ici](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#proposer-des-activit%C3%A9s-toute-lann%C3%A9e)
 
 # La haine et le pardon
 
