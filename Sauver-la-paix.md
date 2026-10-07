@@ -10,6 +10,12 @@ https://savoir-animal.fr/hierarchie-monde-animal-regard-ethologique/
 
 # La haine et le pardon
 
+## la loi du Talion
+
+Œil pour œil ! Même pas. A Gaza nous en sommes a 1 pour 10 morts pour le 7 octobre
+
+<img width="473" height="464" alt="image" src="https://github.com/user-attachments/assets/d92bb049-6ab7-4ed4-96f5-8d3223b7e1ee" />
+
 Comment trouver la juste distance entre la haine et le pardon se demandait Cioran ? Mahatma Gandhi : "Les faibles ne peuvent jamais pardonner. Le pardon est l'attribut des forts" ; Gasnier nous livre un exemple concret
 
 ## La collision
