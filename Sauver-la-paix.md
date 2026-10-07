@@ -16,7 +16,7 @@ La création de tiers lieu a réduit les attaques au couteaux à Londres lire [i
 
 ## la loi du Talion
 
-Œil pour œil ! Même pas. A Gaza nous en sommes a 1 pour 10 morts pour le 7 octobre
+Œil pour œil ! Même pas. A Gaza nous en sommes a 1 pour 10 morts pour le 7 octobre source : matinale de France Inter 7 octobre 2026
 
 <img width="473" height="464" alt="image" src="https://github.com/user-attachments/assets/d92bb049-6ab7-4ed4-96f5-8d3223b7e1ee" />
 
