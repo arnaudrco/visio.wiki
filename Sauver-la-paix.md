@@ -10,9 +10,12 @@ https://savoir-animal.fr/hierarchie-monde-animal-regard-ethologique/
 
 # La haine et le pardon
 
-Mahatma Gandhi : "Les faibles ne peuvent jamais pardonner. Le pardon est l'attribut des forts"
+Comment trouver la juste distance entre la haine et le pardon se demandait Cioran ? Mahatma Gandhi : "Les faibles ne peuvent jamais pardonner. Le pardon est l'attribut des forts" ; Gasnier nous livre un exemple concret
 
-Comment trouver la juste distance entre la haine et le pardon se demandait Cioran ?
+## La collision
+
+"Dites tous les jours aux gens que vous aimez que vous les aimez… S’il y a bien une leçon à retenir de ce livre, c’est celle-là." Journaliste pour l’émission Quotidien, Paul Gasnier s’est fait connaître en écrivant le best seller "La Collision", une histoire dramatique et très personnelle. Il y raconte la mort brutale de sa mère, percutée par une moto pendant un rodéo urbain, moto conduite par un jeune homme multirécidiviste. 10 ans plus tard, toujours hanté par le drame, Paul décide de se lancer sur les traces du motard pour comprendre d’où il vient, quel a été son parcours et comment un tel événement a pu être possible. Avec lui, on aborde la question de la colère qui nous ronge et peut nous pourrir de l'intérieur lorsqu'elle n'est pas accueillie ni transformée. 
+
 
 # Réparer la paix 
 
