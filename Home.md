@@ -22,9 +22,6 @@ Affiche Le repair café aux Muses [ici](https://github.com/arnaudrco/visio/blob/
 ![image](https://github.com/arnaudrco/visio/assets/90700891/16e91d51-ad37-4c40-82b4-0d645d3a8881)
 
 
-![rc](https://github.com/arnaudrco/visio/assets/90700891/7313800a-ae1c-42ad-8ce8-3c1fcdb471af)
-
-
 ![image](https://github.com/arnaudrco/visio/assets/90700891/b3ac1e4e-289c-46ce-94ec-d36e32ed6f3b)
 
 * En aidant à réparer (électroménager, électronique, informatique, couture…)
