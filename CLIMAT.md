@@ -260,7 +260,9 @@ source interview France Info https://www.youtube.com/watch?v=3ovtPg8htFE
 
 # Liens
 
-Emission TV ICI Déchets électroniques _ le monstre invisible 2026
+Émission TV ICI Déchets électroniques le monstre invisible 2026 : Les déchets électroniques en disent long sur les excès de notre consumérisme. Leur volume connaît une inflation affolante qui inquiète l'ONU. Pourquoi produisons-nous autant de déchets ? Pourquoi refusons-nous de voir leur impact délétère sur l'environnement, le climat ou encore la santé ?
+
+https://tv-programme.com/dechets-electroniques-le-monstre-invisible-documentaire
 
 <img width="291" height="257" alt="image" src="https://github.com/user-attachments/assets/1f8ddcfb-74e6-4ee0-a032-b12285b3b058" />
 
