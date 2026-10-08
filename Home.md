@@ -17,7 +17,7 @@ Objectifs décrits dans les [statuts](https://github.com/arnaudrco/visio/blob/ma
 
 # Comment aider le Repair Café ?
 
-Affiche Le repair café aux Muses [ici](https://github.com/arnaudrco/visio/blob/main/Affiche%20Repair%20cafe%20rev1%20MM.pdf) Flyers [journée des associations 2025](https://github.com/arnaudrco/visio/blob/main/journ%C3%A9e%20associations.pptx)
+Affiche Le repair café aux Muses [ici](https://github.com/arnaudrco/visio/blob/main/Affiche%20Repair%20cafe%20rev1%20MM.pdf) Flyers [journée des associations 2025](https://github.com/arnaudrco/visio/blob/main/journ%C3%A9e%20associations.pptx) et [forum-des-associations 2026](https://www.repaircafe-orsay.org/rentree-2026-forum-des-associations/)
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/16e91d51-ad37-4c40-82b4-0d645d3a8881)
 
