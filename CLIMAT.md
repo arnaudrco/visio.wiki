@@ -258,6 +258,13 @@ Timothée Parrique Ralentir ou périr: L'économie de la [décroissance](https:/
 
 source interview France Info https://www.youtube.com/watch?v=3ovtPg8htFE
 
+# Liens
+
+Emission TV ICI Déchets électroniques _ le monstre invisible 2026
+
+<img width="291" height="257" alt="image" src="https://github.com/user-attachments/assets/1f8ddcfb-74e6-4ee0-a032-b12285b3b058" />
+
+
 Merci à Chris de Gif pour sa compilation
 
 * [Changer nos usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
