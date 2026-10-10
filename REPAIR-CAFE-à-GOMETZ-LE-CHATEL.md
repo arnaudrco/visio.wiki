@@ -26,7 +26,7 @@ Les objets:
 * Machine à coudre (2) = moteur à remplacer  
 * Débroussailleuse = après remplacement carbu, ok 
 # samedi 19 septembre  
-<img width="800" height="450" alt="19sep2026_04" src="https://github.com/user-attachments/assets/07aeb384-e650-47ef-96c7-483e9a80f8d7" />
+<img width="677" height="430" alt="19sep26_synthese2" src="https://github.com/user-attachments/assets/67f8a6d6-081d-4089-8ba4-e3330cef0548" />   
 
 the Team: Basile, Christine, Corinne, Hoang Mai, Jacques, José H, Pierre  
 Visiteuses.eurs: Béatrice, Corinne, Clarisse, Françoise, Grivery, José, Laurent, Mélusine  
