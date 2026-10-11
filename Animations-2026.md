@@ -12,7 +12,7 @@ La période de Noel est associée aux jouets
 
 ## modalites
 
-*  nom de l'association, du commerce ou de la structure : REPAIR CAFE ORSAU
+*  nom de l'association, du commerce ou de la structure : REPAIR CAFE ORSAY
 * nom et les coordonnées de la personne référente ;
 * une courte présentation de l'animation proposée (qui pourra être reprise dans les outils de
 * communication de la Ville) ;
