@@ -12,17 +12,17 @@ La période de Noel est associée aux jouets
 
 ## modalites
 
- nom de l'association, du commerce ou de la structure ;
-nom et les coordonnées de la personne référente ;
-une courte présentation de l'animation proposée (qui pourra être reprise dans les outils de
-communication de la Ville) ;
-Le public concerné et l'âge des participants ;
- la durée et le nombre de séances envisagés ;
- vos besoins matériels et techniques ;
- le ou les jours souhaités entre le 18 et le 24 décembre 2026 ;
- les horaires des animations sont souhaités entre 9h et 22h ;
- le nombre de personnes pouvant être accueillies ;
- les modalités d’inscription (mail, formulaire, site internet, par téléphone…)
+*  nom de l'association, du commerce ou de la structure : REPAIR CAFE ORSAU
+* nom et les coordonnées de la personne référente ;
+* une courte présentation de l'animation proposée (qui pourra être reprise dans les outils de
+* communication de la Ville) ;
+* Le public concerné et l'âge des participants ;
+*  la durée et le nombre de séances envisagés ;
+*  vos besoins matériels et techniques ;
+*  le ou les jours souhaités entre le 18 et le 24 décembre 2026 ;
+*  les horaires des animations sont souhaités entre 9h et 22h ;
+*  le nombre de personnes pouvant être accueillies ;
+*  les modalités d’inscription (mail, formulaire, site internet, par téléphone…)
 
 # Festival d'accueil du 24 septembre 2026
 
