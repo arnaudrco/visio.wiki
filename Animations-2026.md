@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Noel sous les sapins 18 ou 24 décembre 2026
+
+atelier spécifique à définir 
+
+- recyclage (jouets ou autres )
+- vélo 
+- appareils de mesure 
+ 
+La période de Noel est associée aux jouets 
+
+# Festival d'accueil du 24 septembre 2026
+
 Le Repair Café participe à l'Espace solidaire du Festival d'accueil du 24 septembre 2026 de l'Université Paris Saclay
 
 <img width="450" height="362" alt="image" src="https://github.com/user-attachments/assets/f6460616-4aa2-48ba-80f6-7f053a14412a" />
