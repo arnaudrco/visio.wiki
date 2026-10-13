@@ -2,6 +2,10 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # L'exemple animal
 
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/cb37f68e-1859-42c3-bf3d-eb99e98356cc" />
+
+J'aime bien la fable « Le renard et le poulailler » qui passe sur le Petit France Inter, une œuvre contemporaine de Guillaume Meurice, illustrée par Aurore Damant, publiée dans la collection jeunesse Oli de France Inter aux éditions Michel Lafon.  "L'histoire met en scène trois poules philosophes, Bernadette, Josette et Colette, qui discutent de liberté dans leur poulailler lorsqu'un renard les interpelle pour exiger d'être admis, arguant qu'il partage leur soif de liberté.  Face à cette intrusion, les poules décident de voter pour déterminer si elles doivent laisser entrer le prédateur, transformant la fable traditionnelle en une satire politique sur la démocratie, la loi du plus fort et les dérives du consensus."
+
 <img width="488" height="411" alt="image" src="https://github.com/user-attachments/assets/1626435d-a85a-4c21-b289-8d08a5d6d32b" />
 
 L'ethologie nous donnent des clés pour comprendre les conflits : le dominant va marquer son territoire. Elle propose aussi des solutions : après des séances de rapprochements progressifs, deux lapins peuvent vivre ensemble sans se faire la guerre 
