@@ -2,7 +2,7 @@
 
 # Noel sous les sapins 18 au 24 décembre 2026
 
-La période de Noël est associée aux jouets, venez avec des jouets ou tout objet à réparer ! Pour tout public mercredi 23 décembre 2026 14h-17h. Entrée libre et gratuite 
+La période de Noël est associée aux jouets, venez avec des jouets ou tout objet à réparer ! Pour tout public mercredi 23 décembre 2026 14h-17h. Entrée libre et gratuite Maison des Associations d'Orsay.
 
 contact@repaircafe-orsay.org
 
