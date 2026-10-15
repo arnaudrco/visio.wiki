@@ -2,6 +2,8 @@
 
 # Noel sous les sapins 18 au 24 décembre 2026
 
+<img width="523" height="620" alt="image" src="https://github.com/user-attachments/assets/8071aafe-dc5d-48b1-a5d4-62f272d6ce36" />
+
 atelier spécifique à définir 
 
 - recyclage (jouets ou autres )
