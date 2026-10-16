@@ -170,8 +170,8 @@ Etienne etienne@repaircafe-orsay.org
 
 ### séances PROTO 204
 
-José Hercé - 06 79 89 01 93
-Maxime Mavridis - 06 71 34 25 41
+José Hercé - zero six 79 89 01 93
+Maxime Mavridis - zero six 71 34 25 41
 
 ### SIOM
 
