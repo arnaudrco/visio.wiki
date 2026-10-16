@@ -144,7 +144,7 @@ Les adhérents sont des bénévoles. Tous les projets sont portés par les bén�
 * Jean Sellenart : président d'honneur de l'association
 * Arnaud Bruyere : vice président
 * Etienne René : vice président
-* Arnaud Reichart : président de l’association 07 82 60 65 27
+* Arnaud Reichart : président de l’association zero sept 82 60 65 27
 
 ## comité d'organisation
 
