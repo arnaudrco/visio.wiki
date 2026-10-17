@@ -8,6 +8,8 @@ contact@repaircafe-orsay.org
 
 <img width="523" height="620" alt="image" src="https://github.com/user-attachments/assets/8071aafe-dc5d-48b1-a5d4-62f272d6ce36" />
 
+[Noel2026](https://github.com/arnaudrco/visio/blob/main/Noel2026-2.pdf)
+
 atelier spécifique  
 
 - recyclage (jouets ou autres )
