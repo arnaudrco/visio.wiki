@@ -22,17 +22,20 @@ atelier spécifique
 - vélo 
 - appareils de mesure 
  
-La période de Noel est associée aux jouets 
+La période de Noel est associée aux jouets. Dans les dépots [FESTISOL](https://github.com/arnaudrco/festisol/wiki), [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki), [EXEMPLES](https://github.com/arnaudrco/exemples/wiki) et [DEVELOPPEMENT](https://github.com/anumby-source/developpement-voiture/wiki) ( respectivement pour enfants, étudiants , tout public, programmeur) vous trouverez pele-mele des réalisations.  
 
-* [Jouets](https://github.com/anumby-source/jouets/wiki)
+
+
 * [A-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [Reparation-de-jouets-enfants](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
 * [A-Réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 
 ## modalites
 
+La mairie a reçu les documents administratifs pour le 23 mais d'autres créneaux sont sans doute possibles si d'autres bénévoles sont suffisament nombreux et il reste a préparer pour le 9 novembre des éléments de communication (une affiche attirante ?) sur le thème de Noel sur le thème "venez avec des jouets ou tout objet à réparer ! 
+
 *  nom de l'association, du commerce ou de la structure : REPAIR CAFE ORSAY
-*  courte présentation de l'animation proposée 
+*  courte présentation de l'animation proposée : en cours
 
 # Festival d'accueil du 24 septembre 2026
 
