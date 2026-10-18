@@ -14,7 +14,7 @@ contact@repaircafe-orsay.org
 
 <img width="523" height="620" alt="image" src="https://github.com/user-attachments/assets/8071aafe-dc5d-48b1-a5d4-62f272d6ce36" />
 
-[Noel2026](https://github.com/arnaudrco/visio/blob/main/Noel2026-2.pdf)
+Présentation a finir [Noel2026](https://github.com/arnaudrco/visio/blob/main/Noel2026-2.pdf)
 
 atelier spécifique  
 
@@ -23,6 +23,11 @@ atelier spécifique
 - appareils de mesure 
  
 La période de Noel est associée aux jouets 
+
+* [Jouets](https://github.com/anumby-source/jouets/wiki)
+* [A-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
+* [Reparation-de-jouets-enfants](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
+* [A-Réparer](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 
 ## modalites
 
