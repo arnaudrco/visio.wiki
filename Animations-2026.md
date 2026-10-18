@@ -1,5 +1,11 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Ouverture pendant les vacances 
+
+Nous allons ouvrir pendant les vacances de la Toussaint !
+
+SAMEDIS MATIN 9h30 à 12h00 et MERCREDIS APRES-MIDI 14h à 17h30 à ORSAY aux Muses (hors  vacances fin année et mois d'août)
+
 # Noel sous les sapins 18 au 24 décembre 2026
 
 La période de Noël est associée aux jouets, venez avec des jouets ou tout objet à réparer pour "Orsay sous les sapins" ! Pour tout public mercredi 23 décembre 2026 14h-17h. Entrée libre et gratuite Maison des Associations d'Orsay.
