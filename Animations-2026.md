@@ -19,12 +19,10 @@ Présentation a finir sur le gain atteint, objectif du Repair Café : réparer e
 atelier spécifique  
 
 - recyclage (jouets ou autres )
-- vélo 
-- appareils de mesure 
+- vélo ( à définir ) 
+- appareils de mesure ( apprendre à réparer )
  
-La période de Noel est associée aux jouets. Dans les dépots [FESTISOL](https://github.com/arnaudrco/festisol/wiki), [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki), [EXEMPLES](https://github.com/arnaudrco/exemples/wiki) et [DEVELOPPEMENT](https://github.com/anumby-source/developpement-voiture/wiki) ( respectivement pour enfants, étudiants , tout public, programmeur) vous trouverez pele-mele des réalisations.  
-
-
+La période de Noel est associée aux jouets. Dans les dépots [FESTISOL](https://github.com/arnaudrco/festisol/wiki), [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki), [EXEMPLES](https://github.com/arnaudrco/exemples/wiki) et [DEVELOPPEMENT](https://github.com/anumby-source/developpement-voiture/wiki) ( respectivement pour enfants, étudiants , tout public, programmeur) vous trouverez pele-mele des réalisations comme  
 
 * [A-construire-pour-tout-petit](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit)
 * [Reparation-de-jouets-enfants](https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets)
