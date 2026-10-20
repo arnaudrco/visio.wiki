@@ -1,5 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Les possibles
+
+L'actualité est marquée par des scènes de pillage dans de grandes villes. Reconstruire plutot que détruire ? De multiples projets ont été présentés à la Fête Des Possibles 2026, organisée à la Maison de L’Écologie et de la Transition de Bures sur Yvette, par l’Abeille Cool
+
+<img width="473" height="1024" alt="image" src="https://github.com/user-attachments/assets/e43fe45d-953b-4c00-b4d0-9060d1bb90e2" />
+
+A lire https://www.anumby.org/fete-des-possibles-2026/
+
 # Changer le monde
 
 Non non rien a changé chantaient les Poppies ; avec nos actions, nous ouvrons de nouvelles possibilités ; pour préparer l'avenir, nous proposons des jeux, des animations, des projets en montrant l'[exemple](https://github.com/arnaudrco/exemples/wiki)
