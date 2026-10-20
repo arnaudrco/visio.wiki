@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Les possibles
 
-L'actualité est marquée par des scènes de pillage dans de grandes villes. Reconstruire plutot que détruire ? De multiples projets ont été présentés à la Fête Des Possibles 2026, organisée à la Maison de L’Écologie et de la Transition de Bures sur Yvette, par l’Abeille Cool
+L'actualité est marquée par des scènes de pillage dans de grandes villes. Reconstruire plutot que détruire ? De multiples projets ont été présentés à la Fête Des Possibles 2026, organisée à la Maison de L’Écologie et de la Transition de Bures sur Yvette, par l’Abeille Cool, comme ce vélo générateur d’électricité : recharger une batterie avec un vélo d’appartement et une roue de trotinette électrique récupérés !
 
 <img width="473" height="1024" alt="image" src="https://github.com/user-attachments/assets/e43fe45d-953b-4c00-b4d0-9060d1bb90e2" />
 
