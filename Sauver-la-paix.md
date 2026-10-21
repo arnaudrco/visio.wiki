@@ -4,6 +4,10 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/55d8521d-7da9-4ffa-909e-1274eeca8a80" />
 
+Les atrocités de la guerre ne sont pas nouvelles ; la libération était au bout
+
+<img width="800" height="640" alt="image" src="https://github.com/user-attachments/assets/13613aa3-bb22-4fce-814e-88968340d731" />
+
 source https://www.archives-manche.fr/galerie-dexpositions-1/les-enfants-de-la-liberation
 
 # L'exemple animal
