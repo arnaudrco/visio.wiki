@@ -1,5 +1,11 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Garder le souvenir
+
+<img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/55d8521d-7da9-4ffa-909e-1274eeca8a80" />
+
+source https://www.archives-manche.fr/galerie-dexpositions-1/les-enfants-de-la-liberation
+
 # L'exemple animal
 
 <img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/cb37f68e-1859-42c3-bf3d-eb99e98356cc" />
