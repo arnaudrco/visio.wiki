@@ -2,6 +2,10 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Garder le souvenir
 
+## Apporter aux Archives plutot que jeter
+
+Il fallait vider une maison familiale ; nous avons trouvé des lettres et des photos ; ce n'est pas un don mais un dépôt et c'est merveilleux de retrouver des documents lorsque beaucoup d'archives ont brulé 
+
 <img width="400" height="366" alt="image" src="https://github.com/user-attachments/assets/55d8521d-7da9-4ffa-909e-1274eeca8a80" />
 
 Les atrocités de la guerre ne sont pas nouvelles ; la libération était au bout
