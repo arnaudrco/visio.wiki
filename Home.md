@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Participer
 
-animations [2027](https://github.com/arnaudrco/visio/wiki/Animations-2027)
+animations [2027](https://github.com/arnaudrco/visio/wiki/Animations-2027) [2026](https://github.com/arnaudrco/visio/wiki/Animations-2026)
 
 pour vous [inscrire](https://framadate.org/polls/b5d5df53bc549ba91645)
 
