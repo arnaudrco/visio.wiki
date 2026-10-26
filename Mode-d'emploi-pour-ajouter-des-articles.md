@@ -1,3 +1,22 @@
+# Flouter les visages
+
+Dans GIMP, le plus propre :
+
+1. Sélectionne le visage
+
+Prends l'outil Sélection elliptique (touche E)
+
+Entoure le visage
+
+En bas dans Options de l'outil, mets Adoucir les bords à 15-20px pour que ça fasse pas un rond coupé net.
+
+2. FlouteVa dans Filtres > Flou > Flou gaussienMets 30 à 60px pour un visage méconnaissable. Valide.Pour un effet type JT / RGPD, c'est mieux en mosaïque :
+Filtres > Flou > Pixellisation -> mets Largeur/Hauteur à 15-20px.
+
+3. Raccourci si t'as plusieurs visages :
+Une fois que t'as flouté le 1er, fais Ctrl+Shift+A pour désélectionner, re-sélectionne un autre visage, puis Ctrl+F ça rejoue le dernier filtre direct.
+
+
 # Stocker des données
 
 Pour stocker des données dans un dépot (github), je dois déclarer un compte github pour m'enregistrer. Le stockage des données est prévu à l'origine pour la rédaction de programmes informatiques libres ; github est aussi très pratique aussi pour stocker des présentations, des images ou des vidéos dans le "cloud" ; nous nous déplaçons dans des répertoires de fichiers comme sur un PC ordinaire. Si vous cliquez sur arnaudrco, vous entrez dans l'ensemble des dépôts du site !
