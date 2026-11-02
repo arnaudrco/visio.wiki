@@ -9,11 +9,37 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-* samedi 17 et 31 octobre 2026
 * samedi 21 et 28 novembre 
 * samedi 19 et 26 décembre 
 
-# samedi 26 septembre 2026
+# samedi 31 octobre 2026
+<img width="607" height="456" alt="31oct2026_04" src="https://github.com/user-attachments/assets/0a4cd1c8-9a06-40a6-b339-17fedd34bf15" />
+ 
+the Team: Basile, Benoit, Christine, Claire, Gilles x 2, Jacques, Laurent, Pierre  
+Visiteuses.eurs: Evelyne et Romane, Clarisse, Daniel, Yana  
+Les objets:  
+* Echenilloir= ok  
+* Coupe-branches = ok 
+* Percolateur = ok 
+* Fer à repasser = ok 
+* Fer à vapeur = ok  
+* Four à micro-ondes = ok  
+* Machine à coudre = presque un échange standard !  
+
+# samedi 17 octobre 
+<img width="342" height="456" alt="17oct2026_00" src="https://github.com/user-attachments/assets/cc02fdf0-18f7-484e-8868-4ff33ccca70a" />
+
+the Team: Benoit, Christine, Corinne, Emmanuelle (Filatati), Gilles x 2, Jacques, Laurent, Pierre  
+Visiteuses.eurs: Catherine, Eliane, Françoise, Jacques R, Evelyne  
+Les objets:  
+* Télécommande = ok 
+* Téléphone = ok 
+* Tablier en jeans  = en cours  
+* Chargeur 12V = en cours  
+* Percolateur = en cours  
+* Echenilloir = ok   
+
+# samedi 26 septembre 
 <img width="604" height="453" alt="IMG_20260919_165218" src="https://github.com/user-attachments/assets/993ca55f-b366-4d55-b589-5045390ba1ee" />
 
 _** Léger hors - sujet: la coupe Icare 2026 , avec la baleine bleue logo de l'année **_   
