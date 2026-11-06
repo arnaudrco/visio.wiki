@@ -1,5 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Coopérer
+
+<img width="689" height="519" alt="image" src="https://github.com/user-attachments/assets/c1f8d54b-ab92-4220-971b-6f8e1647a734" />
+
+"Pendant que Trump multiplie les coups de menton, l’Europe et le Canada resserrent leurs liens et élargissent leurs ambitions, bien au-delà des accords commerciaux. La puissance européenne de demain semble aussi trouver sa voie loin de la logique binaire des empires"
+
+https://librejournal.fr/article/trump-aboie-lue-et-le-canada-avancent/
+
 # Garder le souvenir
 
 ## Apporter aux Archives plutot que jeter
