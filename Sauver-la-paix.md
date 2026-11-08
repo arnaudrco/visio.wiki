@@ -2,6 +2,34 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Kit de survie
 
+une radio à piles (avec piles de rechange) afin de suivre les consignes des autorités
+
+une trousse de premiers secours (alcool, pansements, compresses…)
+
+des outils de base (couteau multifonctions, ouvre-boîte…)
+
+de la nourriture non périssable et ne nécessitant pas de cuisson (conserves, petits pots pour bébé, nourriture pour animaux…)
+
+des vêtements chauds et une couverture de survie
+
+une lampe de poche (avec piles de rechange), des bougies, un briquet ou des allumettes
+
+un chargeur de téléphone portable
+
+les lunettes de vue (paire de secours)
+
+des médicaments de base et les traitements en cours
+
+de l’argent liquide (les distributeurs pouvant ne pas fonctionner)
+
+de l’eau potable en quantité
+
+des photocopies des documents essentiels dans un pochette étanche (carte d’identité, ordonnances…)
+
+le double des clés de la maison et de la voiture
+
+des jeux pour occuper le temps
+
 <img width="594" height="754" alt="image" src="https://github.com/user-attachments/assets/b66f265f-089e-44b7-b941-b2176a9c5bd6" />
 
 https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence
