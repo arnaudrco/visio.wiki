@@ -1,5 +1,11 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Kit de survie
+
+<img width="594" height="754" alt="image" src="https://github.com/user-attachments/assets/b66f265f-089e-44b7-b941-b2176a9c5bd6" />
+
+https://www.securite-civile.interieur.gouv.fr/reagir/comment-se-preparer-face-aux-risques/kit-durgence
+
 # Coopérer
 
 <img width="689" height="519" alt="image" src="https://github.com/user-attachments/assets/c1f8d54b-ab92-4220-971b-6f8e1647a734" />
