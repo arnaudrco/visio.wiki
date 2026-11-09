@@ -280,16 +280,14 @@ Arnaud : référence [CTI](https://www.cti-commission.fr/wp-content/uploads/2017
 
 ![image](https://github.com/arnaudrco/visio/assets/90700891/22afe843-f070-48b1-a485-3d794456734d)
 
-# Sponsors
 
-Liste des [Sponsors](https://github.com/arnaudrco/visio/wiki/Organigramme#sponsors)
-
-# [academie-du-recyclage](https://academie-du-recyclage.fr/Ressources-Connaissances)
+https://academie-du-recyclage.fr/Ressources-Connaissances
 
 <img width="801" height="197" alt="image" src="https://github.com/user-attachments/assets/402f41a3-7f7c-4bd5-932f-8c0719bff11e" />
 
-Résistance Chauffante [Fiche RCO](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
+# Liens
 
+* [Fiches réparations](https://github.com/arnaudrco/exemples/wiki/R%C3%A9sistance-Chauffante)
 1. [Jouets](https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-r%C3%A9parer)
 1. [Jardins](https://github.com/arnaudrco/exemples/wiki/Jardins)
 1. [planter-des-arbres](https://github.com/arnaudrco/exemples/wiki/Atelier-Bois#planter-des-arbres)
