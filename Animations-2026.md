@@ -370,6 +370,10 @@ En projet : collaboration avec [Fab Lab](https://github.com/arnaudrco/exemples/w
 
 [Mobilisation Transition écologique de l'agglo Paris Saclay](https://github.com/arnaudrco/visio/wiki/OLYMPIADE#mobilisation-transition-%C3%A9cologique-de-paris-saclay)
 
+# Liens
+
+https://www.repaircafe-orsay.org/festival-daccueil-2026/
+
 
 
 
