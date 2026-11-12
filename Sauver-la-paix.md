@@ -2,9 +2,11 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # renouveler l'obsolescence 
 
+"La société française est une société qui vit dans l'inconscience du péril"
+
 Stéphane Audoin-Rouzeau, historien, auteur de "La Guerre en face" (La Tribu), dresse des parallèles entre la Première Guerre mondiale et la guerre en Ukraine. Selon lui, "la situation est très grave".
 
-"La société française est une société qui vit dans l'inconscience du péril", affirme l'historien Stéphane Audouin-Rouzeau, mercredi 11 novembre, sur France Inter. "Notre société est entièrement centrée sur ces problèmes domestiques, ce que l'on peut comprendre", mais elle oublie que "si, par malheur, un conflit éclatait entre l'OTAN et la Russie, tous nos problèmes domestiques disparaîtraient ipso facto", poursuit l'auteur de La Guerre en face (La Tribu).
+"Notre société est entièrement centrée sur ces problèmes domestiques, ce que l'on peut comprendre", mais elle oublie que "si, par malheur, un conflit éclatait entre l'OTAN et la Russie, tous nos problèmes domestiques disparaîtraient ipso facto", poursuit l'auteur de La Guerre en face (La Tribu).
 
 <img width="297" height="212" alt="image" src="https://github.com/user-attachments/assets/5fc1d6aa-4f2a-46cd-8924-7e07474e7b32" />
 
