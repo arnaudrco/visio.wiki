@@ -1,5 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Lire
+
+<img width="215" height="216" alt="image" src="https://github.com/user-attachments/assets/d2721bff-7d42-458e-a006-ba53ff26c3da" />
+
+Gandhi notre étudiant australien nous a dit qu'il préférait lire Dumas avant de voir le film ! 
+
+https://yout-ube.com/shorts/-tTlUjseIPw?is=33yKt0QOtKiD1xSP
+
 # Les possibles
 
 L'actualité est marquée par des scènes de pillage dans de grandes villes. Reconstruire plutot que détruire ? De multiples projets ont été présentés à la Fête Des Possibles 2026, organisée à la Maison de L’Écologie et de la Transition de Bures sur Yvette, par l’Abeille Cool, comme ce vélo générateur d’électricité : recharger une batterie avec un vélo d’appartement et une roue de trotinette électrique récupérés !
