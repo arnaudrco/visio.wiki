@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="215" height="216" alt="image" src="https://github.com/user-attachments/assets/d2721bff-7d42-458e-a006-ba53ff26c3da" />
 
-Gandhi notre étudiant australien nous a dit qu'il préférait lire Dumas avant de voir le film ! 
+Gandhi un étudiant australien préfére lire Alexandre Dumas avant de voir le film ! 
 
 https://yout-ube.com/shorts/-tTlUjseIPw?is=33yKt0QOtKiD1xSP
 
