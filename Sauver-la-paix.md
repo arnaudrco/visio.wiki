@@ -1,5 +1,16 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# renouveler l'obsolescence 
+
+Stéphane Audoin-Rouzeau
+
+Stéphane Audoin-Rouzeau, historien, auteur de "La Guerre en face" (La Tribu), dresse des parallèles entre la Première Guerre mondiale et la guerre en Ukraine. Selon lui, "la situation est très grave".
+
+"La société française est une société qui vit dans l'inconscience du péril", affirme l'historien Stéphane Audouin-Rouzeau, mercredi 11 novembre, sur France Inter. "Notre société est entièrement centrée sur ces problèmes domestiques, ce que l'on peut comprendre", mais elle oublie que "si, par malheur, un conflit éclatait entre l'OTAN et la Russie, tous nos problèmes domestiques disparaîtraient ipso facto", poursuit l'auteur de La Guerre en face (La Tribu).
+
+<img width="297" height="212" alt="image" src="https://github.com/user-attachments/assets/5fc1d6aa-4f2a-46cd-8924-7e07474e7b32" />
+
+
 # Kit de survie
 
 une radio à piles (avec piles de rechange) afin de suivre les consignes des autorités
