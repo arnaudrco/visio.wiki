@@ -8,6 +8,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="215" height="216" alt="image" src="https://github.com/user-attachments/assets/d2721bff-7d42-458e-a006-ba53ff26c3da" />
 
+Source https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/ia-plateformes-pluralisme-quel-avenir-pour-nos-medias-4609809
+
 Gandhi un étudiant australien préfére lire Alexandre Dumas avant de voir le film ! 
 
 https://yout-ube.com/shorts/-tTlUjseIPw?is=33yKt0QOtKiD1xSP
