@@ -4,7 +4,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="297" height="207" alt="image" src="https://github.com/user-attachments/assets/287811b1-462e-4d54-8a38-67f343e716a9" />
 
-Écouter la radio !Nous pouvons préserver notre souveraineté médiatique avec Mathieu Gallet, dirigeant de Radio France de 2014 à 2018 et auteur de La nouvelle emprise. Comment l'IA et les plateformes s'emparent de l'information (Plon, novembre 2026).
+Écouter la radio ! Nous pouvons préserver notre souveraineté médiatique avec Mathieu Gallet, dirigeant de Radio France de 2014 à 2018 et auteur de La nouvelle emprise. Comment l'IA et les plateformes s'emparent de l'information (Plon, novembre 2026).
 
 Source https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/ia-plateformes-pluralisme-quel-avenir-pour-nos-medias-4609809
 
