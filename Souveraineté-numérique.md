@@ -2,12 +2,17 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Souveraineté des médias 
 
-80% des budgets de médias seront non européens
+80% des budgets de médias seront non européens 
 
 
 "L’intelligence artificielle générative est à l’origine d’une baisse de fréquentation exceptionnelle sur les sites internet des médias en ligne, "une prédation invraisemblable qui avait déjà commencé dans le web d'antan avec Google ou Meta", rappelle Etienne Gernelle. "L'intelligence artificielle générative, c'est le dernier clou dans le cercueil." Le journaliste et ancien directeur du Point explique que ces outils "scannent les données, les articles qu'on publie, mais c'est vrai pour la littérature et la musique aussi, et ils produisent ensuite des contenus qu'ils proposent à leurs lecteurs, de façon payante ou gratuite, et qui sont fabriqués à partir de nos contenus sans payer un centime. Il faut dire les choses, ça s'appelle du vol." Selon Nathalie Sonnac, "le danger, c'est qu'ils deviennent les nouveaux points d'accès en synthétisant, hiérarchisant, reformulant des contenus, au risque d’en perdre complètement l'origine." La spécialiste des sciences de l'information et de la communication estime que nous sommes "au bord du précipice avec l'intelligence artificielle générative, parce que ces acteurs sont encore plus puissants que les précédents, et plus puissants que certains États." Ainsi, "cette crise des médias est une crise de la démocratie", estime Mathieu Gallet. "Si on ne résout pas la problématique économique, on va tout droit vers un problème démocratique dans l'expression du suffrage tel qu'on va le vivre l'année prochaine en France."
 
-https://github.com/arnaudrco/visio/wiki/Changer-les-usages#lire-et-%C3%A9couter
+## nous pouvons agir
+
+Si certains grands médias ont engagé des négociations avec les géants du numérique, comme le journal Le Monde qui a passé un accord avec l’entreprise américaine Open AI en 2024, Nathalie Sonnac pointe "le risque d'un secteur à deux vitesses." Elle explique qu’il y aura "ceux qui vont être capables, de par leur notoriété, leur capacité de négociation ou leur taille, de négocier avec ces grands opérateurs, et puis il y a tous les autres, notamment la presse quotidienne régionale, des titres qui vont être considérés comme une seconde zone." Selon elle, "en matière de pluralisme et de démocratie, ce qui est en train de se passer est gravissime." Pour l’ancien dirigeant de Radio France, Mathieu Gallet, "2027 sera la dernière élection présidentielle en France qui se déroulera dans cet univers informationnel qui nous permet d'avoir un débat public et qui permet aux citoyens de se forger leur opinion et de décider d'un avenir en commun." C’est pourquoi "la seule solution est européenne." Selon lui, "si on se mettait ensemble, on aurait une capacité de négociation beaucoup plus importante à la fois sur les prix et sur la vente des espaces publicitaires, et c'est pour ça que j'appelle à la constitution d'un Airbus des médias, c'est-à-dire une infrastructure européenne qui permettrait aux rédactions de mettre commun ce qu'on appelle le back-office."
+
+source https://www.radiofrance.fr/franceculture/podcasts/l-invite-e-des-matins/ia-plateformes-pluralisme-quel-avenir-pour-nos-medias-4609809
+
 
 # Applications concrètes réalisables par chacun
 
@@ -70,6 +75,7 @@ Nous entrons dans une nouvelle ère mondiale marquée par l’instabilité, la r
 
 # Liens
 
+* [médias](https://github.com/arnaudrco/visio/wiki/Changer-les-usages#lire-et-%C3%A9couter)
 * [Intelligence-artificielle](https://github.com/arnaudrco/exemples/wiki/Intelligence-artificielle)
 * [Sauver-la-paix](https://github.com/arnaudrco/visio/wiki/Sauver-la-paix)
 
