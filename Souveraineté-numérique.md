@@ -1,5 +1,14 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Souveraineté des médias 
+
+80% des budgets de médias seront non européens
+
+
+"L’intelligence artificielle générative est à l’origine d’une baisse de fréquentation exceptionnelle sur les sites internet des médias en ligne, "une prédation invraisemblable qui avait déjà commencé dans le web d'antan avec Google ou Meta", rappelle Etienne Gernelle. "L'intelligence artificielle générative, c'est le dernier clou dans le cercueil." Le journaliste et ancien directeur du Point explique que ces outils "scannent les données, les articles qu'on publie, mais c'est vrai pour la littérature et la musique aussi, et ils produisent ensuite des contenus qu'ils proposent à leurs lecteurs, de façon payante ou gratuite, et qui sont fabriqués à partir de nos contenus sans payer un centime. Il faut dire les choses, ça s'appelle du vol." Selon Nathalie Sonnac, "le danger, c'est qu'ils deviennent les nouveaux points d'accès en synthétisant, hiérarchisant, reformulant des contenus, au risque d’en perdre complètement l'origine." La spécialiste des sciences de l'information et de la communication estime que nous sommes "au bord du précipice avec l'intelligence artificielle générative, parce que ces acteurs sont encore plus puissants que les précédents, et plus puissants que certains États." Ainsi, "cette crise des médias est une crise de la démocratie", estime Mathieu Gallet. "Si on ne résout pas la problématique économique, on va tout droit vers un problème démocratique dans l'expression du suffrage tel qu'on va le vivre l'année prochaine en France."
+
+https://github.com/arnaudrco/visio/wiki/Changer-les-usages#lire-et-%C3%A9couter
+
 # Applications concrètes réalisables par chacun
 
 
