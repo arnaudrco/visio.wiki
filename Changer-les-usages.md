@@ -1,6 +1,10 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-# Lire
+# Lire et écouter
+
+<img width="297" height="207" alt="image" src="https://github.com/user-attachments/assets/287811b1-462e-4d54-8a38-67f343e716a9" />
+
+Écouter la radio !Nous pouvons préserver notre souveraineté médiatique avec Mathieu Gallet, dirigeant de Radio France de 2014 à 2018 et auteur de La nouvelle emprise. Comment l'IA et les plateformes s'emparent de l'information (Plon, novembre 2026).
 
 <img width="215" height="216" alt="image" src="https://github.com/user-attachments/assets/d2721bff-7d42-458e-a006-ba53ff26c3da" />
 
