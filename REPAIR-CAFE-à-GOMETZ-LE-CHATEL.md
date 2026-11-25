@@ -9,10 +9,23 @@ Le REPAIR CAFE vous accueille en salle DEVOS, 76 rue st Nicolas, près de la mai
 Avant de venir envoyez nous un e.mail à  rc_gometz@framagroupes.org   en indiquant votre heure d'arrivée et l'objet en panne.
 
 ### Prochains ateliers:   
-* samedi 21 et 28 novembre 
+* samedi 28 novembre 
 * samedi 19 et 26 décembre 
 
-# samedi 31 octobre 2026
+# samedi 21 novembre 2026
+<img width="584" height="438" alt="IMG_20261121_111116" src="https://github.com/user-attachments/assets/5aff18e8-cbb1-441e-94f9-77a84f781248" />  
+
+the Team: Benoit, Gilles x 2, Pierre  
+Visiteuses.eurs: Chantal, Mélusine, Françoise, Alexis et Jules, Jean-Jacques, Jean-Marc  
+Les objets:  
+* Loupiote led à fil = ok  
+* Loupiote multi-led multicolore  = ok 
+* Four de cuisine = ok 
+* Grille-pain = ok 
+* Rallonge de tube aspirateur = ok  
+* Tourne-disque = ok  
+
+# samedi 31 octobre 
 <img width="607" height="456" alt="31oct2026_04" src="https://github.com/user-attachments/assets/0a4cd1c8-9a06-40a6-b339-17fedd34bf15" />
  
 the Team: Basile, Benoit, Christine, Claire, Gilles x 2, Jacques, Laurent, Pierre  
