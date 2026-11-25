@@ -1,5 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Réécrire l'histoire
+
+Non au déni de l'Histoire
+
+<img width="222" height="305" alt="image" src="https://github.com/user-attachments/assets/ab3cff4d-b9ad-4bf5-b15e-c34bb29e57bb" />
+
+Source : “À peine au pouvoir, le gouvernement de Vichy avait entrepris une épuration des livres scolaires : les nouveaux manuels passaient sous silence la révolution de 1789 et décrédibilisaient la république. Marc Bloch s’insurgeait contre la réécriture mensongère de l’Histoire au nom de l’idéologie et ne pouvait tolérer ces falsifications et ces dénis de pans entiers de l’histoire de France. Il défendait une république unie, égalitaire, sans scission, contraire aux lois discriminatoires antisémites"
+
 # renouveler l'obsolescence 
 
 "La société française est une société qui vit dans l'inconscience du péril"
