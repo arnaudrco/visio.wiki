@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Zone dite de sécurité russe
 
-Revivons nous Yalta ? Poutine a indiqué en 2021 son intention d'avoir un "zone de sécurité" : revenir aux frontières de 1997 avec les "pays de l'Est"
+Revivons nous Yalta ? Poutine a indiqué dès 2021 son intention d'avoir un "zone de sécurité" : revenir aux frontières de 1997 avec les "pays de l'Est"
 
 <img width="434" height="245" alt="image" src="https://github.com/user-attachments/assets/8df4fa6e-2347-47ff-92b9-eb300b3665ec" />
 
