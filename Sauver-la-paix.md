@@ -3,9 +3,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 # Nos atouts
 
 Nous faisons face depuis     quelques années à une séance de dénigrement continue à l egard de la France afin de nous inculquer que nous sommes des valets de 2 super états.
-Y mettre fin, en rappelant que
-1  La France , c'est une révolution qui a
-Mis en place le système métrique 
+
+1  La France , c'est une révolution qui a mis en place le système métrique 
 A considérer que tous les citoyens sont égaux. Il n y a qu a regarder les registres   d état civil avant et après le révolution
 Mis fin du droit d ainesse ce qui a eu pour effet d endiguer l émigration des cadets
 Mis fin à un système quasi féodal de grand propriétaire terrien avec pour effet. Une répartition égalitaire des terre et Une émigration minime vers le nouveau monde contrairement aux autres pays Européens
@@ -13,12 +12,16 @@ Durant le 1 er empire, Napoléon a fait des généraux et des Maréchaux a parti
 C est le siècle des lumières, ses savants et ses réalisations, le canal du Midi, l encyclopédie universelle de Diderot
 La révolution industrielle avec Eiffel, Freyssinet, l aeronautique
 Ses explorateurs bref un passé riche.
+
 2 Faire taire ce qui ne font que diviser la société et dresser les classes sociales entre elles et générer ainsi une jalousie maladive. On envie les résultats des autres mais pas les efforts pour y arriver
+
 3 La France, c est encore un,pays leader dans la 
 Construction, aéronautique, agro alimentaire,  les services ( les Assurances, les Banques, traitement des eaux ) le nucléaire, l armement, le medical et donc une souveraineté latente certes mais pour une souveraineté pleine et assumée mettre en place programme d éducation aux métiers correspondants à ces domaines
 Arrêter d orienter les jeunes vers la psycho, la.sociologie.  Branches sans déboucher. 
 Redonner goût au travail ,de l effort et faire prendre conscince que l immédiateté ne doit pas être une cap
 Faire comprendre toutes les conséquence d un absence de souveraineté, le déclinement collectif, la fuite des cerveaux, le manque de buts pour qu,une nation vive et assure l avenir de ses enfants
+
+4 Et des écoles d un excellent niveau qui attirent 
 
 # Zone dite de sécurité russe
 
