@@ -7,13 +7,21 @@ Le contexte géopolitique est complique ; Poutine a indiqué en 2021 son intenti
 ## Traité Russie - USA (8 articles)
 
 « Treaty between the United States of America and the Russian Federation on security guarantees »
+
      Art. 1 - Principe de base : Sécurité indivisible, égale et sans diminution. Les deux parties s'engagent à ne pas prendre d'actions qui porteraient atteinte à la sécurité de l'autre.
+
      Art. 2 - Organisations internationales : Faire en sorte que les organisations / alliances dont ils sont membres respectent la Charte de l'ONU.
+
      Art. 3 - Pas d'attaque via un tiers : Ne pas utiliser le territoire d'autres États pour préparer ou mener une attaque armée contre l'autre partie.
+
      Art. 4 - Le cœur du texte : Les USA s'engagent à empêcher tout nouvel élargissement de l'OTAN vers l'Est et à refuser l'adhésion aux États ex-URSS. Les USA ne doivent pas établir de bases militaires, utiliser d'infrastructures, ni développer de coopération militaire bilatérale avec ces États non-membres de l'OTAN.
+
      Art. 5 - Pas de déploiement menaçant : Ne pas déployer forces et armements là où l'autre partie pourrait le percevoir comme une menace, sauf sur son propre territoire. Pas de vols de bombardiers lourds ni de navires de guerre près des frontières de l'autre.
+
      Art. 6 - Missiles : Ne pas déployer de missiles terrestres à portée intermédiaire et plus courte hors de son territoire, ni dans des zones d'où ils pourraient frapper le territoire de l'autre.
+
      Art. 7 - Nucléaire : Ne pas déployer d'armes nucléaires hors de son territoire, rapatrier celles déjà déployées, éliminer les infrastructures pour les déployer à l'étranger. Ne pas former de personnels de pays non-nucléaires à leur usage, ne pas faire d'exercices avec scénario nucléaire.
+
      Art. 8 - Entrée en vigueur : Le traité entre en vigueur après notification écrite. 
 
 source natyliesbaldwin.comia801500.us.archive.org2.
