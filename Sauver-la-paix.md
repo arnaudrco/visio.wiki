@@ -11,6 +11,7 @@ Revivons nous Yalta ? Poutine a indiqué en 2021 son intention d'avoir un "zone 
 ## Traité Russie - OTAN 
 
 « Agreement on measures to ensure the security of the Russian Federation and member States of NATO »
+
      Art. 1 - Principe de base : Même principe : ne pas renforcer sa sécurité au détriment de celle des autres. Ne pas se considérer comme adversaires.
      Art. 2 - Pas de menace : Ne pas créer de conditions pouvant être perçues comme une menace pour la sécurité nationale de l'autre partie.
      Art. 3 - Hotline : Créer des lignes d'urgence pour les contacts en cas d'incident.
