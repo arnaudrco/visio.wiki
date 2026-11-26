@@ -29,13 +29,13 @@ source earthfutureaction.comdiplomaticopinion.com
 
 ## Résister
 
-Force est de constater que la France est un pays qui a perdu de son aura. Autrefois pays qui a accueilli les pourparlers de paix de la guerre Américanno-Vietnamienne. La France a commis quelques ''' maladresses '' lourdes de conséquences comme  au Rwanda ou en  Yougoslavie. Ce leader ship aura pu être repris par l'UE mais la politique étrangère n'est pas le cheval de bataille de l UE et de tout façon, impossible à mettre en place au regard des intérêts divergeants de chacun*
+Commentaire de Georges : "Force est de constater que la France est un pays qui a perdu de son aura. Autrefois pays qui a accueilli les pourparlers de paix de la guerre Américanno-Vietnamienne. La France a commis quelques ''' maladresses '' lourdes de conséquences comme  au Rwanda ou en  Yougoslavie. Ce leadership aura pu être repris par l'UE mais la politique étrangère n'est pas le cheval de bataille de l UE et de tout façon, impossible à mettre en place au regard des intérêts divergents de chacun"
 
-Néammoins et à un coût raisonnable, la France pourrait s'investir plus dans l'humanitaire
+Néanmoins et à un coût raisonnable, la France pourrait s'investir plus dans l'humanitaire
 - en accueillant les blessés dans ses établissements de soins,
 - Projeter des détachements médicaux comme sur les catastrophes naturelles
 - Inciter sa population à accueillir des civils au sein des familles Françaises. 
-Faire connaitre et communiquer sur de telles actions, par le biais de médias plus enclin à répondre le catastrophisme que les bonnes nouvelles
+- Faire connaître et communiquer sur de telles actions, par le biais de médias plus enclin à répondre le catastrophisme que les bonnes nouvelles
 
 
 # Réécrire l'histoire
