@@ -11,9 +11,11 @@ source https://www.rtbf.be/article/il-y-a-80-ans-se-tenait-la-conference-de-yalt
 
 ## Traité Russie - OTAN 
 
-« Agreement on measures to ensure the security of the Russian Federation and member States of NATO »
+Désagréable impression avec Trump, Poutine et Xi de revivre Yalta 
 
-     Art. 1 - Principe de base : Même principe : ne pas renforcer sa sécurité au détriment de celle des autres. Ne pas se considérer comme adversaires.
+« Agreement on measures to ensure the security of the Russian Federation and member States of NATO ». J'ai demandé un résumé IA
+
+     Art. 1 - Principe de base : ne pas renforcer sa sécurité au détriment de celle des autres. Ne pas se considérer comme adversaires.
      Art. 2 - Pas de menace : Ne pas créer de conditions pouvant être perçues comme une menace pour la sécurité nationale de l'autre partie.
      Art. 3 - Hotline : Créer des lignes d'urgence pour les contacts en cas d'incident.
      Art. 4 - Retour à 1997 : La Russie et les États membres de l'OTAN au 27 mai 1997 ne doivent pas déployer de forces et d'armements sur le territoire des autres États d'Europe au-delà de ce qui y était stationné à cette date. Dérogation possible uniquement avec le consentement de toutes les parties.
@@ -25,6 +27,15 @@ source https://www.rtbf.be/article/il-y-a-80-ans-se-tenait-la-conference-de-yalt
 
 source earthfutureaction.comdiplomaticopinion.com
 
+## Résister
+
+Force est de constater que la France est un pays qui a perdu de son aura. Autrefois pays qui a accueilli les pourparlers de paix de la guerre Américanno-Vietnamienne. La France a commis quelques ''' maladresses '' lourdes de conséquences comme  au Rwanda ou en  Yougoslavie. Ce leader ship aura pu être repris par l'UE mais la politique étrangère n'est pas le cheval de bataille de l UE et de tout façon, impossible à mettre en place au regard des intérêts divergeants de chacun*
+
+Néammoins et à un coût raisonnable, la France pourrait s'investir plus dans l'humanitaire
+- en accueillant les blessés dans ses établissements de soins,
+- Projeter des détachements médicaux comme sur les catastrophes naturelles
+- Inciter sa population à accueillir des civils au sein des familles Françaises. 
+Faire connaitre et communiquer sur de telles actions, par le biais de médias plus enclin à répondre le catastrophisme que les bonnes nouvelles
 
 
 # Réécrire l'histoire
