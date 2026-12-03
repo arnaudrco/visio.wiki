@@ -2,6 +2,8 @@
 
 # Animations avec le collège Alain Fournier
 
+<img width="942" height="743" alt="image" src="https://github.com/user-attachments/assets/93db567d-ba99-4f92-bf15-be11e0aafd75" />
+
 3 manipulations autour de la télémétrie, la lumière , et le son 
 
 montrer et faire circuler un montage de télémètre avertisseur de distance pour vélo, utilisation d'une pile puis d'un moteur d'imprimante pour allumer une LED ( en assemblant les fils) , recyclage de vieilles enceintes pour obtenir une radio connectée ( haut parleur à brancher sur un bornier ) 
