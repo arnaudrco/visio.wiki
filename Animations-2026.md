@@ -1,5 +1,17 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# Animations avec le collège Alain Fournier
+
+3 manipulations autour de la télémétrie, la lumière , et le son 
+
+montrer et faire circuler un montage de télémètre avertisseur de distance pour vélo, utilisation d'une pile puis d'un moteur d'imprimante pour allumer une LED ( en assemblant les fils) , recyclage de vieilles enceintes pour obtenir une radio connectée ( haut parleur à brancher sur un bornier ) 
+
+Merci à Anne, Laurent, Christophe  et tous les délégués très créatifs pour imaginer le projet de l'Opéra !
+
+<img width="1036" height="511" alt="image" src="https://github.com/user-attachments/assets/b91c1cd9-5da1-4665-a1b6-f1fb3cf45c2c" />
+
+Article https://www.repaircafe-orsay.org/animation-jeunesse/
+
 # Ouverture pendant les vacances 
 
 Nous allons ouvrir pendant les vacances de la Toussaint !
