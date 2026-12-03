@@ -14,6 +14,8 @@ Merci à Anne, Laurent, Christophe  et tous les délégués très créatifs pour
 
 Article https://www.repaircafe-orsay.org/animation-jeunesse/
 
+[Presentation](https://github.com/arnaudrco/visio/blob/main/Fournier.pdf)
+
 # Ouverture pendant les vacances 
 
 Nous allons ouvrir pendant les vacances de la Toussaint !
