@@ -10,9 +10,9 @@ montrer et faire circuler un montage de télémètre avertisseur de distance pou
 
 Merci à Anne, Laurent, Christophe  et tous les délégués très créatifs pour imaginer le projet de l'Opéra !
 
-<img width="1036" height="511" alt="image" src="https://github.com/user-attachments/assets/b91c1cd9-5da1-4665-a1b6-f1fb3cf45c2c" />
-
 Article https://www.repaircafe-orsay.org/animation-jeunesse/
+
+<img width="1036" height="511" alt="image" src="https://github.com/user-attachments/assets/b91c1cd9-5da1-4665-a1b6-f1fb3cf45c2c" />
 
 [Presentation](https://github.com/arnaudrco/visio/blob/main/Fournier.pdf)
 
