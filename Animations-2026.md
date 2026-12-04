@@ -16,6 +16,8 @@ Article https://www.repaircafe-orsay.org/animation-jeunesse/
 
 [Presentation](https://github.com/arnaudrco/visio/blob/main/Fournier.pdf)
 
+Lien [ateliers-au-collège](https://github.com/arnaudrco/festisol/wiki/Ecod%C3%A9l%C3%A9gu%C3%A9s#ateliers-au-coll%C3%A8ge)
+
 # Ouverture pendant les vacances 
 
 Nous allons ouvrir pendant les vacances de la Toussaint !
