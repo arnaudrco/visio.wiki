@@ -1,5 +1,17 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Plus que réparer
+
+Le Repair Café fourmille d'exemple de réussite ; des séances spéciales instruments de musique ; réparer redonne du pouvoir aux gens
+
+<img width="392" height="395" alt="image" src="https://github.com/user-attachments/assets/1c12c044-80f5-4ec2-aa4d-6627f620a8f8" />
+
+Extrait : Qu’est-ce qui les motive à s’engager toujours en faveur de la réparation, même face à l’adversité ? Yoann : « Pour moi, réparer, c’est un geste politique. C’est un moyen de changer la société d’aujourd’hui. En reprenant en main le soin de nos biens, nous prenons également davantage soin les uns des autres et de la société dans son ensemble. »
+
+Chez Brigitte aussi, la réparation lui tient à cœur. « La réparation éveille la curiosité, aiguillonne l’ingéniosité et incite les gens à collaborer. Des compétences indispensables en ces temps complexes ! Repair Café ne contribue pas seulement à éviter que des objets ne finissent à la décharge. Nous aidons les gens à devenir des citoyens habiles. »
+
+source https://www.repaircafe.org/fr/repair-cafe-aotearoa-en-nouvelle-zelande-reparer-redonne-du-pouvoir-aux-gens/
+
 # Lire et écouter
 
 <img width="297" height="207" alt="image" src="https://github.com/user-attachments/assets/287811b1-462e-4d54-8a38-67f343e716a9" />
