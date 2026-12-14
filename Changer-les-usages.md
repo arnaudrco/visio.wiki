@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Plus que réparer
 
-Le Repair Café fourmille d'exemple de réussite ; des séances spéciales instruments de musique ; réparer redonne du pouvoir aux gens
+Le Repair Café fourmille d'exemples de réussite ; des séances spéciales instruments de musique ; réparer redonne du pouvoir aux gens
 
 <img width="392" height="395" alt="image" src="https://github.com/user-attachments/assets/1c12c044-80f5-4ec2-aa4d-6627f620a8f8" />
 
