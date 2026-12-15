@@ -1,5 +1,15 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Cybersécurité
+
+
+
+* le-hacker-a-lance-142-million-de-requetes-sans-declencher-dalerte
+* Des comptes d’agents détournés
+* Un mauvais cloisonnement des systèmes
+
+Source https://www.usine-digitale.fr/cybersecurite/le-hacker-a-lance-142-million-de-requetes-sans-declencher-dalerte-la-cnil-met-en-demeure-bercy-apres-deux-fuites-de-donnees-de-ladministration-fiscale.J3BY3C6SOVE2TCPIFIIBCTKTRU.html
+
 # Souveraineté des médias 
  
 80% des budgets de médias seront non européens en 2032 prédit M Gallet. Résume France Culture :
