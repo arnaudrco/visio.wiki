@@ -6,5 +6,7 @@ L’ESSEC a été la première en France à s'engager dans la voie de la recherc
 
 # Liens
 
+* [Changer-les-usages](https://github.com/arnaudrco/visio/wiki/Changer-les-usages)
+* [SNL](https://github.com/arnaudrco/visio/wiki/SNL-informatique)
 * [Centrale](https://github.com/arnaudrco/visio/wiki/Centrale-Supelec)
 * [IUT](https://github.com/arnaudrco/visio/wiki/IUT-Sceaux)
