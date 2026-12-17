@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 Il reste du travail pour 2027 ; j'ai du mal avec la vaorisation des effets indirects de l'action bénévole SNL mais nos travaux bricolages sont directement modélisables
 
-L’ESSEC a été la première en France à s'engager dans la voie de la recherche d’une valorisation et d’une monétarisation de l’impact social des acteurs de l'Économie Sociale et Solidaire
+"L’ESSEC a été la première en France à s'engager dans la voie de la recherche d’une valorisation et d’une monétarisation de l’impact social des acteurs de l'Économie Sociale et Solidaire"
 
 <img width="1183" alt="image" src="https://github.com/user-attachments/assets/b9e8afc3-0e59-47d9-936d-da1799925a89" />
 
